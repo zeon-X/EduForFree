@@ -1,0 +1,19 @@
+{
+  "id": "chemistry",
+  "name_en": "Chemistry",
+  "name_bn": "রসায়ন",
+  "chapters": [
+    { "id": "01-concepts-chemistry", "number": 1, "name_bn": "রসায়নের ধারণা", "name_en": "Concepts of Chemistry", "playlist_id": null, "videos": [] },
+    { "id": "02-states-matter", "number": 2, "name_bn": "পদার্থের অবস্থা", "name_en": "States of Matter", "playlist_id": null, "videos": [] },
+    { "id": "03-structure-matter", "number": 3, "name_bn": "পদার্থের গঠন", "name_en": "Structure of Matter", "playlist_id": null, "videos": [] },
+    { "id": "04-periodic-table", "number": 4, "name_bn": "পর্যায় সারণি", "name_en": "Periodic Table", "playlist_id": null, "videos": [] },
+    { "id": "05-chemical-bond", "number": 5, "name_bn": "রাসায়নিক বন্ধন", "name_en": "Chemical Bond", "playlist_id": null, "videos": [] },
+    { "id": "06-mole-chemical-calculations", "number": 6, "name_bn": "মোলের ধারণা ও রাসায়নিক গণনা", "name_en": "Concept of Mole and Chemical Calculations", "playlist_id": null, "videos": [] },
+    { "id": "07-chemical-reactions", "number": 7, "name_bn": "রাসায়নিক বিক্রিয়া", "name_en": "Chemical Reactions", "playlist_id": null, "videos": [] },
+    { "id": "08-chemistry-energy", "number": 8, "name_bn": "রসায়ন ও শক্তি", "name_en": "Chemistry and Energy", "playlist_id": null, "videos": [] },
+    { "id": "09-acid-base-balance", "number": 9, "name_bn": "এসিড-ক্ষারক সমতা", "name_en": "Acid–Base Balance", "playlist_id": null, "videos": [] },
+    { "id": "10-mineral-resources-metals-nonmetals", "number": 10, "name_bn": "খনিজ সম্পদ: ধাতু-অধাতু", "name_en": "Mineral Resources: Metals and Non-metals", "playlist_id": null, "videos": [] },
+    { "id": "11-mineral-resources-fossils", "number": 11, "name_bn": "খনিজ সম্পদ: জীবাশ্ম", "name_en": "Mineral Resources: Fossils", "playlist_id": null, "videos": [] },
+    { "id": "12-chemistry-our-lives", "number": 12, "name_bn": "আমাদের জীবনে রসায়ন", "name_en": "Chemistry in Our Lives", "playlist_id": null, "videos": [] }
+  ]
+}

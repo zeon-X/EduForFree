@@ -1,0 +1,24 @@
+{
+  "id": "general-mathematics",
+  "name_en": "General Mathematics",
+  "name_bn": "সাধারণ গণিত",
+  "chapters": [
+    { "id": "01-real-numbers", "number": 1, "name_bn": "বাস্তব সংখ্যা", "name_en": "Real Numbers", "playlist_id": null, "videos": [] },
+    { "id": "02-sets-and-functions", "number": 2, "name_bn": "সেট ও ফাংশন", "name_en": "Sets and Functions", "playlist_id": null, "videos": [] },
+    { "id": "03-algebraic-expressions", "number": 3, "name_bn": "বীজগাণিতিক রাশি", "name_en": "Algebraic Expressions", "playlist_id": null, "videos": [] },
+    { "id": "04-exponents-logarithms", "number": 4, "name_bn": "সূচক ও লগারিদম", "name_en": "Exponents and Logarithms", "playlist_id": null, "videos": [] },
+    { "id": "05-equations-one-variable", "number": 5, "name_bn": "এক চলকবিশিষ্ট সমীকরণ", "name_en": "Equations in One Variable", "playlist_id": null, "videos": [] },
+    { "id": "06-lines-angles-triangles", "number": 6, "name_bn": "রেখা, কোণ ও ত্রিভুজ", "name_en": "Lines, Angles and Triangles", "playlist_id": null, "videos": [] },
+    { "id": "07-practical-geometry", "number": 7, "name_bn": "ব্যবহারিক জ্যামিতি", "name_en": "Practical Geometry", "playlist_id": null, "videos": [] },
+    { "id": "08-circle", "number": 8, "name_bn": "বৃত্ত", "name_en": "Circle", "playlist_id": null, "videos": [] },
+    { "id": "09-trigonometric-ratio", "number": 9, "name_bn": "ত্রিকোণমিতিক অনুপাত", "name_en": "Trigonometric Ratio", "playlist_id": null, "videos": [] },
+    { "id": "10-distance-elevation", "number": 10, "name_bn": "দূরত্ব ও উচ্চতা", "name_en": "Distance and Elevation", "playlist_id": null, "videos": [] },
+    { "id": "11-algebraic-ratio-proportion", "number": 11, "name_bn": "বীজগাণিতিক অনুপাত ও সমানুপাত", "name_en": "Algebraic Ratio and Proportion", "playlist_id": null, "videos": [] },
+    { "id": "12-simultaneous-equations", "number": 12, "name_bn": "দুই চলকবিশিষ্ট সরল সহসমীকরণ", "name_en": "Simple Simultaneous Equations in Two Variables", "playlist_id": null, "videos": [] },
+    { "id": "13-finite-series", "number": 13, "name_bn": "সসীম ধারা", "name_en": "Finite Series", "playlist_id": null, "videos": [] },
+    { "id": "14-ratio-similarity-symmetry", "number": 14, "name_bn": "অনুপাত, সদৃশতা ও প্রতিসমতা", "name_en": "Ratio, Similarity and Symmetry", "playlist_id": null, "videos": [] },
+    { "id": "15-area-theorems-constructions", "number": 15, "name_bn": "ক্ষেত্রফল সম্পর্কিত উপপাদ্য ও সম্পাদ্য", "name_en": "Area Related Theorems and Constructions", "playlist_id": null, "videos": [] },
+    { "id": "16-mensuration", "number": 16, "name_bn": "পরিমিতি", "name_en": "Mensuration", "playlist_id": null, "videos": [] },
+    { "id": "17-statistics", "number": 17, "name_bn": "পরিসংখ্যান", "name_en": "Statistics", "playlist_id": null, "videos": [] }
+  ]
+}

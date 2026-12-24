@@ -1,0 +1,21 @@
+{
+  "id": "higher-mathematics",
+  "name_en": "Higher Mathematics",
+  "name_bn": "উচ্চতর গণিত",
+  "chapters": [
+    { "id": "01-sets-and-functions", "number": 1, "name_bn": "সেট ও ফাংশন", "name_en": "Sets and Functions", "playlist_id": null, "videos": [] },
+    { "id": "02-algebraic-expressions", "number": 2, "name_bn": "বীজগাণিতিক রাশি", "name_en": "Algebraic Expressions", "playlist_id": null, "videos": [] },
+    { "id": "03-geometry", "number": 3, "name_bn": "জ্যামিতি", "name_en": "Geometry", "playlist_id": null, "videos": [] },
+    { "id": "04-geometric-constructions", "number": 4, "name_bn": "জ্যামিতিক অঙ্কন", "name_en": "Geometric Constructions", "playlist_id": null, "videos": [] },
+    { "id": "05-equations", "number": 5, "name_bn": "সমীকরণ", "name_en": "Equations", "playlist_id": null, "videos": [] },
+    { "id": "06-inequalities", "number": 6, "name_bn": "অসমতা", "name_en": "Inequalities", "playlist_id": null, "videos": [] },
+    { "id": "07-infinite-series", "number": 7, "name_bn": "অসীম ধারা", "name_en": "Infinite Series", "playlist_id": null, "videos": [] },
+    { "id": "08-trigonometry", "number": 8, "name_bn": "ত্রিকোণমিতি", "name_en": "Trigonometry", "playlist_id": null, "videos": [] },
+    { "id": "09-exponential-logarithmic-functions", "number": 9, "name_bn": "সূচকীয় ও লগারিদমীয় ফাংশন", "name_en": "Exponential and Logarithmic Functions", "playlist_id": null, "videos": [] },
+    { "id": "10-binomial-expansion", "number": 10, "name_bn": "দ্বিপদী বিস্তৃতি", "name_en": "Binomial Expansion", "playlist_id": null, "videos": [] },
+    { "id": "11-coordinate-geometry", "number": 11, "name_bn": "স্থানাঙ্ক জ্যামিতি", "name_en": "Coordinate Geometry", "playlist_id": null, "videos": [] },
+    { "id": "12-planar-vectors", "number": 12, "name_bn": "সমতলীয় ভেক্টর", "name_en": "Planar Vectors", "playlist_id": null, "videos": [] },
+    { "id": "13-solid-geometry", "number": 13, "name_bn": "ঘন জ্যামিতি", "name_en": "Solid Geometry", "playlist_id": null, "videos": [] },
+    { "id": "14-probability", "number": 14, "name_bn": "সম্ভাবনা", "name_en": "Probability", "playlist_id": null, "videos": [] }
+  ]
+}

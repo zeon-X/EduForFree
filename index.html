@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f9">
+  <title>EduForFree — Learn at your pace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="EduForFree home"><span class="brand-mark">e</span><span>edu<span class="brand-light">forfree</span></span></a>
+    <nav aria-label="Main navigation"><a class="nav-link active" href="#home">Learn</a><a class="nav-link" href="#about">About</a></nav>
+    <a class="start-link" href="#classes">Start learning <span>↗</span></a>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy"><div class="eyebrow"><span class="eyebrow-dot"></span> YOUR CLASSROOM, YOUR PACE</div>
+        <h1>Learning should<br>be <em>for everyone.</em></h1>
+        <p>Free video lessons, organized by class and chapter. Pick a subject and keep moving forward.</p>
+        <a class="primary-button" href="#classes">Explore classes <span>↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="art-ring ring-one"></div><div class="art-ring ring-two"></div><div class="art-card"><span class="art-spark">✳</span><div class="art-card-label">A little progress<br>adds up.</div><div class="art-line"></div><div class="art-meta"><span>YOUR NEXT CHAPTER</span><b>Starts here <span>↗</span></b></div></div><span class="art-orbit">✦</span><span class="art-note">Learn something<br>new today.</span></div>
+      <div class="hero-footer"><span>OPEN LEARNING FOR ALL</span><span>SCROLL TO EXPLORE <b>↓</b></span></div>
+    </section>
+
+    <section class="learning" id="classes">
+      <div class="workspace">
+        <aside class="course-panel"><div class="panel-heading"><div><div class="eyebrow muted"><span class="eyebrow-dot"></span> COURSE LIBRARY</div><h3 id="course-title">Class 9 courses</h3></div><span class="course-count">05</span></div>
+          <div class="subject-list" id="subject-list"></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="player-section" id="player">
+      <div class="section-heading player-title"><div><div class="eyebrow muted"><span class="eyebrow-dot"></span> WATCH & LEARN</div><h2>Your lesson space.</h2></div><p>Choose a chapter and video from the playlist beside the player.</p></div>
+      <div class="watch-layout"><div class="video-frame" id="video-frame"><div class="video-placeholder"><div class="play-symbol">▶</div><span>YOUR VIDEO LESSON</span><b id="video-placeholder-title">Choose a lesson to begin</b><small>YouTube lessons will play here</small></div></div><aside class="queue"><div class="queue-head"><div><div class="eyebrow muted"><span class="eyebrow-dot"></span> CHAPTERS & VIDEOS</div><h3 id="queue-title">Choose a subject</h3></div><span class="queue-count" id="queue-count">PLAYLIST</span></div><div id="video-list" class="video-list"><div class="empty-queue">Choose a subject from the Course Library to load its chapters.</div></div></aside></div>
+      <p class="video-caption" id="video-caption">Choose a subject and chapter above to see its video lessons.</p>
+    </section>
+  </main>
+  <footer id="about"><a class="brand footer-brand" href="#home"><span class="brand-mark">e</span><span>edu<span class="brand-light">forfree</span></span></a><span>Free learning, one chapter at a time.</span><span>© 2025 EDUFORFREE</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>

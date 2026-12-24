@@ -1,0 +1,21 @@
+{
+  "id": "biology",
+  "name_en": "Biology",
+  "name_bn": "জীববিজ্ঞান",
+  "chapters": [
+    { "id": "01-lessons-life", "number": 1, "name_bn": "জীবনপাঠ", "name_en": "Lessons on Life", "playlist_id": null, "videos": [] },
+    { "id": "02-cells-tissues", "number": 2, "name_bn": "জীবকোষ ও টিস্যু", "name_en": "Cells and Tissues of Organisms", "playlist_id": null, "videos": [] },
+    { "id": "03-cell-division", "number": 3, "name_bn": "কোষ বিভাজন", "name_en": "Cell Division", "playlist_id": null, "videos": [] },
+    { "id": "04-bioenergetics", "number": 4, "name_bn": "জীবনীশক্তি", "name_en": "Bioenergetics", "playlist_id": null, "videos": [] },
+    { "id": "05-food-nutrition-digestion", "number": 5, "name_bn": "খাদ্য, পুষ্টি এবং পরিপাক", "name_en": "Food, Nutrition and Digestion", "playlist_id": null, "videos": [] },
+    { "id": "06-transport-organisms", "number": 6, "name_bn": "জীবে পরিবহণ", "name_en": "Transport in Organisms", "playlist_id": null, "videos": [] },
+    { "id": "07-gaseous-exchange", "number": 7, "name_bn": "গ্যাসীয় বিনিময়", "name_en": "Exchange of Gases", "playlist_id": null, "videos": [] },
+    { "id": "08-excretion", "number": 8, "name_bn": "রেচন প্রক্রিয়া", "name_en": "Excretory Process", "playlist_id": null, "videos": [] },
+    { "id": "09-support-movement", "number": 9, "name_bn": "দৃঢ়তা প্রদান ও চলন", "name_en": "Support and Movement", "playlist_id": null, "videos": [] },
+    { "id": "10-coordination", "number": 10, "name_bn": "সমন্বয়", "name_en": "Coordination", "playlist_id": null, "videos": [] },
+    { "id": "11-reproduction-organisms", "number": 11, "name_bn": "জীবের প্রজনন", "name_en": "Reproduction in Organisms", "playlist_id": null, "videos": [] },
+    { "id": "12-heredity-evolution", "number": 12, "name_bn": "জীবের বংশগতি ও জৈব অভিব্যক্তি", "name_en": "Heredity and Evolution", "playlist_id": null, "videos": [] },
+    { "id": "13-environment-organisms", "number": 13, "name_bn": "জীবের পরিবেশ", "name_en": "Environment of Organisms", "playlist_id": null, "videos": [] },
+    { "id": "14-biotechnology", "number": 14, "name_bn": "জীবপ্রযুক্তি", "name_en": "Biotechnology", "playlist_id": null, "videos": [] }
+  ]
+}

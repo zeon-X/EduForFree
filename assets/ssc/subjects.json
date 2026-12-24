@@ -1,0 +1,12 @@
+{
+  "id": "ssc",
+  "name": "SSC",
+  "curriculum": "Bangladesh NCTB Classes 9–10",
+  "subjects": [
+    { "id": "general-mathematics", "name_en": "General Mathematics", "name_bn": "সাধারণ গণিত", "data_file": "general-mathematics.json" },
+    { "id": "higher-mathematics", "name_en": "Higher Mathematics", "name_bn": "উচ্চতর গণিত", "data_file": "higher-mathematics.json" },
+    { "id": "physics", "name_en": "Physics", "name_bn": "পদার্থবিজ্ঞান", "data_file": "physics.json" },
+    { "id": "chemistry", "name_en": "Chemistry", "name_bn": "রসায়ন", "data_file": "chemistry.json" },
+    { "id": "biology", "name_en": "Biology", "name_bn": "জীববিজ্ঞান", "data_file": "biology.json" }
+  ]
+}

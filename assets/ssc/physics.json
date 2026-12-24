@@ -1,0 +1,21 @@
+{
+  "id": "physics",
+  "name_en": "Physics",
+  "name_bn": "পদার্থবিজ্ঞান",
+  "chapters": [
+    { "id": "01-physical-quantities-measurement", "number": 1, "name_bn": "ভৌত রাশি এবং পরিমাপ", "name_en": "Physical Quantities and Measurement", "playlist_id": null, "videos": [] },
+    { "id": "02-motion", "number": 2, "name_bn": "গতি", "name_en": "Motion", "playlist_id": null, "videos": [] },
+    { "id": "03-force", "number": 3, "name_bn": "বল", "name_en": "Force", "playlist_id": null, "videos": [] },
+    { "id": "04-work-power-energy", "number": 4, "name_bn": "কাজ, ক্ষমতা ও শক্তি", "name_en": "Work, Power and Energy", "playlist_id": null, "videos": [] },
+    { "id": "05-state-matter-pressure", "number": 5, "name_bn": "পদার্থের অবস্থা ও চাপ", "name_en": "State of Matter and Pressure", "playlist_id": null, "videos": [] },
+    { "id": "06-effect-heat-matter", "number": 6, "name_bn": "বস্তুর ওপর তাপের প্রভাব", "name_en": "Effect of Heat on Matter", "playlist_id": null, "videos": [] },
+    { "id": "07-waves-sound", "number": 7, "name_bn": "তরঙ্গ ও শব্দ", "name_en": "Waves and Sound", "playlist_id": null, "videos": [] },
+    { "id": "08-reflection-light", "number": 8, "name_bn": "আলোর প্রতিফলন", "name_en": "Reflection of Light", "playlist_id": null, "videos": [] },
+    { "id": "09-refraction-light", "number": 9, "name_bn": "আলোর প্রতিসরণ", "name_en": "Refraction of Light", "playlist_id": null, "videos": [] },
+    { "id": "10-static-electricity", "number": 10, "name_bn": "স্থির বিদ্যুৎ", "name_en": "Static Electricity", "playlist_id": null, "videos": [] },
+    { "id": "11-current-electricity", "number": 11, "name_bn": "চল বিদ্যুৎ", "name_en": "Current Electricity", "playlist_id": null, "videos": [] },
+    { "id": "12-magnetic-effect-current", "number": 12, "name_bn": "বিদ্যুতের চৌম্বক ক্রিয়া", "name_en": "Magnetic Effect of Current", "playlist_id": null, "videos": [] },
+    { "id": "13-modern-physics-electronics", "number": 13, "name_bn": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স", "name_en": "Modern Physics and Electronics", "playlist_id": null, "videos": [] },
+    { "id": "14-physics-save-life", "number": 14, "name_bn": "জীবন বাঁচাতে পদার্থবিজ্ঞান", "name_en": "Physics to Save Life", "playlist_id": null, "videos": [] }
+  ]
+}
