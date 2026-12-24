@@ -3,19 +3,287 @@
   "name_en": "Physics",
   "name_bn": "পদার্থবিজ্ঞান",
   "chapters": [
-    { "id": "01-physical-quantities-measurement", "number": 1, "name_bn": "ভৌত রাশি এবং পরিমাপ", "name_en": "Physical Quantities and Measurement", "playlist_id": null, "videos": [] },
-    { "id": "02-motion", "number": 2, "name_bn": "গতি", "name_en": "Motion", "playlist_id": null, "videos": [] },
-    { "id": "03-force", "number": 3, "name_bn": "বল", "name_en": "Force", "playlist_id": null, "videos": [] },
-    { "id": "04-work-power-energy", "number": 4, "name_bn": "কাজ, ক্ষমতা ও শক্তি", "name_en": "Work, Power and Energy", "playlist_id": null, "videos": [] },
-    { "id": "05-state-matter-pressure", "number": 5, "name_bn": "পদার্থের অবস্থা ও চাপ", "name_en": "State of Matter and Pressure", "playlist_id": null, "videos": [] },
-    { "id": "06-effect-heat-matter", "number": 6, "name_bn": "বস্তুর ওপর তাপের প্রভাব", "name_en": "Effect of Heat on Matter", "playlist_id": null, "videos": [] },
-    { "id": "07-waves-sound", "number": 7, "name_bn": "তরঙ্গ ও শব্দ", "name_en": "Waves and Sound", "playlist_id": null, "videos": [] },
-    { "id": "08-reflection-light", "number": 8, "name_bn": "আলোর প্রতিফলন", "name_en": "Reflection of Light", "playlist_id": null, "videos": [] },
-    { "id": "09-refraction-light", "number": 9, "name_bn": "আলোর প্রতিসরণ", "name_en": "Refraction of Light", "playlist_id": null, "videos": [] },
-    { "id": "10-static-electricity", "number": 10, "name_bn": "স্থির বিদ্যুৎ", "name_en": "Static Electricity", "playlist_id": null, "videos": [] },
-    { "id": "11-current-electricity", "number": 11, "name_bn": "চল বিদ্যুৎ", "name_en": "Current Electricity", "playlist_id": null, "videos": [] },
-    { "id": "12-magnetic-effect-current", "number": 12, "name_bn": "বিদ্যুতের চৌম্বক ক্রিয়া", "name_en": "Magnetic Effect of Current", "playlist_id": null, "videos": [] },
-    { "id": "13-modern-physics-electronics", "number": 13, "name_bn": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স", "name_en": "Modern Physics and Electronics", "playlist_id": null, "videos": [] },
-    { "id": "14-physics-save-life", "number": 14, "name_bn": "জীবন বাঁচাতে পদার্থবিজ্ঞান", "name_en": "Physics to Save Life", "playlist_id": null, "videos": [] }
+    {
+      "id": "01-physical-quantities-measurement",
+      "number": 1,
+      "name_bn": "ভৌত রাশি এবং পরিমাপ",
+      "name_en": "Physical Quantities and Measurement",
+      "playlist_id": null,
+      "videos": [],
+      "playlists": [
+        {
+          "title_en": "Physics — Vector — Sourov Bijoy",
+          "teacher": "Sourov Bijoy",
+          "youtube_playlist_id": "PLxSt9YDBipm7AOvJuotmd9K7lw3tA14na"
+        }
+      ]
+    },
+    {
+      "id": "02-motion",
+      "number": 2,
+      "name_bn": "গতি",
+      "name_en": "Motion",
+      "playlist_id": null,
+      "videos": [],
+      "playlists": [
+        {
+          "title_en": "Physics Old Syllabus — Vector, Circuit, Trigonometry & Motion (Chapter 03)",
+          "teacher": "Mahmudul Hasan Sohag",
+          "youtube_playlist_id": "PLxSt9YDBipm7pH5VU1jDXLOlHGMVP98It"
+        }
+      ]
+    },
+    {
+      "id": "03-force",
+      "number": 3,
+      "name_bn": "বল",
+      "name_en": "Force",
+      "playlist_id": null,
+      "videos": [],
+      "playlists": [
+        {
+          "title_en": "Physics — Dynamics",
+          "teacher": "Niaz Morshed",
+          "youtube_playlist_id": "PLxSt9YDBipm691XHRPE0twpSlPV22qVqP"
+        },
+        {
+          "title_en": "Physics — Gravitation & Gravity",
+          "teacher": "Ratul Khan",
+          "youtube_playlist_id": "PLxSt9YDBipm6RVBy1J7Vi9LFvMTw70RsK"
+        },
+        {
+          "title_en": "Physics — Gravitation and Gravity, Lecture 02",
+          "teacher": "Maksudul Hossain Jewel",
+          "youtube_playlist_id": "PLxSt9YDBipm5zaNO0j_aCLKSgLQMtDYsc"
+        },
+        {
+          "title_en": "Physics — Gravitation and Gravity, Lecture 01",
+          "teacher": "Maksudul Hossain Jewel",
+          "youtube_playlist_id": "PLxSt9YDBipm4MwgezVW4b-1yAu6YiuOg6"
+        },
+        {
+          "title_en": "Physics — Newtonian Mechanics (Conservation of Momentum & Kinetic Energy), Lecture 02",
+          "teacher": "Maksudul Hossain Jewel",
+          "youtube_playlist_id": "PLxSt9YDBipm5WZFn4QkyWnc2HtnRNGEUT"
+        },
+        {
+          "title_en": "Physics — Newtonian Mechanics (Newton's Law)",
+          "teacher": "Maksudul Hossain Jewel",
+          "youtube_playlist_id": "PLxSt9YDBipm5HTnpW02GtahazrA22Ijti"
+        }
+      ]
+    },
+    {
+      "id": "04-work-power-energy",
+      "number": 4,
+      "name_bn": "কাজ, ক্ষমতা ও শক্তি",
+      "name_en": "Work, Power and Energy",
+      "playlist_id": null,
+      "videos": [],
+      "playlists": [
+        {
+          "title_en": "Physics HSC — Emptying a Well or a Tank",
+          "teacher": "Ratul Khan",
+          "youtube_playlist_id": "PLxSt9YDBipm5eugWLVzCgw5g_lam6YAi3"
+        },
+        {
+          "title_en": "Physics — Work, Energy & Power",
+          "teacher": "Ratul Khan",
+          "youtube_playlist_id": "PLxSt9YDBipm5sKLI3HfguhSdsshe5D1Fw"
+        }
+      ]
+    },
+    {
+      "id": "05-state-matter-pressure",
+      "number": 5,
+      "name_bn": "পদার্থের অবস্থা ও চাপ",
+      "name_en": "State of Matter and Pressure",
+      "playlist_id": null,
+      "videos": [
+        {
+          "title_en": "13. All about Density",
+          "title_bn": "ঘনত্বের রকম সকম",
+          "youtube_video_id": "4CxKqFFnhfg",
+          "published_at": "2017-09-23"
+        },
+        {
+          "title_en": "15. Measuring Atmospheric Pressure with a Mercury Column",
+          "title_bn": "পারদ স্তম্ভের সাহায্যে বায়ুমণ্ডলীয় চাপ নির্ণয়",
+          "youtube_video_id": "Tm0N7Wab-X0",
+          "published_at": "2017-10-04"
+        }
+      ],
+      "playlists": [
+        {
+          "title_en": "Physics — Pressure and States of Matter",
+          "teacher": "Md. Riasat Morshed Khan Rafi",
+          "youtube_playlist_id": "PLxSt9YDBipm6kLNUHS6UYtfvFLpOS_gq9"
+        },
+        {
+          "title_en": "Physics — Structural Properties of Matter",
+          "teacher": "Ratul Khan",
+          "youtube_playlist_id": "PLxSt9YDBipm6O_ewk5GPDMkLJokDXRUIA"
+        },
+        {
+          "title_en": "Physics Old Syllabus — Fluids",
+          "teacher": "Maksudul Hossain Jewel",
+          "youtube_playlist_id": "PLxSt9YDBipm7dMZE1f7DQYg7hH7uFXDSA"
+        }
+      ]
+    },
+    {
+      "id": "06-effect-heat-matter",
+      "number": 6,
+      "name_bn": "বস্তুর ওপর তাপের প্রভাব",
+      "name_en": "Effect of Heat on Matter",
+      "playlist_id": null,
+      "videos": [],
+      "playlists": [
+        {
+          "title_en": "Physics — Thermodynamics",
+          "teacher": "Sourov Bijoy",
+          "youtube_playlist_id": "PLxSt9YDBipm5gi-ilHoWRnVeuJljCw-2u"
+        }
+      ]
+    },
+    {
+      "id": "07-waves-sound",
+      "number": 7,
+      "name_bn": "তরঙ্গ ও শব্দ",
+      "name_en": "Waves and Sound",
+      "playlist_id": null,
+      "videos": [],
+      "playlists": [
+        {
+          "title_en": "Physics — Wave",
+          "teacher": "Sourov Bijoy",
+          "youtube_playlist_id": "PLxSt9YDBipm4U-cxbwoBKGELUDO0Ekq0i"
+        },
+        {
+          "title_en": "Physics — Wave",
+          "teacher": "Mahmudul Hasan Sohag",
+          "youtube_playlist_id": "PLxSt9YDBipm6mKEKDHmztHeKCeGu_2ZAg"
+        },
+        {
+          "title_en": "Physics — Periodic Motion [Simple Harmonic Motion (SHM)]",
+          "teacher": "Maksudul Hossain Jewel",
+          "youtube_playlist_id": "PLxSt9YDBipm593Taxjxo_aUf8ILwKpUDl"
+        }
+      ]
+    },
+    {
+      "id": "08-reflection-light",
+      "number": 8,
+      "name_bn": "আলোর প্রতিফলন",
+      "name_en": "Reflection of Light",
+      "playlist_id": null,
+      "videos": [
+        {
+          "title_en": "02. Plane Mirror",
+          "title_bn": "সমতল দর্পণ",
+          "youtube_video_id": "24LX54C3l6Q",
+          "published_at": "2017-03-24"
+        },
+        {
+          "title_en": "03. Spherical Mirror",
+          "title_bn": "গোলীয় দর্পণ",
+          "youtube_video_id": "spzZNT3Tcf8",
+          "published_at": "2017-03-28"
+        }
+      ],
+      "playlists": [
+        {
+          "title_en": "Physics — Reflection of Light",
+          "teacher": "Enayet Chowdhury",
+          "youtube_playlist_id": "PLxSt9YDBipm5cZz61eGW3UKU7Pxyazd9M"
+        }
+      ]
+    },
+    {
+      "id": "09-refraction-light",
+      "number": 9,
+      "name_bn": "আলোর প্রতিসরণ",
+      "name_en": "Refraction of Light",
+      "playlist_id": null,
+      "videos": []
+    },
+    {
+      "id": "10-static-electricity",
+      "number": 10,
+      "name_bn": "স্থির বিদ্যুৎ",
+      "name_en": "Static Electricity",
+      "playlist_id": null,
+      "videos": [],
+      "playlists": [
+        {
+          "title_en": "Physics — Statical Electricity, Lecture 02",
+          "teacher": "Shaon Das",
+          "youtube_playlist_id": "PLxSt9YDBipm4h8VOMwGov15a0kydWKBj2"
+        }
+      ]
+    },
+    {
+      "id": "11-current-electricity",
+      "number": 11,
+      "name_bn": "চল বিদ্যুৎ",
+      "name_en": "Current Electricity",
+      "playlist_id": null,
+      "videos": [],
+      "playlists": [
+        {
+          "title_en": "Physics — Current Electricity",
+          "teacher": "Ratul Khan",
+          "youtube_playlist_id": "PLxSt9YDBipm5KlnBk5hfseR0yQdgs5ZUu"
+        }
+      ]
+    },
+    {
+      "id": "12-magnetic-effect-current",
+      "number": 12,
+      "name_bn": "বিদ্যুতের চৌম্বক ক্রিয়া",
+      "name_en": "Magnetic Effect of Current",
+      "playlist_id": null,
+      "videos": [],
+      "playlists": [
+        {
+          "title_en": "Physics — Magnetic Effects of Electric Current and Magnetism",
+          "teacher": "Tusher Chakraborty",
+          "youtube_playlist_id": "PLxSt9YDBipm6EeFRjCjtkdcRpQiPweaIf"
+        },
+        {
+          "title_en": "Physics — Magnetic Effects of Electric Current and Magnetism",
+          "teacher": "Md. Mamdudur Rahman Tanvir",
+          "youtube_playlist_id": "PLxSt9YDBipm5VEAfokRKpBEOZj1lE9TV_"
+        }
+      ]
+    },
+    {
+      "id": "13-modern-physics-electronics",
+      "number": 13,
+      "name_bn": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
+      "name_en": "Modern Physics and Electronics",
+      "playlist_id": null,
+      "videos": [],
+      "playlists": [
+        {
+          "title_en": "Physics — Astronomy",
+          "teacher": "Enayet Chowdhury",
+          "youtube_playlist_id": "PLxSt9YDBipm4Ipenex0zPdVI-Gic4Nx34"
+        },
+        {
+          "title_en": "Physics — Semiconductor & Electronics",
+          "teacher": "Mahmudul Hasan Sohag",
+          "youtube_playlist_id": "PLxSt9YDBipm6B2e0qlu_2mEvTu-7NuTCb"
+        }
+      ]
+    },
+    {
+      "id": "14-physics-save-life",
+      "number": 14,
+      "name_bn": "জীবন বাঁচাতে পদার্থবিজ্ঞান",
+      "name_en": "Physics to Save Life",
+      "playlist_id": null,
+      "videos": []
+    }
   ]
 }
