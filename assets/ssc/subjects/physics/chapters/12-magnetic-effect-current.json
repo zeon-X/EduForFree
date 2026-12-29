@@ -1,0 +1,148 @@
+{
+  "id": "12-magnetic-effect-current",
+  "number": 12,
+  "name_bn": "বিদ্যুতের চৌম্বক ক্রিয়া",
+  "name_en": "Magnetic Effect of Current",
+  "videos": [],
+  "playlists": [
+    {
+      "title_en": "Physics — Magnetic Effects of Electric Current and Magnetism",
+      "teacher": "Tusher Chakraborty",
+      "videos": [
+        {
+          "title_en": "01. Introduction to Magnetism | চুম্বকত্ব পরিচিতি | OnnoRokom Pathshala",
+          "youtube_video_id": "al5q1s4Rx-A"
+        },
+        {
+          "title_en": "02. Basic Concept of Magnetic Flux Part 01 | চৌম্বক বলরেখার মৌলিক ধারণা পর্ব ০১",
+          "youtube_video_id": "FrJwGXQZCWQ"
+        },
+        {
+          "title_en": "02. Basic Concept of Magnetic Flux Part 02 | চৌম্বক বলরেখার মৌলিক ধারণা পর্ব ০২",
+          "youtube_video_id": "4K0Gx4xZ8Ho"
+        },
+        {
+          "title_en": "03. Magnetic Field Intensity | চৌম্বক ক্ষেত্র প্রাবল্য | OnnoRokom Pathshala",
+          "youtube_video_id": "qseC07uIUPY"
+        },
+        {
+          "title_en": "04. Magnetic Force | চৌম্বক বল | OnnoRokom Pathshala",
+          "youtube_video_id": "edWry7IygeQ"
+        },
+        {
+          "title_en": "05. Moving Charge in a Magnetic Field Part 01 | চৌম্বক ক্ষেত্রে চার্জের গতি পথের সমীকরণ পর্ব ০১",
+          "youtube_video_id": "Te7NUQFDCK8"
+        },
+        {
+          "title_en": "05. Moving Charge in a Magnetic Field Part 02 | চৌম্বক ক্ষেত্রে চার্জের গতি পথের সমীকরণ পর্ব ০২",
+          "youtube_video_id": "vKz2FCCEqTs"
+        },
+        {
+          "title_en": "06. Magnetic Force on a Current - Carrying Conductor | তড়িৎবাহী তারের ওপর চৌম্বক বল",
+          "youtube_video_id": "b8rHWofPn0Q"
+        },
+        {
+          "title_en": "07. তড়িৎবাহী তারের ওপর চৌম্বক বল এর উদাহরণ | OnnoRokom Pathshala",
+          "youtube_video_id": "LeTzXbxow4c"
+        },
+        {
+          "title_en": "08. সুষম চৌম্বক ক্ষেত্রে তড়িৎবাহী কুন্ডলীর ওপর টর্ক পর্ব ০১ | OnnoRokom Pathshala",
+          "youtube_video_id": "Mdx8NCozMN4"
+        },
+        {
+          "title_en": "08. সুষম চৌম্বক ক্ষেত্রে তড়িৎবাহী কুন্ডলীর ওপর টর্ক পর্ব ০২ | OnnoRokom Pathshala",
+          "youtube_video_id": "bsq9RefVX9I"
+        },
+        {
+          "title_en": "08. সুষম চৌম্বক ক্ষেত্রে তড়িৎবাহী কুন্ডলীর ওপর টর্ক পর্ব ০৩ | OnnoRokom Pathshala",
+          "youtube_video_id": "gKn9TWuO6Q8"
+        },
+        {
+          "title_en": "09. Hall Effect Part 01 | হল প্রভাব পর্ব ০১ | OnnoRokom Pathshala",
+          "youtube_video_id": "DT4YMZT-SOk"
+        },
+        {
+          "title_en": "09. Hall Effect Part 02 | হল প্রভাব পর্ব ০২ | OnnoRokom Pathshala",
+          "youtube_video_id": "fxUQjzROt1g"
+        },
+        {
+          "title_en": "10. Source of Magnetic Field | চৌম্বক ক্ষেত্রের উৎস | OnnoRokom Pathshala",
+          "youtube_video_id": "MvG2CqwlcG8"
+        },
+        {
+          "title_en": "11. The Biot Savart Law Part 01 | বায়োট-স্যাভার্ট এর সূত্র পর্ব ০১ | OnnoRokom Pathshala",
+          "youtube_video_id": "4qFch-0AoR4"
+        },
+        {
+          "title_en": "11. The Biot Savart Law Part 02 | বায়োট-স্যাভার্ট এর সূত্র পর্ব ০২ | OnnoRokom Pathshala",
+          "youtube_video_id": "CjWdJJptYzs"
+        },
+        {
+          "title_en": "11. The Biot Savart Law Part 03 | বায়োট-স্যাভার্ট এর সূত্র পর্ব ০৩ | OnnoRokom Pathshala",
+          "youtube_video_id": "6DauwtycT_k"
+        },
+        {
+          "title_en": "11. The Biot Savart Law Part 04 | বায়োট-স্যাভার্ট এর সূত্র পর্ব ০৪ | OnnoRokom Pathshala",
+          "youtube_video_id": "NhOZ1TdSYFw"
+        },
+        {
+          "title_en": "12. Magnetic force Between to Parallel Current Carrying Conducters",
+          "youtube_video_id": "M28kpOMVy2Y"
+        },
+        {
+          "title_en": "13. Ampere's Law Part 01 | অ্যাম্পিয়ারের সূত্র পর্ব ০১ | OnnoRokom Pathshala",
+          "youtube_video_id": "xoO68XDvUU0"
+        },
+        {
+          "title_en": "13. Ampere's Law Part 02 | অ্যাম্পিয়ারের সূত্র পর্ব ০২ | OnnoRokom Pathshala",
+          "youtube_video_id": "rf309JmUetg"
+        },
+        {
+          "title_en": "13. Ampere's Law Part 03 | অ্যাম্পিয়ারের সূত্র পর্ব ০৩ | OnnoRokom Pathshala",
+          "youtube_video_id": "G19GYJaEL20"
+        },
+        {
+          "title_en": "14. Toroid | টরয়েড | OnnoRokom Pathshala",
+          "youtube_video_id": "r5xAhkHGCg4"
+        },
+        {
+          "title_en": "15. Solenoid | সলিনয়েড | OnnoRokom Pathshala",
+          "youtube_video_id": "oHvLI5i_c3o"
+        },
+        {
+          "title_en": "16. Gauss’s Law | গাউস এর সূত্র | OnnoRokom Pathshala",
+          "youtube_video_id": "LNOAr2KdAEM"
+        },
+        {
+          "title_en": "17. Magnetic Dipole | চৌম্বক দ্বিমেরু | OnnoRokom Pathshala",
+          "youtube_video_id": "ygWd5SKses0"
+        },
+        {
+          "title_en": "18. Magnetic Moment | চৌম্বক ভ্রামক | OnnoRokom Pathshala",
+          "youtube_video_id": "nlKjL-l1lrY"
+        },
+        {
+          "title_en": "19. Single Pole Model | একক মেরু মডেল | OnnoRokom Pathshala",
+          "youtube_video_id": "Er1c16oHP5A"
+        },
+        {
+          "title_en": "20. Di-Pole in a Magnetic Field - Part 01 | চৌম্বক ক্ষেত্রে দ্বিমেরু পর্ব ০১",
+          "youtube_video_id": "uvfB7oxjmxs"
+        },
+        {
+          "title_en": "20. Di-Pole in a Magnetic Field - Part 02 | চৌম্বক ক্ষেত্রে দ্বিমেরু পর্ব ০২",
+          "youtube_video_id": "QAuHWlfUi14"
+        },
+        {
+          "title_en": "21. Magnetic Field intensity for a Di-Pole - P1 | দ্বিমেরুর জন্য চৌম্বক ক্ষেত্র প্রাবল্য পর্ব ০১",
+          "youtube_video_id": "PzUVtrXtOCc"
+        },
+        {
+          "title_en": "21. Magnetic Field intensity for a Di-Pole - P2 | দ্বিমেরুর জন্য চৌম্বক ক্ষেত্র প্রাবল্য পর্ব ০২",
+          "youtube_video_id": "FvMCXo8tT2I"
+        }
+      ],
+      "source_playlist_id": "PLxSt9YDBipm6EeFRjCjtkdcRpQiPweaIf"
+    }
+  ]
+}

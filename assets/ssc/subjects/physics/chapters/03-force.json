@@ -1,0 +1,256 @@
+{
+  "id": "03-force",
+  "number": 3,
+  "name_bn": "বল",
+  "name_en": "Force",
+  "videos": [],
+  "playlists": [
+    {
+      "title_en": "Physics — Newtonian Mechanics (Newton's Law)",
+      "teacher": "Maksudul Hossain Jewel",
+      "videos": [
+        {
+          "title_en": "01. Newton's 1st law Part 01 | নিউটনের প্রথম সূত্র পর্ব ০১ | OnnoRokom Pathshala",
+          "youtube_video_id": "jgsnZoZ-hVg"
+        },
+        {
+          "title_en": "01. Newton's 1st law Part 02 | নিউটনের প্রথম সূত্র পর্ব ০২ | OnnoRokom Pathshala",
+          "youtube_video_id": "idxuC5TzCgU"
+        },
+        {
+          "title_en": "01. Newton's 1st law Part 03 | নিউটনের প্রথম সূত্র পর্ব ০৩ | OnnoRokom Pathshala",
+          "youtube_video_id": "Fl822BDrcN0"
+        },
+        {
+          "title_en": "01. Newton's 1st law Part 04 | নিউটনের প্রথম সূত্র পর্ব ০৪ | OnnoRokom Pathshala",
+          "youtube_video_id": "tsEpmGRwwFw"
+        },
+        {
+          "title_en": "01. Newton's 1st law Part 05 | নিউটনের প্রথম সূত্র পর্ব ০৫ | OnnoRokom Pathshala",
+          "youtube_video_id": "wCc3e1LE9-s"
+        },
+        {
+          "title_en": "02. Newton's 2nd law Part 01 | নিউটনের দ্বিতীয় সূত্র পর্ব ০১ | OnnoRokom Pathshala",
+          "youtube_video_id": "GVoQGv5V-8w"
+        },
+        {
+          "title_en": "02. Newton's 2nd law Part 02 | নিউটনের দ্বিতীয় সূত্র পর্ব ০২ | OnnoRokom Pathshala",
+          "youtube_video_id": "VlSByMqhQGM"
+        },
+        {
+          "title_en": "02. Newton's 2nd law Part 03 | নিউটনের দ্বিতীয় সূত্র পর্ব ০৩ | OnnoRokom Pathshala",
+          "youtube_video_id": "oJogS-Kv-4w"
+        },
+        {
+          "title_en": "02. Newton's 2nd law Part 04 | নিউটনের দ্বিতীয় সূত্র পর্ব ০৪ | OnnoRokom Pathshala",
+          "youtube_video_id": "DkT9szIPS-w"
+        },
+        {
+          "title_en": "02. Newton's 2nd law Part 05 | নিউটনের দ্বিতীয় সূত্র পর্ব ০৫ | OnnoRokom Pathshala",
+          "youtube_video_id": "vrfc3GebITQ"
+        },
+        {
+          "title_en": "03. Newton's 3rd law Part 01 | নিউটনের তৃতীয় সূত্র পর্ব ০১ | OnnoRokom Pathshala",
+          "youtube_video_id": "PlpNd6zcSeU"
+        },
+        {
+          "title_en": "03. Newton's 3rd law Part 02 | নিউটনের তৃতীয় সূত্র পর্ব ০২ | OnnoRokom Pathshala",
+          "youtube_video_id": "U9QRfxy22yM"
+        }
+      ],
+      "source_playlist_id": "PLxSt9YDBipm5HTnpW02GtahazrA22Ijti"
+    },
+    {
+      "title_en": "Physics — Newtonian Mechanics (Conservation of Momentum & Kinetic Energy), Lecture 02",
+      "teacher": "Maksudul Hossain Jewel",
+      "videos": [
+        {
+          "title_en": "01. Center of Gravity Part 01 | ভরকেন্দ্র পর্ব ০১ | OnnoRokom Pathshala",
+          "youtube_video_id": "j1x4niLVbYQ"
+        },
+        {
+          "title_en": "01. Center of Gravity Part 02 | ভরকেন্দ্র পর্ব ০২ | OnnoRokom Pathshala",
+          "youtube_video_id": "PfSONKumv2A"
+        },
+        {
+          "title_en": "01. Center of Gravity Part 03 | ভরকেন্দ্র পর্ব ০৩ | OnnoRokom Pathshala",
+          "youtube_video_id": "Vu1y7BuOIh0"
+        },
+        {
+          "title_en": "01. Center of Gravity Part 04 | ভরকেন্দ্র পর্ব ০৪ | OnnoRokom Pathshala",
+          "youtube_video_id": "Op6xiICaoOo"
+        },
+        {
+          "title_en": "01. Center of Gravity Part 05 | ভরকেন্দ্র পর্ব ০৫ | OnnoRokom Pathshala",
+          "youtube_video_id": "RrstMhs1oPg"
+        },
+        {
+          "title_en": "02. Conservation of Momentum Basic Part 01 | ভরবেগের সংরক্ষণশীলতা পর্ব ০১ | OnnoRokom Pathshala",
+          "youtube_video_id": "JF_BD5zSxPw"
+        },
+        {
+          "title_en": "02. Conservation of Momentum Basic Part 02 | ভরবেগের সংরক্ষণশীলতা পর্ব ০২ | OnnoRokom Pathshala",
+          "youtube_video_id": "qOtMqwZpTrM"
+        },
+        {
+          "title_en": "02. Conservation of Momentum Basic Part 03 | ভরবেগের সংরক্ষণশীলতা পর্ব ০৩ | OnnoRokom Pathshala",
+          "youtube_video_id": "dlEh1U1ei5I"
+        },
+        {
+          "title_en": "02. Conservation of Momentum Basic Part 04 | ভরবেগের সংরক্ষণশীলতা পর্ব ০৪ | OnnoRokom Pathshala",
+          "youtube_video_id": "M0EIukmAe10"
+        },
+        {
+          "title_en": "02. Conservation of Momentum Basic Part 05 | ভরবেগের সংরক্ষণশীলতা পর্ব ০৫ | OnnoRokom Pathshala",
+          "youtube_video_id": "-ZbvpldoW8w"
+        },
+        {
+          "title_en": "02. Conservation of Momentum Basic Part 06 | ভরবেগের সংরক্ষণশীলতা পর্ব ০৬ | OnnoRokom Pathshala",
+          "youtube_video_id": "SE5bmqIBjZY"
+        },
+        {
+          "title_en": "02. Conservation of Momentum Basic Part 07 | ভরবেগের সংরক্ষণশীলতা পর্ব ০৭ | OnnoRokom Pathshala",
+          "youtube_video_id": "hsO2bC-GQXk"
+        }
+      ],
+      "source_playlist_id": "PLxSt9YDBipm5WZFn4QkyWnc2HtnRNGEUT"
+    },
+    {
+      "title_en": "Physics — Gravitation & Gravity",
+      "teacher": "Ratul Khan",
+      "videos": [
+        {
+          "title_en": "01. Gravitation & Gravity | মহাকর্ষ ও অভিকর্ষ | OnnoRokom Pathshala",
+          "youtube_video_id": "T7li11cQtLM"
+        },
+        {
+          "title_en": "02. মুক্তভাবে পড়ন্ত বস্তু এবং গ্যালিলিওর পড়ন্ত বস্তুর সূত্র | OnnoRokom Pathshala",
+          "youtube_video_id": "cGWnOcNDSIY"
+        },
+        {
+          "title_en": "03. Kepler’s Law | কেপলারে সূত্র | OnnoRokom Pathshala",
+          "youtube_video_id": "c1gEZJF3K40"
+        },
+        {
+          "title_en": "04. Newton’s Gravitational Law | নিউটনের মহাকর্ষীয় সূত্র | OnnoRokom Pathshala",
+          "youtube_video_id": "pE1_mIzibWU"
+        },
+        {
+          "title_en": "05. Value of g at Different Places | বিভিন্ন স্থানে g এর মান | OnnoRokom Pathshala",
+          "youtube_video_id": "YuFw7ZcweHY"
+        },
+        {
+          "title_en": "06. Weight, Difference of Weight & Weightlessness Part 01 | ওজন, ওজনের তারতম্য ও ওজনহীনতা পর্ব ০১",
+          "youtube_video_id": "D9v6vOUgvbw"
+        },
+        {
+          "title_en": "06. Weight, Difference of Weight & Weightlessness Part 02 | ওজন, ওজনের তারতম্য ও ওজনহীনতা পর্ব ০২",
+          "youtube_video_id": "ZtWcfOw2Gmo"
+        },
+        {
+          "title_en": "06. Weight, Difference of Weight & Weightlessness Part 03 | ওজন, ওজনের তারতম্য ও ওজনহীনতা পর্ব ০৩",
+          "youtube_video_id": "nC_bAbVwu5I"
+        },
+        {
+          "title_en": "07. Change of Values of g Due to Diurnal Motion | আহ্নিক গতির কারণে g এর মানের পরিবর্তন",
+          "youtube_video_id": "vl3NqzP_Ukw"
+        },
+        {
+          "title_en": "08. Satellite & Artificial Satellite | উপগ্রহ ও কৃত্রিম উপগ্রহ | OnnoRokom Pathshala",
+          "youtube_video_id": "-9YpHTvT6tc"
+        },
+        {
+          "title_en": "09. Gravitational Potential Part 01 | মহাকর্ষীয় বিভব পর্ব ০১ | OnnoRokom Pathshala",
+          "youtube_video_id": "VNOLm5_aFs0"
+        },
+        {
+          "title_en": "09. Gravitational Potential Part 02 | মহাকর্ষীয় বিভব পর্ব ০২ | OnnoRokom Pathshala",
+          "youtube_video_id": "T7XvOSWOuAo"
+        },
+        {
+          "title_en": "10. Escape Velocity | মুক্তিবেগ | OnnoRokom Pathshala",
+          "youtube_video_id": "WEsObGAKdB8"
+        },
+        {
+          "title_en": "11. Problems Related to Potential | বিভব সংক্রান্ত সমস্যা | OnnoRokom Pathshala",
+          "youtube_video_id": "FwpFBJaf464"
+        },
+        {
+          "title_en": "12. Special Problems | বিশেষ সমস্যা | OnnoRokom Pathshala",
+          "youtube_video_id": "0JvpmzzkdP8"
+        }
+      ],
+      "source_playlist_id": "PLxSt9YDBipm6RVBy1J7Vi9LFvMTw70RsK"
+    },
+    {
+      "title_en": "Physics — Gravitation and Gravity, Lecture 01",
+      "teacher": "Maksudul Hossain Jewel",
+      "videos": [
+        {
+          "title_en": "01. Background of Discovery Part 01 | আবিস্কারের পটভূমি পর্ব ০১ | OnnoRokom Pathshala",
+          "youtube_video_id": "0WIW244qlDc"
+        },
+        {
+          "title_en": "01. Background of Discovery Part 02 | আবিস্কারের পটভূমি পর্ব ০২ | OnnoRokom Pathshala",
+          "youtube_video_id": "pfxQw0CSKQY"
+        },
+        {
+          "title_en": "01. Background of Discovery Part 03 | আবিস্কারের পটভূমি পর্ব ০৩ | OnnoRokom Pathshala",
+          "youtube_video_id": "ibAblug8p9w"
+        },
+        {
+          "title_en": "01. Background of Discovery Part 04 | আবিস্কারের পটভূমি পর্ব ০৪ | OnnoRokom Pathshala",
+          "youtube_video_id": "6KidjiuFcBk"
+        },
+        {
+          "title_en": "02. Universal Law of Gravitation Part 01 | মহাকর্ষের সার্বজনীন সূত্র পর্ব ০১ | OnnoRokom Pathshala",
+          "youtube_video_id": "R7OfwMSVkd4"
+        },
+        {
+          "title_en": "02. Universal Law of Gravitation Part 02 | মহাকর্ষের সার্বজনীন সূত্র পর্ব ০২ | OnnoRokom Pathshala",
+          "youtube_video_id": "AunJROYV5aI"
+        },
+        {
+          "title_en": "03. Momentum of Earth | পৃথিবীর ভরবেগ | OnnoRokom Pathshala",
+          "youtube_video_id": "GgPFQqXpFU4"
+        }
+      ],
+      "source_playlist_id": "PLxSt9YDBipm4MwgezVW4b-1yAu6YiuOg6"
+    },
+    {
+      "title_en": "Physics — Gravitation and Gravity, Lecture 02",
+      "teacher": "Maksudul Hossain Jewel",
+      "videos": [
+        {
+          "title_en": "01. Variation of g Part 01 | g-এর পরিবর্তন পর্ব ০১ | OnnoRokom Pathshala",
+          "youtube_video_id": "mIW9bS7jk34"
+        },
+        {
+          "title_en": "01. Variation of g Part 02 | g-এর পরিবর্তন পর্ব ০২ | OnnoRokom Pathshala",
+          "youtube_video_id": "-TJlxYP63VI"
+        },
+        {
+          "title_en": "01. Variation of g Part 03 | g-এর পরিবর্তন পর্ব ০৩ | OnnoRokom Pathshala",
+          "youtube_video_id": "oIHO0jjY8f0"
+        },
+        {
+          "title_en": "02. Centripetal & Centrifugal force P-1 | কেন্দ্রমুখী ও কেন্দ্রবিমুখী বল পর্ব ০১",
+          "youtube_video_id": "2iTad2F6pDc"
+        },
+        {
+          "title_en": "02. Centripetal & Centrifugal force P-2 | কেন্দ্রমুখী ও কেন্দ্রবিমুখী বল পর্ব ০২",
+          "youtube_video_id": "DiWwYY-VELk"
+        },
+        {
+          "title_en": "03. Conservative Force & Potential Part 01 | সংরক্ষণশীল বল বিভব পর্ব ০১ | OnnoRokom Pathshala",
+          "youtube_video_id": "ltGE5FX3fO8"
+        },
+        {
+          "title_en": "03. Conservative Force & Potential Part 02 | সংরক্ষণশীল বল বিভব পর্ব ০২ | OnnoRokom Pathshala",
+          "youtube_video_id": "hLCw8VK1hBA"
+        }
+      ],
+      "source_playlist_id": "PLxSt9YDBipm5zaNO0j_aCLKSgLQMtDYsc"
+    }
+  ]
+}

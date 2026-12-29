@@ -1,0 +1,67 @@
+{
+  "id": "chemistry",
+  "name_en": "Chemistry",
+  "name_bn": "রসায়ন",
+  "chapters": [
+    {
+      "id": "01-concepts-chemistry",
+      "number": 1,
+      "file": "chapters/01-concepts-chemistry.json"
+    },
+    {
+      "id": "02-states-matter",
+      "number": 2,
+      "file": "chapters/02-states-matter.json"
+    },
+    {
+      "id": "03-structure-matter",
+      "number": 3,
+      "file": "chapters/03-structure-matter.json"
+    },
+    {
+      "id": "04-periodic-table",
+      "number": 4,
+      "file": "chapters/04-periodic-table.json"
+    },
+    {
+      "id": "05-chemical-bond",
+      "number": 5,
+      "file": "chapters/05-chemical-bond.json"
+    },
+    {
+      "id": "06-mole-chemical-calculations",
+      "number": 6,
+      "file": "chapters/06-mole-chemical-calculations.json"
+    },
+    {
+      "id": "07-chemical-reactions",
+      "number": 7,
+      "file": "chapters/07-chemical-reactions.json"
+    },
+    {
+      "id": "08-chemistry-energy",
+      "number": 8,
+      "file": "chapters/08-chemistry-energy.json"
+    },
+    {
+      "id": "09-acid-base-balance",
+      "number": 9,
+      "file": "chapters/09-acid-base-balance.json"
+    },
+    {
+      "id": "10-mineral-resources-metals-nonmetals",
+      "number": 10,
+      "file": "chapters/10-mineral-resources-metals-nonmetals.json"
+    },
+    {
+      "id": "11-mineral-resources-fossils",
+      "number": 11,
+      "file": "chapters/11-mineral-resources-fossils.json"
+    },
+    {
+      "id": "12-chemistry-our-lives",
+      "number": 12,
+      "file": "chapters/12-chemistry-our-lives.json"
+    }
+  ]
+}

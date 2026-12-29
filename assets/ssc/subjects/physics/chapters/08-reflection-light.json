@@ -1,0 +1,44 @@
+{
+  "id": "08-reflection-light",
+  "number": 8,
+  "name_bn": "আলোর প্রতিফলন",
+  "name_en": "Reflection of Light",
+  "videos": [],
+  "playlists": [
+    {
+      "title_en": "Physics — Reflection of Light",
+      "teacher": "Enayet Chowdhury",
+      "videos": [
+        {
+          "title_en": "01. Aynabaji with Reflection of Light | আলোর প্রতিফলন নিয়ে আয়নাবাজি",
+          "youtube_video_id": "GLJFWn2x18I"
+        },
+        {
+          "title_en": "02. Plane Mirror | সমতল দর্পণ | OnnoRokom Pathshala",
+          "youtube_video_id": "24LX54C3l6Q"
+        },
+        {
+          "title_en": "03. Spherical Mirror | গোলীয় দর্পণ | OnnoRokom Pathshala",
+          "youtube_video_id": "spzZNT3Tcf8"
+        },
+        {
+          "title_en": "04. Simple Periscope & Optical Square | সরল পেরিস্কোপ এবং অপটিক্যাল স্কয়ার",
+          "youtube_video_id": "E4r3neEpfHE"
+        },
+        {
+          "title_en": "05. Magnification | বিবর্ধন | OnnoRokom Pathshala",
+          "youtube_video_id": "3WKuEeJcdTI"
+        },
+        {
+          "title_en": "06. Other Proved of Plane Mirror | সমতল দর্পণের অন্যান্য প্রমান",
+          "youtube_video_id": "JnWWHuRvp3o"
+        },
+        {
+          "title_en": "07. রশ্মি চিত্রের মাধ্যমে বিম্বের অবস্থান চিহ্নিত করণ | OnnoRokom Pathshala",
+          "youtube_video_id": "fvmlbjlqVo0"
+        }
+      ],
+      "source_playlist_id": "PLxSt9YDBipm5cZz61eGW3UKU7Pxyazd9M"
+    }
+  ]
+}

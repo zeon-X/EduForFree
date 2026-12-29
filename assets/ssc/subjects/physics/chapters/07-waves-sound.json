@@ -1,0 +1,64 @@
+{
+  "id": "07-waves-sound",
+  "number": 7,
+  "name_bn": "তরঙ্গ ও শব্দ",
+  "name_en": "Waves and Sound",
+  "videos": [],
+  "playlists": [
+    {
+      "title_en": "Physics — Periodic Motion [Simple Harmonic Motion (SHM)]",
+      "teacher": "Maksudul Hossain Jewel",
+      "videos": [
+        {
+          "title_en": "01. Periodic Motion | পর্যায়বৃত্ত গতি | OnnoRokom Pathshala",
+          "youtube_video_id": "LVE9SjOd0Hw"
+        },
+        {
+          "title_en": "02. SHM Part 01 | সরল ছন্দিত স্পন্দন পর্ব ০১ | OnnoRokom Pathshala",
+          "youtube_video_id": "3u_UKd8iTTE"
+        },
+        {
+          "title_en": "02. SHM Part 02 | সরল ছন্দিত স্পন্দন পর্ব ০২ | OnnoRokom Pathshala",
+          "youtube_video_id": "Hi6Uo6NQ8Zc"
+        },
+        {
+          "title_en": "02. SHM Part 03 | সরল ছন্দিত স্পন্দন পর্ব ০৩ | OnnoRokom Pathshala",
+          "youtube_video_id": "_uqioK_AnbM"
+        },
+        {
+          "title_en": "02. SHM Part 04 | সরল ছন্দিত স্পন্দন পর্ব ০৪ | OnnoRokom Pathshala",
+          "youtube_video_id": "29RYUx1KUu0"
+        },
+        {
+          "title_en": "03. Phase Part 01 | দশা পর্ব ০১ | OnnoRokom Pathshala",
+          "youtube_video_id": "-o7X58xkiXo"
+        },
+        {
+          "title_en": "03. Phase Part 02 | দশা পর্ব ০২ | OnnoRokom Pathshala",
+          "youtube_video_id": "9iWqKmnK3_0"
+        },
+        {
+          "title_en": "03. Phase Part 03 | দশা পর্ব ০৩ | OnnoRokom Pathshala",
+          "youtube_video_id": "UhJCLSLHi5M"
+        },
+        {
+          "title_en": "03. Phase Part 04 | দশা পর্ব ০৪ | OnnoRokom Pathshala",
+          "youtube_video_id": "bS7SoiY8Gzc"
+        },
+        {
+          "title_en": "04. SHM Differential Equation Part 01 | সরল ছন্দিত স্পন্দনের অন্তরক সমীকরণ পর্ব ০১",
+          "youtube_video_id": "7B3GW6siIVI"
+        },
+        {
+          "title_en": "04. SHM Differential Equation Part 02 | সরল ছন্দিত স্পন্দনের অন্তরক সমীকরণ পর্ব ০২",
+          "youtube_video_id": "kB2OYCRCHRA"
+        },
+        {
+          "title_en": "05. SHM Practical Application | সরল ছন্দিত স্পন্দনের বাস্তব প্রয়োগ | OnnoRokom Pathshala",
+          "youtube_video_id": "9HVn0cLmf3o"
+        }
+      ],
+      "source_playlist_id": "PLxSt9YDBipm593Taxjxo_aUf8ILwKpUDl"
+    }
+  ]
+}

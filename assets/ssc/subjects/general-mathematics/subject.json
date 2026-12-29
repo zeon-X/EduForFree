@@ -1,0 +1,92 @@
+{
+  "id": "general-mathematics",
+  "name_en": "General Mathematics",
+  "name_bn": "সাধারণ গণিত",
+  "chapters": [
+    {
+      "id": "01-real-numbers",
+      "number": 1,
+      "file": "chapters/01-real-numbers.json"
+    },
+    {
+      "id": "02-sets-and-functions",
+      "number": 2,
+      "file": "chapters/02-sets-and-functions.json"
+    },
+    {
+      "id": "03-algebraic-expressions",
+      "number": 3,
+      "file": "chapters/03-algebraic-expressions.json"
+    },
+    {
+      "id": "04-exponents-logarithms",
+      "number": 4,
+      "file": "chapters/04-exponents-logarithms.json"
+    },
+    {
+      "id": "05-equations-one-variable",
+      "number": 5,
+      "file": "chapters/05-equations-one-variable.json"
+    },
+    {
+      "id": "06-lines-angles-triangles",
+      "number": 6,
+      "file": "chapters/06-lines-angles-triangles.json"
+    },
+    {
+      "id": "07-practical-geometry",
+      "number": 7,
+      "file": "chapters/07-practical-geometry.json"
+    },
+    {
+      "id": "08-circle",
+      "number": 8,
+      "file": "chapters/08-circle.json"
+    },
+    {
+      "id": "09-trigonometric-ratio",
+      "number": 9,
+      "file": "chapters/09-trigonometric-ratio.json"
+    },
+    {
+      "id": "10-distance-elevation",
+      "number": 10,
+      "file": "chapters/10-distance-elevation.json"
+    },
+    {
+      "id": "11-algebraic-ratio-proportion",
+      "number": 11,
+      "file": "chapters/11-algebraic-ratio-proportion.json"
+    },
+    {
+      "id": "12-simultaneous-equations",
+      "number": 12,
+      "file": "chapters/12-simultaneous-equations.json"
+    },
+    {
+      "id": "13-finite-series",
+      "number": 13,
+      "file": "chapters/13-finite-series.json"
+    },
+    {
+      "id": "14-ratio-similarity-symmetry",
+      "number": 14,
+      "file": "chapters/14-ratio-similarity-symmetry.json"
+    },
+    {
+      "id": "15-area-theorems-constructions",
+      "number": 15,
+      "file": "chapters/15-area-theorems-constructions.json"
+    },
+    {
+      "id": "16-mensuration",
+      "number": 16,
+      "file": "chapters/16-mensuration.json"
+    },
+    {
+      "id": "17-statistics",
+      "number": 17,
+      "file": "chapters/17-statistics.json"
+    }
+  ]
+}

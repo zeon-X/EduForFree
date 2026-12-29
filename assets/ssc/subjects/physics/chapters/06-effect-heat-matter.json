@@ -1,0 +1,60 @@
+{
+  "id": "06-effect-heat-matter",
+  "number": 6,
+  "name_bn": "বস্তুর ওপর তাপের প্রভাব",
+  "name_en": "Effect of Heat on Matter",
+  "videos": [],
+  "playlists": [
+    {
+      "title_en": "Physics — Thermodynamics",
+      "teacher": "Sourov Bijoy",
+      "videos": [
+        {
+          "title_en": "01. General Discussion about Thermodynamics | তাপ গতিবিদ্যার সাধারণ আলোচনা",
+          "youtube_video_id": "63P4qKc3V8w"
+        },
+        {
+          "title_en": "02. Temperature Scale | তাপমাত্রার স্কেল | OnnoRokom Pathshala",
+          "youtube_video_id": "pJUHbfe-t74"
+        },
+        {
+          "title_en": "03. Relation Between Different Temperature Scales | বিভিন্ন তাপমাত্রার স্কেলের মধ্যে সম্পর্ক",
+          "youtube_video_id": "Jfcff-LpDcI"
+        },
+        {
+          "title_en": "04. 1st Law of Thermodynamics | তাপগতিবিদ্যার প্রথম সূত্র | OnnoRokom Pathshala",
+          "youtube_video_id": "KTn5x5-nfBk"
+        },
+        {
+          "title_en": "05. Uses of 1st law of thermodynamics | তাপগতিবিদ্যার প্রথম সূত্রের ব্যবহার",
+          "youtube_video_id": "D6-f57zKW2I"
+        },
+        {
+          "title_en": "06. Equation for work done | কৃতকাজের সমীকরণ | OnnoRokom Pathshala",
+          "youtube_video_id": "uX7cj9dzZeQ"
+        },
+        {
+          "title_en": "07. Adiabatic process | রুদ্ধতাপীয় প্রক্রিয়া | OnnoRokom Pathshala",
+          "youtube_video_id": "QCcCUImjKLA"
+        },
+        {
+          "title_en": "08. 2nd Law of Thermodynamics | তাপগতিবিদ্যার ২য় সূত্র | OnnoRokom Pathshala",
+          "youtube_video_id": "iIemQlMJLxI"
+        },
+        {
+          "title_en": "09. Entropy | এনট্রপি | OnnoRokom Pathshala",
+          "youtube_video_id": "e3RBNBfq_yY"
+        },
+        {
+          "title_en": "10. Reversible and Non-reversible process | প্রত্যাবর্তী এবং অপ্রত্যাবর্তী প্রক্রিয়া",
+          "youtube_video_id": "LUacLjVUsx4"
+        },
+        {
+          "title_en": "11. Carnot Engine and Refrigerator | কার্নোর ইঞ্জিন এবং কার্নোর রেফ্রিজারেটর",
+          "youtube_video_id": "R6xA5OUAe_g"
+        }
+      ],
+      "source_playlist_id": "PLxSt9YDBipm5gi-ilHoWRnVeuJljCw-2u"
+    }
+  ]
+}

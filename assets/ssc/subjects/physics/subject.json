@@ -1,0 +1,77 @@
+{
+  "id": "physics",
+  "name_en": "Physics",
+  "name_bn": "পদার্থবিজ্ঞান",
+  "chapters": [
+    {
+      "id": "01-physical-quantities-measurement",
+      "number": 1,
+      "file": "chapters/01-physical-quantities-measurement.json"
+    },
+    {
+      "id": "02-motion",
+      "number": 2,
+      "file": "chapters/02-motion.json"
+    },
+    {
+      "id": "03-force",
+      "number": 3,
+      "file": "chapters/03-force.json"
+    },
+    {
+      "id": "04-work-power-energy",
+      "number": 4,
+      "file": "chapters/04-work-power-energy.json"
+    },
+    {
+      "id": "05-state-matter-pressure",
+      "number": 5,
+      "file": "chapters/05-state-matter-pressure.json"
+    },
+    {
+      "id": "06-effect-heat-matter",
+      "number": 6,
+      "file": "chapters/06-effect-heat-matter.json"
+    },
+    {
+      "id": "07-waves-sound",
+      "number": 7,
+      "file": "chapters/07-waves-sound.json"
+    },
+    {
+      "id": "08-reflection-light",
+      "number": 8,
+      "file": "chapters/08-reflection-light.json"
+    },
+    {
+      "id": "09-refraction-light",
+      "number": 9,
+      "file": "chapters/09-refraction-light.json"
+    },
+    {
+      "id": "10-static-electricity",
+      "number": 10,
+      "file": "chapters/10-static-electricity.json"
+    },
+    {
+      "id": "11-current-electricity",
+      "number": 11,
+      "file": "chapters/11-current-electricity.json"
+    },
+    {
+      "id": "12-magnetic-effect-current",
+      "number": 12,
+      "file": "chapters/12-magnetic-effect-current.json"
+    },
+    {
+      "id": "13-modern-physics-electronics",
+      "number": 13,
+      "file": "chapters/13-modern-physics-electronics.json"
+    },
+    {
+      "id": "14-physics-save-life",
+      "number": 14,
+      "file": "chapters/14-physics-save-life.json"
+    }
+  ]
+}

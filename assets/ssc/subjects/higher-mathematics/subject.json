@@ -1,0 +1,77 @@
+{
+  "id": "higher-mathematics",
+  "name_en": "Higher Mathematics",
+  "name_bn": "উচ্চতর গণিত",
+  "chapters": [
+    {
+      "id": "01-sets-and-functions",
+      "number": 1,
+      "file": "chapters/01-sets-and-functions.json"
+    },
+    {
+      "id": "02-algebraic-expressions",
+      "number": 2,
+      "file": "chapters/02-algebraic-expressions.json"
+    },
+    {
+      "id": "03-geometry",
+      "number": 3,
+      "file": "chapters/03-geometry.json"
+    },
+    {
+      "id": "04-geometric-constructions",
+      "number": 4,
+      "file": "chapters/04-geometric-constructions.json"
+    },
+    {
+      "id": "05-equations",
+      "number": 5,
+      "file": "chapters/05-equations.json"
+    },
+    {
+      "id": "06-inequalities",
+      "number": 6,
+      "file": "chapters/06-inequalities.json"
+    },
+    {
+      "id": "07-infinite-series",
+      "number": 7,
+      "file": "chapters/07-infinite-series.json"
+    },
+    {
+      "id": "08-trigonometry",
+      "number": 8,
+      "file": "chapters/08-trigonometry.json"
+    },
+    {
+      "id": "09-exponential-logarithmic-functions",
+      "number": 9,
+      "file": "chapters/09-exponential-logarithmic-functions.json"
+    },
+    {
+      "id": "10-binomial-expansion",
+      "number": 10,
+      "file": "chapters/10-binomial-expansion.json"
+    },
+    {
+      "id": "11-coordinate-geometry",
+      "number": 11,
+      "file": "chapters/11-coordinate-geometry.json"
+    },
+    {
+      "id": "12-planar-vectors",
+      "number": 12,
+      "file": "chapters/12-planar-vectors.json"
+    },
+    {
+      "id": "13-solid-geometry",
+      "number": 13,
+      "file": "chapters/13-solid-geometry.json"
+    },
+    {
+      "id": "14-probability",
+      "number": 14,
+      "file": "chapters/14-probability.json"
+    }
+  ]
+}

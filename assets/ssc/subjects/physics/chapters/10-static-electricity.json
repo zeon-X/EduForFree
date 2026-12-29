@@ -1,0 +1,80 @@
+{
+  "id": "10-static-electricity",
+  "number": 10,
+  "name_bn": "স্থির বিদ্যুৎ",
+  "name_en": "Static Electricity",
+  "videos": [],
+  "playlists": [
+    {
+      "title_en": "Physics — Statical Electricity, Lecture 02",
+      "teacher": "Shaon Das",
+      "videos": [
+        {
+          "title_en": "01. Gauss's law Part 01_Coulomb's law | গাউসের সূত্র পর্ব ০১_কুলম্বের সূত্র | OnnoRokom Pathshala",
+          "youtube_video_id": "0gBD0GyuOeQ"
+        },
+        {
+          "title_en": "01. Gauss's law Part 02_Perpendicular Component of Vector | গাউসের সূত্র পর্ব ০২_ভেক্টরের লম্ব উপাংশ",
+          "youtube_video_id": "gXqQ2K_or1s"
+        },
+        {
+          "title_en": "02. Gauss's law Part 03_Vector Components | গাউসের সূত্র পর্ব ০৩_ভেক্টর উপাংশ",
+          "youtube_video_id": "HJj99FjuPjk"
+        },
+        {
+          "title_en": "03. Electric Flux Part 01_Field Line 1 | তড়িৎ ফ্লাক্স পর্ব ০১_ফিল্ড লাইন ১ | OnnoRokom Pathshala",
+          "youtube_video_id": "E8wXS25PNNw"
+        },
+        {
+          "title_en": "03. Electric Flux Part 02_Field Line 2 | তড়িৎ ফ্লাক্স পর্ব ০২_ফিল্ড লাইন ২ | OnnoRokom Pathshala",
+          "youtube_video_id": "zlMUs5EqGZg"
+        },
+        {
+          "title_en": "04. Electric Flux Part 03_Area Vector | তড়িৎ ফ্লাক্স পর্ব ০৩_এরিয়া ভেক্টর | OnnoRokom Pathshala",
+          "youtube_video_id": "AARFPwO_4Yg"
+        },
+        {
+          "title_en": "05. Electric Flux Part 04_Flux | তড়িৎ ফ্লাক্স পর্ব ০৪_ফ্লাক্স | OnnoRokom Pathshala",
+          "youtube_video_id": "d5h5DTA4yqc"
+        },
+        {
+          "title_en": "06. Electric Flux Part 05_Dot Product | তড়িৎ ফ্লাক্স পর্ব ০৫_ডট গুণফল | OnnoRokom Pathshala",
+          "youtube_video_id": "r4ADSD6NS_g"
+        },
+        {
+          "title_en": "07. Gauss's Law Part 01 | গাউসের সূত্র পর্ব ০১ | OnnoRokom Pathshala",
+          "youtube_video_id": "Mt-8-hZOpfU"
+        },
+        {
+          "title_en": "07. Gauss's Law Part 02 | গাউসের সূত্র পর্ব ০২ | OnnoRokom Pathshala",
+          "youtube_video_id": "dgyRX5Hojgo"
+        },
+        {
+          "title_en": "08. Gauss's Law Part 03_Hollow Sphere 1 | গাউসের সূত্র পর্ব ০৩ _ফাঁপা গোলকের ক্ষেত্রপ্রাবল্য ১",
+          "youtube_video_id": "xMA1sjlGVs4"
+        },
+        {
+          "title_en": "08. Gauss's Law Part 03_Hollow Sphere 2 | গাউসের সূত্র পর্ব ০৩ _ফাঁপা গোলকের ক্ষেত্রপ্রাবল্য ২",
+          "youtube_video_id": "T4MuYVlVmuI"
+        },
+        {
+          "title_en": "08. Gauss's Law Part 03_Hollow Sphere 3 | গাউসের সূত্র পর্ব ০৩ _ফাঁপা গোলকের ক্ষেত্রপ্রাবল্য ৩",
+          "youtube_video_id": "w4Lho9cvw_8"
+        },
+        {
+          "title_en": "09. Gauss's Law Part 06_Solid Sphere 1 | গাউসের সূত্র পর্ব ০৬_নিরেট গোলকের ক্ষেত্রপ্রাবল্য ১",
+          "youtube_video_id": "AF2hl9Yu0bI"
+        },
+        {
+          "title_en": "09. Gauss's Law Part 06_Solid Sphere 2 | গাউসের সূত্র পর্ব ০৬_নিরেট গোলকের ক্ষেত্রপ্রাবল্য ২",
+          "youtube_video_id": "Q8m8doabVB0"
+        },
+        {
+          "title_en": "10. Gauss's Law Part 08_Infinite Wire | গাউসের সূত্র পর্ব ০৮_অসীম তারের ক্ষেত্রপ্রাবল্য",
+          "youtube_video_id": "sRX3M2H5b8s"
+        }
+      ],
+      "source_playlist_id": "PLxSt9YDBipm4h8VOMwGov15a0kydWKBj2"
+    }
+  ]
+}

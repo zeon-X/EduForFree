@@ -1,0 +1,64 @@
+{
+  "id": "11-current-electricity",
+  "number": 11,
+  "name_bn": "চল বিদ্যুৎ",
+  "name_en": "Current Electricity",
+  "videos": [],
+  "playlists": [
+    {
+      "title_en": "Physics — Current Electricity",
+      "teacher": "Ratul Khan",
+      "videos": [
+        {
+          "title_en": "01. চল তড়িৎ এর সাধারণ আলোচনা (পরিবাহী, অপরিবাহী এবং অর্ধপরিবাহী) | OnnoRokom Pathshala",
+          "youtube_video_id": "xK3k9bw-vN4"
+        },
+        {
+          "title_en": "02. Characteristic of Conductor, Insulator & Semiconductor | পরিবাহী, অপরিবাহী এবং অর্ধপরিবাহীর ধর্ম",
+          "youtube_video_id": "HijaET6bGAE"
+        },
+        {
+          "title_en": "03. Current | তড়িৎ প্রবাহ | OnnoRokom Pathshala",
+          "youtube_video_id": "paed6qRxGow"
+        },
+        {
+          "title_en": "04. Ohm's Law | ওহম এর সূত্র | OnnoRokom Pathshala",
+          "youtube_video_id": "1pm6K-a7l3g"
+        },
+        {
+          "title_en": "05. Resistance Part 01 | পরিবাহীর রোধ পর্ব ০১ | OnnoRokom Pathshala",
+          "youtube_video_id": "Tqnw-6PxLaA"
+        },
+        {
+          "title_en": "05. Resistance Part 02 | পরিবাহীর রোধ পর্ব ০২ | OnnoRokom Pathshala",
+          "youtube_video_id": "RiS0RWlrik0"
+        },
+        {
+          "title_en": "06. Series Connection | শ্রেণী সমবায় | OnnoRokom Pathshala",
+          "youtube_video_id": "NXpJdB6r918"
+        },
+        {
+          "title_en": "07. Parallel Connection | সমান্তরাল সমবায় | OnnoRokom Pathshala",
+          "youtube_video_id": "LFS1kroQmVo"
+        },
+        {
+          "title_en": "08. তুল্য রোধ, প্রবাহ, বিভব পার্থক্য নির্ণয় পর্ব ০১ | OnnoRokom Pathshala",
+          "youtube_video_id": "NMb8sIqSOkc"
+        },
+        {
+          "title_en": "08. তুল্য রোধ, প্রবাহ, বিভব পার্থক্য নির্ণয় পর্ব ০২ | OnnoRokom Pathshala",
+          "youtube_video_id": "zpVMMFK9X5A"
+        },
+        {
+          "title_en": "08. তুল্য রোধ, প্রবাহ, বিভব পার্থক্য নির্ণয় পর্ব ০৩ | OnnoRokom Pathshala",
+          "youtube_video_id": "vH-VQJcWD48"
+        },
+        {
+          "title_en": "09. Galvanometer, Ammeter, Voltmeter | গ্যালভানোমিটার, অ্যামিটার, ভোল্টমিটার",
+          "youtube_video_id": "deo0teidlyc"
+        }
+      ],
+      "source_playlist_id": "PLxSt9YDBipm5KlnBk5hfseR0yQdgs5ZUu"
+    }
+  ]
+}

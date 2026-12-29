@@ -1,0 +1,77 @@
+{
+  "id": "biology",
+  "name_en": "Biology",
+  "name_bn": "জীববিজ্ঞান",
+  "chapters": [
+    {
+      "id": "01-lessons-life",
+      "number": 1,
+      "file": "chapters/01-lessons-life.json"
+    },
+    {
+      "id": "02-cells-tissues",
+      "number": 2,
+      "file": "chapters/02-cells-tissues.json"
+    },
+    {
+      "id": "03-cell-division",
+      "number": 3,
+      "file": "chapters/03-cell-division.json"
+    },
+    {
+      "id": "04-bioenergetics",
+      "number": 4,
+      "file": "chapters/04-bioenergetics.json"
+    },
+    {
+      "id": "05-food-nutrition-digestion",
+      "number": 5,
+      "file": "chapters/05-food-nutrition-digestion.json"
+    },
+    {
+      "id": "06-transport-organisms",
+      "number": 6,
+      "file": "chapters/06-transport-organisms.json"
+    },
+    {
+      "id": "07-gaseous-exchange",
+      "number": 7,
+      "file": "chapters/07-gaseous-exchange.json"
+    },
+    {
+      "id": "08-excretion",
+      "number": 8,
+      "file": "chapters/08-excretion.json"
+    },
+    {
+      "id": "09-support-movement",
+      "number": 9,
+      "file": "chapters/09-support-movement.json"
+    },
+    {
+      "id": "10-coordination",
+      "number": 10,
+      "file": "chapters/10-coordination.json"
+    },
+    {
+      "id": "11-reproduction-organisms",
+      "number": 11,
+      "file": "chapters/11-reproduction-organisms.json"
+    },
+    {
+      "id": "12-heredity-evolution",
+      "number": 12,
+      "file": "chapters/12-heredity-evolution.json"
+    },
+    {
+      "id": "13-environment-organisms",
+      "number": 13,
+      "file": "chapters/13-environment-organisms.json"
+    },
+    {
+      "id": "14-biotechnology",
+      "number": 14,
+      "file": "chapters/14-biotechnology.json"
+    }
+  ]
+}

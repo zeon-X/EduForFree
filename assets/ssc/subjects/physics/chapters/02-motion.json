@@ -1,0 +1,52 @@
+{
+  "id": "02-motion",
+  "number": 2,
+  "name_bn": "গতি",
+  "name_en": "Motion",
+  "videos": [],
+  "playlists": [
+    {
+      "title_en": "Physics — Dynamics",
+      "teacher": "Niaz Morshed",
+      "videos": [
+        {
+          "title_en": "01. Introduction of Dynamics | গতিবিদ্যা এর সূচনা | OnnoRokom Pathshala",
+          "youtube_video_id": "JTb6Rs4ZIcI"
+        },
+        {
+          "title_en": "02. Introduction of Linear Motion | একমাত্রিক গতির সূচনা | OnnoRokom Pathshala",
+          "youtube_video_id": "p0Rc3GcSz2o"
+        },
+        {
+          "title_en": "03. Mathematics of Linear Motion | একমাত্রিক গতির কিছু সমস্যা ও সমাধান",
+          "youtube_video_id": "NaqK4OMUGRU"
+        },
+        {
+          "title_en": "04. Graphs of Linear Motion | একমাত্রিক গতির লেখচিত্র | OnnoRokom Pathshala",
+          "youtube_video_id": "qTaoeE-3Le4"
+        },
+        {
+          "title_en": "05. Relative Velocity | আপেক্ষিক বেগ | OnnoRokom Pathshala",
+          "youtube_video_id": "Wj8CLwi6iAo"
+        },
+        {
+          "title_en": "06. Introduction of Projectile Motion | প্রাসের গতির সূচনা | OnnoRokom Pathshala",
+          "youtube_video_id": "1jS4sowQf9g"
+        },
+        {
+          "title_en": "07. Formula of Projectile | প্রাসের সূত্র সমূহ | OnnoRokom Pathshala",
+          "youtube_video_id": "pFGBJqojF44"
+        },
+        {
+          "title_en": "08. Mathematics of projectile | প্রাসের গাণিতিক সমস্যা ও সমাধান",
+          "youtube_video_id": "sXc4HLZvDUs"
+        },
+        {
+          "title_en": "09. Various Types of Projectile | বিভিন্ন প্রকারের প্রাসের গতি | OnnoRokom Pathshala",
+          "youtube_video_id": "u53miendGNY"
+        }
+      ],
+      "source_playlist_id": "PLxSt9YDBipm691XHRPE0twpSlPV22qVqP"
+    }
+  ]
+}

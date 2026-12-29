@@ -4,9 +4,6 @@ const courseCache = new Map();
 let courseIndex = [];
 let currentSubject = null;
 let currentCourse = null;
-let currentYoutubePlayer = null;
-let youtubeApiPromise = null;
-let currentPlaylistVideos = [];
 
 const subjectIcons = {
   "general-mathematics": "＋",
@@ -25,8 +22,12 @@ async function fetchJson(url) {
 async function loadCourse(subject) {
   if (courseCache.has(subject.id)) return courseCache.get(subject.id);
   const course = await fetchJson(`assets/ssc/${subject.data_file}`);
-  courseCache.set(subject.id, course);
-  return course;
+  const chapters = await Promise.all(course.chapters.map(chapter =>
+    fetchJson(`assets/ssc/subjects/${subject.id}/${chapter.file}`)
+  ));
+  const loadedCourse = { ...course, chapters };
+  courseCache.set(subject.id, loadedCourse);
+  return loadedCourse;
 }
 
 function renderSubjects() {
@@ -110,25 +111,30 @@ function toggleChapter(chapterId) {
   document.querySelector("#queue-count").textContent = `${playlists.length} PLAYLIST${playlists.length === 1 ? "" : "S"}${videos.length ? ` · ${videos.length} VIDEOS` : ""}`;
   if (itemCount) {
     panel.innerHTML = [
-      playlists.length ? `
+      playlists.length > 1 ? `
       <label class="playlist-picker-label" for="playlist-picker-${chapter.id}">CHOOSE A PLAYLIST</label>
       <select class="playlist-picker" id="playlist-picker-${chapter.id}">
         <option value="">Select a teacher or playlist</option>
-        ${playlists.map((playlist, index) => `<option value="${index}">${playlist.title_en || playlist.title_bn || `Playlist ${index + 1}`} — ${playlist.teacher || "YouTube playlist"}</option>`).join("")}
+        ${playlists.map((playlist, index) => `<option value="${index}">${playlist.title_en || playlist.title_bn || `Playlist ${index + 1}`}${playlist.teacher ? ` — ${playlist.teacher}` : ""}</option>`).join("")}
       </select>
       <p class="playlist-order-note">Choose a playlist to see its videos in order.</p>
-      <div class="playlist-video-list"><div class="chapter-empty">Select a playlist to load its videos.</div></div>` : "",
+      <div class="playlist-video-list"><div class="chapter-empty">Select a playlist to load its videos.</div></div>` : playlists.length === 1 ? `
+      <div class="single-playlist-label">${playlists[0].title_en || playlists[0].title_bn || "YouTube playlist"}<small>${playlists[0].teacher || ""}</small></div>
+      <div class="playlist-video-list"><div class="chapter-empty">Loading playlist videos…</div></div>` : "",
       ...videos.map((video, index) => `
       <button class="video-item" type="button" data-video="${index}">
         <span class="video-play">▶</span>
-        <span><strong>${video.title_bn || video.title_en || `Video ${index + 1}`}</strong><small>${video.teacher || (video.title_en && video.title_bn ? video.title_en : video.youtube_playlist_id ? "YouTube playlist" : `Video ${index + 1}`)}</small></span>
+        <span><strong>${video.title_bn || video.title_en || `Video ${index + 1}`}</strong><small>${video.teacher || (video.title_en && video.title_bn ? video.title_en : `Video ${index + 1}`)}</small></span>
       </button>`)
     ].join("");
     const picker = panel.querySelector(".playlist-picker");
     picker?.addEventListener("change", () => {
       if (!picker.value) return;
-      loadPlaylist(chapter, playlists[Number(picker.value)], picker, panel.querySelector(".playlist-video-list"));
+      loadPlaylist(chapter, playlists[Number(picker.value)], panel.querySelector(".playlist-video-list"));
     });
+    if (playlists.length === 1) {
+      loadPlaylist(chapter, playlists[0], panel.querySelector(".playlist-video-list"));
+    }
     panel.querySelectorAll(".video-item").forEach(button => {
       button.addEventListener("click", () => playVideo(chapter, videos[Number(button.dataset.video)], button));
     });
@@ -138,121 +144,39 @@ function toggleChapter(chapterId) {
 }
 
 function resetPlayer() {
-  currentYoutubePlayer?.destroy?.();
-  currentYoutubePlayer = null;
-  currentPlaylistVideos = [];
   document.querySelector("#video-frame").innerHTML = '<div class="video-placeholder"><div class="play-symbol">▶</div><span>YOUR VIDEO LESSON</span><b id="video-placeholder-title">Choose a lesson to begin</b><small>YouTube lessons will play here</small></div>';
   document.querySelector("#video-caption").textContent = "Choose a chapter and video from the playlist to begin.";
-}
-
-function loadYoutubeIframeApi() {
-  if (window.YT?.Player) return Promise.resolve(window.YT);
-  if (youtubeApiPromise) return youtubeApiPromise;
-  youtubeApiPromise = new Promise((resolve, reject) => {
-    const previousReady = window.onYouTubeIframeAPIReady;
-    window.onYouTubeIframeAPIReady = () => {
-      previousReady?.();
-      resolve(window.YT);
-    };
-    const script = document.createElement("script");
-    script.src = "https://www.youtube.com/iframe_api";
-    script.onerror = () => reject(new Error("YouTube player API could not be loaded."));
-    document.head.append(script);
-  });
-  return youtubeApiPromise;
 }
 
 function escapeHtml(value) {
   return String(value).replace(/[&<>"']/g, char => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]);
 }
 
-async function fetchVideoTitle(videoId) {
-  const videoUrl = `https://www.youtube.com/watch?v=${encodeURIComponent(videoId)}`;
-  const response = await fetch(`https://www.youtube.com/oembed?url=${encodeURIComponent(videoUrl)}&format=json`);
-  if (!response.ok) throw new Error(`Could not load title for ${videoId}`);
-  const metadata = await response.json();
-  return metadata.title;
-}
-
-async function renderPlaylistVideos(chapter, playlist, ids, listElement) {
-  if (!ids.length) {
-    listElement.innerHTML = '<div class="chapter-empty">YouTube did not return any videos for this playlist.</div>';
+function renderPlaylistVideos(chapter, playlist, listElement) {
+  const videos = playlist.videos ?? [];
+  if (!videos.length) {
+    listElement.innerHTML = '<div class="chapter-empty">No video links have been added to this playlist yet.</div>';
     return;
   }
-
-  listElement.innerHTML = '<div class="chapter-empty">Loading video titles…</div>';
-  const videos = [];
-  for (let start = 0; start < ids.length; start += 4) {
-    const batch = ids.slice(start, start + 4);
-    const titles = await Promise.all(batch.map(id => fetchVideoTitle(id).catch(() => null)));
-    titles.forEach((title, offset) => videos.push({ id: batch[offset], title: title || `Video ${String(start + offset + 1).padStart(2, "0")}` }));
-  }
-  currentPlaylistVideos = videos;
   listElement.innerHTML = videos.map((video, index) => `
     <button class="video-item playlist-video-item" type="button" data-playlist-video="${index}">
       <span class="video-play">▶</span>
-      <span><strong>${escapeHtml(video.title)}</strong><small>Video ${String(index + 1).padStart(2, "0")} · ${escapeHtml(playlist.teacher || "YouTube playlist")}</small></span>
+      <span><strong>${escapeHtml(video.title_en || video.title_bn || `Video ${index + 1}`)}</strong><small>Video ${String(index + 1).padStart(2, "0")}${playlist.teacher ? ` · ${escapeHtml(playlist.teacher)}` : ""}</small></span>
     </button>`).join("");
   listElement.querySelectorAll(".playlist-video-item").forEach(button => {
     button.addEventListener("click", () => {
       const index = Number(button.dataset.playlistVideo);
-      currentYoutubePlayer?.playVideoAt(index);
-      listElement.querySelectorAll(".playlist-video-item").forEach(item => item.classList.toggle("active", item === button));
-      document.querySelector("#video-caption").textContent = `${currentSubject.name_en} / Chapter ${chapter.number}: ${chapter.name_en} / ${currentPlaylistVideos[index].title}`;
+      playVideo(chapter, videos[index], button, videos, playlist.source_playlist_id, index);
     });
   });
   document.querySelector("#queue-count").textContent = `${videos.length} VIDEOS · IN ORDER`;
 }
 
-async function loadPlaylist(chapter, playlist, picker, listElement) {
-  const playlistId = playlist.youtube_playlist_id;
-  if (!playlistId) return;
-  currentYoutubePlayer?.destroy?.();
-  currentYoutubePlayer = null;
-  currentPlaylistVideos = [];
-  picker.disabled = true;
-  listElement.innerHTML = '<div class="chapter-empty">Loading this playlist…</div>';
-  document.querySelector("#video-caption").textContent = `${currentSubject.name_en} / Chapter ${chapter.number}: ${chapter.name_en} / ${playlist.title_en}`;
-
-  try {
-    const YT = await loadYoutubeIframeApi();
-    document.querySelector("#video-frame").innerHTML = '<div id="youtube-player"></div>';
-    currentYoutubePlayer = new YT.Player("youtube-player", {
-      width: "100%",
-      height: "100%",
-      playerVars: { listType: "playlist", list: playlistId, autoplay: 0, playsinline: 1, rel: 0, origin: window.location.origin },
-      events: {
-        onReady(event) {
-          event.target.setShuffle(false);
-          event.target.cuePlaylist({ listType: "playlist", list: playlistId, index: 0 });
-        },
-        onStateChange(event) {
-          if (currentYoutubePlayer !== event.target) return;
-          if (event.data === YT.PlayerState.CUED && !currentPlaylistVideos.length) {
-            const ids = event.target.getPlaylist() || [];
-            renderPlaylistVideos(chapter, playlist, ids, listElement).catch(error => {
-              console.error(error);
-              listElement.innerHTML = '<div class="chapter-empty">Could not load this playlist’s video titles. You can still play videos from the YouTube controls.</div>';
-            });
-          }
-          if (event.data === YT.PlayerState.PLAYING || event.data === YT.PlayerState.CUED) {
-            const index = event.target.getPlaylistIndex();
-            const selected = listElement.querySelector(`[data-playlist-video="${index}"]`);
-            if (selected) listElement.querySelectorAll(".playlist-video-item").forEach(item => item.classList.toggle("active", item === selected));
-            if (currentPlaylistVideos[index]) document.querySelector("#video-caption").textContent = `${currentSubject.name_en} / Chapter ${chapter.number}: ${chapter.name_en} / ${currentPlaylistVideos[index].title}`;
-          }
-        }
-      }
-    });
-  } catch (error) {
-    console.error(error);
-    listElement.innerHTML = '<div class="chapter-empty">Could not load this playlist. Check your connection and try again.</div>';
-  } finally {
-    picker.disabled = false;
-  }
+function loadPlaylist(chapter, playlist, listElement) {
+  renderPlaylistVideos(chapter, playlist, listElement);
 }
 
-function playVideo(chapter, video, button) {
+function playVideo(chapter, video, button, sequence = null, sourcePlaylistId = null, sequenceIndex = 0) {
   const videoId = video.youtube_video_id;
   const title = video.title_en || video.title_bn || `Video ${video.number ?? ""}`;
   if (!videoId) {
@@ -262,14 +186,16 @@ function playVideo(chapter, video, button) {
     return;
   }
 
-  videoList.querySelectorAll(".video-item").forEach(item => item.classList.toggle("active", item === button));
-  videoList.querySelectorAll(".playlist-picker").forEach(picker => {
-    if (picker !== button) picker.value = "";
-  });
-  button.classList?.add("active");
-  currentYoutubePlayer?.destroy?.();
-  currentYoutubePlayer = null;
-  document.querySelector("#video-frame").innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(videoId)}?autoplay=1" title="${title.replaceAll('"', "&quot;")}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
+  const activeList = button.closest(".playlist-video-list") || button.closest(".chapter-videos") || videoList;
+  activeList.querySelectorAll(".video-item").forEach(item => item.classList.toggle("active", item === button));
+  let queueParams = "";
+  if (sourcePlaylistId) {
+    queueParams = `&list=${encodeURIComponent(sourcePlaylistId)}&index=${sequenceIndex + 1}`;
+  } else if (sequence?.length > 1) {
+    const ids = sequence.map(item => item.youtube_video_id).join(",");
+    queueParams = `&playlist=${encodeURIComponent(ids)}`;
+  }
+  document.querySelector("#video-frame").innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(videoId)}?autoplay=1${queueParams}" title="${escapeHtml(title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
   document.querySelector("#video-caption").textContent = `${currentSubject.name_en} / Chapter ${chapter.number}: ${chapter.name_en} / ${title}`;
   document.querySelector("#player").scrollIntoView({ behavior: "smooth", block: "start" });
 }

@@ -1,0 +1,79 @@
+{
+  "id": "04-work-power-energy",
+  "number": 4,
+  "name_bn": "কাজ, ক্ষমতা ও শক্তি",
+  "name_en": "Work, Power and Energy",
+  "videos": [],
+  "playlists": [
+    {
+      "title_en": "Physics — Work, Energy & Power",
+      "teacher": "Ratul Khan",
+      "videos": [
+        {
+          "title_en": "01  Work done by a constant force | ধ্রুব বল দারা কৃতকাজ | OnnoRokom Pathshala",
+          "youtube_video_id": "mhBbT7mmKFg"
+        },
+        {
+          "title_en": "02  Positive and negative work | ধনাত্মক ও ঋনাত্মক কাজ | OnnoRokom Pathshala",
+          "youtube_video_id": "jhKWg_yzXD8"
+        },
+        {
+          "title_en": "03  Work done by a variable force | পরিবর্তনশীল বল দ্বারা কৃতকাজ | OnnoRokom Pathshala",
+          "youtube_video_id": "7vEB89abiss"
+        },
+        {
+          "title_en": "04  Kinetic energy and work energy theorem | গতিশক্তি ও কাজ-শক্তি উপপাদ্য",
+          "youtube_video_id": "_W5_mCEqPB4"
+        },
+        {
+          "title_en": "05  Potential energy | স্থিতি শক্তি | OnnoRokom Pathshala",
+          "youtube_video_id": "ppuiEmZBvIA"
+        },
+        {
+          "title_en": "06  Principle of conservation of mechanical energy | যান্ত্রিক শক্তির নিত্যতা",
+          "youtube_video_id": "TyOIQ8rUPFo"
+        },
+        {
+          "title_en": "07  Conservative force and Non conservative force | সংরক্ষণশীল ও অসংরক্ষণশীল বল",
+          "youtube_video_id": "JfbnD5VOh0s"
+        },
+        {
+          "title_en": "08  Power and efficiency | ক্ষমতা এবং কর্মদক্ষতা | OnnoRokom Pathshala",
+          "youtube_video_id": "NMngq16OsbM"
+        },
+        {
+          "title_en": "09  Mathematical problem Part 01 | গাণিতিক সমস্যা-পর্ব-০১ | OnnoRokom Pathshala",
+          "youtube_video_id": "_GYRlw1jqAo"
+        },
+        {
+          "title_en": "09  Mathematical problem Part 02 | গাণিতিক সমস্যা-পর্ব-০২ | OnnoRokom Pathshala",
+          "youtube_video_id": "iOvwNr2MpGc"
+        },
+        {
+          "title_en": "09  Mathematical problem Part 03 | গাণিতিক সমস্যা-পর্ব-০৩ | OnnoRokom Pathshala",
+          "youtube_video_id": "Gmtn16zNlgA"
+        }
+      ],
+      "source_playlist_id": "PLxSt9YDBipm5sKLI3HfguhSdsshe5D1Fw"
+    },
+    {
+      "title_en": "Physics HSC — Emptying a Well or a Tank",
+      "teacher": "Ratul Khan",
+      "videos": [
+        {
+          "title_en": "Emptying a Well or a Tank Part 01 | কূয়া বা চৌবাচ্চা খালি করা সংক্রান্ত সমস্যা পর্ব ০১",
+          "youtube_video_id": "Nwp95xs05a0"
+        },
+        {
+          "title_en": "Emptying a Well or a Tank Part 02 | কূয়া বা চৌবাচ্চা খালি করা সংক্রান্ত সমস্যা পর্ব ০২",
+          "youtube_video_id": "zkR1cMipa5A"
+        },
+        {
+          "title_en": "Emptying a Well or a Tank Part 03 | কূয়া বা চৌবাচ্চা খালি করা সংক্রান্ত সমস্যা পর্ব ০৩",
+          "youtube_video_id": "gO-Dxf1tETk"
+        }
+      ],
+      "source_playlist_id": "PLxSt9YDBipm5eugWLVzCgw5g_lam6YAi3"
+    }
+  ]
+}

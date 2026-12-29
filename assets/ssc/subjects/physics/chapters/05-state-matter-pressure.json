@@ -1,0 +1,57 @@
+{
+  "id": "05-state-matter-pressure",
+  "number": 5,
+  "name_bn": "পদার্থের অবস্থা ও চাপ",
+  "name_en": "State of Matter and Pressure",
+  "videos": [
+    {
+      "title_en": "13. All about Density",
+      "title_bn": "ঘনত্বের রকম সকম",
+      "youtube_video_id": "4CxKqFFnhfg",
+      "published_at": "2017-09-23"
+    },
+    {
+      "title_en": "15. Measuring Atmospheric Pressure with a Mercury Column",
+      "title_bn": "পারদ স্তম্ভের সাহায্যে বায়ুমণ্ডলীয় চাপ নির্ণয়",
+      "youtube_video_id": "Tm0N7Wab-X0",
+      "published_at": "2017-10-04"
+    }
+  ],
+  "playlists": [
+    {
+      "title_en": "Physics — Structural Properties of Matter",
+      "teacher": "Ratul Khan",
+      "videos": [
+        {
+          "title_en": "01. Elasticity Part 01 | স্থিতিস্থাপকতা পর্ব ০১ | OnnoRokom Pathshala",
+          "youtube_video_id": "jlvQHZAkXJc"
+        },
+        {
+          "title_en": "01. Elasticity Part 02 | স্থিতিস্থাপকতা পর্ব ০২ | OnnoRokom Pathshala",
+          "youtube_video_id": "EK6-TgNZALM"
+        },
+        {
+          "title_en": "01. Elasticity Part 03 | স্থিতিস্থাপকতা পর্ব ০৩ | OnnoRokom Pathshala",
+          "youtube_video_id": "7-wF0JpsFwI"
+        },
+        {
+          "title_en": "02. Surface Tension Part 01 | পৃষ্ঠটান পর্ব ০১ | OnnoRokom Pathshala",
+          "youtube_video_id": "xEY1L4YhRAU"
+        },
+        {
+          "title_en": "02. Surface Tension Part 02 | পৃষ্ঠটান পর্ব ০২ | OnnoRokom Pathshala",
+          "youtube_video_id": "5F38Bx3BXfc"
+        },
+        {
+          "title_en": "02. Surface Tension Part 03 | পৃষ্ঠটান পর্ব ০৩ | OnnoRokom Pathshala",
+          "youtube_video_id": "jQ1kqBB1m7A"
+        },
+        {
+          "title_en": "03. Viscosity | সান্দ্রতা | OnnoRokom Pathshala",
+          "youtube_video_id": "2roO1pfkVcM"
+        }
+      ],
+      "source_playlist_id": "PLxSt9YDBipm6O_ewk5GPDMkLJokDXRUIA"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "09-refraction-light",
+  "number": 9,
+  "name_bn": "আলোর প্রতিসরণ",
+  "name_en": "Refraction of Light",
+  "videos": [],
+  "playlists": [
+    {
+      "title_en": "Refraction of Light — Selected Videos",
+      "videos": [
+        {
+          "title_en": "Refraction of Light | আলোর প্রতিসরণ | SSC Physics Chapter 9 | Part 1",
+          "youtube_video_id": "pzJdojQ1Tk4"
+        },
+        {
+          "title_en": "Lens | Refraction of Light | আলোর প্রতিসরণ | SSC Physics Chapter 9 | Part 2",
+          "youtube_video_id": "oOiXw53SJ-I"
+        },
+        {
+          "title_en": "অবতল লেন্সে রশ্মিচিত্র | Images on Concave Lens | Fahad Sir",
+          "youtube_video_id": "1L5f-FHHrbg"
+        },
+        {
+          "title_en": "উত্তল লেন্সে রশ্মিচিত্র | Images on Convex Lens | Fahad Sir | SSC Physics",
+          "youtube_video_id": "iufE5ne71yc"
+        },
+        {
+          "title_en": "Mathematical Solution | Refraction of Light | SSC Physics Chapter 9 | আলোর প্রতিসরণ | Fahad Sir",
+          "youtube_video_id": "G8dukoWvgVw"
+        }
+      ]
+    }
+  ]
+}

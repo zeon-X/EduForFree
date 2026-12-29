@@ -1,0 +1,60 @@
+{
+  "id": "13-modern-physics-electronics",
+  "number": 13,
+  "name_bn": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
+  "name_en": "Modern Physics and Electronics",
+  "videos": [],
+  "playlists": [
+    {
+      "title_en": "Physics — Semiconductor & Electronics",
+      "teacher": "Mahmudul Hasan Sohag",
+      "videos": [
+        {
+          "title_en": "01. Difference Between Electrical & Electronics | ইলেকট্রিক্যাল ও ইলেকট্রনিক্স এর পার্থক্য",
+          "youtube_video_id": "PcWMyktzwvg"
+        },
+        {
+          "title_en": "02. Band Theory | ব্যান্ড তত্ত্ব | OnnoRokom Pathshala",
+          "youtube_video_id": "SzuL6bHtYS0"
+        },
+        {
+          "title_en": "03. Definition of Semiconductor with Band Theory | ব্যান্ড তত্ত্বের আলোকে অর্ধপরিবাহীর সংজ্ঞা",
+          "youtube_video_id": "4TbywWoLs5Q"
+        },
+        {
+          "title_en": "04. অর্ধপরিবাহীর প্রকারভেদ (N টাইপ ও P টাইপ) পর্ব ০১ | OnnoRokom Pathshala",
+          "youtube_video_id": "sJEeEMvvwXI"
+        },
+        {
+          "title_en": "04. অর্ধপরিবাহীর প্রকারভেদ (N টাইপ ও P টাইপ) পর্ব ০২ | OnnoRokom Pathshala",
+          "youtube_video_id": "zvejbjjoBPY"
+        },
+        {
+          "title_en": "05. Control, Control & Control | OnnoRokom Pathshala",
+          "youtube_video_id": "aHthtGVSVEQ"
+        },
+        {
+          "title_en": "06. Structure of Diode | ডায়োডের গঠন | OnnoRokom Pathshala",
+          "youtube_video_id": "yHoYBbtac-E"
+        },
+        {
+          "title_en": "07.  Biasing | বায়াসিং | OnnoRokom Pathshala",
+          "youtube_video_id": "SU6_flkda0A"
+        },
+        {
+          "title_en": "08_01. Rectification (AC & DC) |  OnnoRokom Pathshala",
+          "youtube_video_id": "UJ3T0Xd9LDQ"
+        },
+        {
+          "title_en": "08_02. Rectification (Half wave) | OnnoRokom Pathshala",
+          "youtube_video_id": "wlUpsy7XQR4"
+        },
+        {
+          "title_en": "08_3. Rectification (Full wave) | OnnoRokom Pathshala",
+          "youtube_video_id": "iwH3gJdsv9I"
+        }
+      ],
+      "source_playlist_id": "PLxSt9YDBipm6B2e0qlu_2mEvTu-7NuTCb"
+    }
+  ]
+}
