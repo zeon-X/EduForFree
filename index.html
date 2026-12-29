@@ -3,46 +3,45 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f7f9">
-  <title>EduForFree — Learn at your pace</title>
+  <meta name="theme-color" content="#f8faf5">
+  <meta name="description" content="Free SSC video lessons for students in Bangladesh. Browse subjects and learn chapter by chapter.">
+  <title>EduForFree — SSC Bangladesh</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@500;600;700;800&family=Instrument+Sans:wght@400;500;600;700&family=Source+Code+Pro:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-  <header class="topbar">
-    <a class="brand" href="#home" aria-label="EduForFree home"><span class="brand-mark">e</span><span>edu<span class="brand-light">forfree</span></span></a>
-    <nav aria-label="Main navigation"><a class="nav-link active" href="#home">Learn</a><a class="nav-link" href="#about">About</a></nav>
-    <a class="start-link" href="#classes">Start learning <span>↗</span></a>
+<body data-page="home">
+  <header class="topbar home-topbar">
+    <a class="brand" href="index.html" aria-label="EduForFree home"><img src="assets/logo/eduforfree-logo.png" alt="EduForFree"><span class="brand-tag">SSC Bangladesh</span></a>
+    <nav aria-label="Main navigation"><a class="nav-link active" href="#subjects">Subjects</a><a class="nav-link" href="#how-it-works">How it works</a></nav>
   </header>
-
   <main id="home">
-    <section class="hero">
-      <div class="hero-copy"><div class="eyebrow"><span class="eyebrow-dot"></span> YOUR CLASSROOM, YOUR PACE</div>
-        <h1>Learning should<br>be <em>for everyone.</em></h1>
-        <p>Free SSC video lessons, organized by subject and chapter. Pick a course and keep moving forward.</p>
-        <a class="primary-button" href="#classes">Explore classes <span>↓</span></a>
+    <section class="hero home-hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="hero-tag"><span aria-hidden="true">✳</span><span class="desktop-hero-tag">100% Free · Class 9 &amp; 10 NCTB Syllabus</span><span class="mobile-hero-tag">100% Free SSC Study</span></div>
+        <h1 id="hero-title"><span class="desktop-hero-title">Study every SSC chapter<br class="desktop-break"> without distractions.</span><span class="mobile-hero-title">Pick your subject<br>and start studying.</span></h1>
+        <p><span class="desktop-hero-description">Choose your subject below to open a clean video player, browse chapters, pick from curated teacher playlists, and study at your own pace.</span><span class="mobile-hero-description">Open any chapter, choose a teacher playlist, and watch lessons cleanly on your phone.</span></p>
+        <div class="home-hero-actions"><a class="primary-button" href="#subjects"><span class="button-play" aria-hidden="true">⊙</span> Choose a subject</a><span class="hero-stats" id="hero-stats">5 subjects · Loading course stats…</span></div>
       </div>
-      <div class="hero-art" aria-hidden="true"><div class="art-ring ring-one"></div><div class="art-ring ring-two"></div><div class="art-card"><span class="art-spark">✳</span><div class="art-card-label">A little progress<br>adds up.</div><div class="art-line"></div><div class="art-meta"><span>YOUR NEXT CHAPTER</span><b>Starts here <span>↗</span></b></div></div><span class="art-orbit">✦</span><span class="art-note">Learn something<br>new today.</span></div>
-      <div class="hero-footer"><span>OPEN LEARNING FOR ALL</span><span>SCROLL TO EXPLORE <b>↓</b></span></div>
+      <aside class="home-prompt" id="continue-card">
+        <div class="continue-topline"><span class="prompt-eyebrow">CONTINUE WHERE YOU LEFT OFF</span><span class="continue-time" id="continue-time">READY</span></div>
+        <div class="continue-lesson"><span class="continue-icon" id="continue-icon" aria-hidden="true">▶</span><div class="continue-copy"><strong id="continue-title">No lesson started yet</strong><p id="continue-detail">Choose a subject and start a video lesson at your own pace.</p></div></div>
+        <div class="resume-progress" aria-hidden="true"><span id="resume-progress-fill"></span></div>
+        <a class="continue-cta" id="resume-link" href="#subjects"><span aria-hidden="true">▶</span> Choose a subject</a>
+      </aside>
     </section>
-
-    <section class="learning" id="classes">
-      <div class="workspace">
-        <aside class="course-panel"><div class="panel-heading"><div><div class="eyebrow muted"><span class="eyebrow-dot"></span> COURSE LIBRARY</div><h3 id="course-title">SSC courses</h3><p class="course-intro">Choose a subject to open its chapters and video lessons.</p></div><span class="course-count">05 SUBJECTS</span></div>
-          <div class="subject-list" id="subject-list"></div>
-        </aside>
-      </div>
+    <section class="learning home-subjects" id="subjects" aria-labelledby="subjects-heading">
+      <div class="section-heading"><div><h2 id="subjects-heading"><span class="desktop-section-title">Choose your SSC subject</span><span class="mobile-section-title">All SSC Subjects</span></h2><p>Every subject opens its chapter list, teacher playlists, and video player.</p></div><span class="section-note">Bangladesh · NCTB Classes 9–10</span></div>
+      <div class="subject-list home-subject-list" id="subject-list" aria-label="SSC subjects"></div>
     </section>
-
-    <section class="player-section" id="player">
-      <div class="section-heading player-title"><div><div class="eyebrow muted"><span class="eyebrow-dot"></span> WATCH & LEARN</div><h2>Your lesson space.</h2></div><p>Choose a chapter and video from the playlist beside the player.</p></div>
-      <div class="watch-layout"><div class="video-frame" id="video-frame"><div class="video-placeholder"><div class="play-symbol">▶</div><span>YOUR VIDEO LESSON</span><b id="video-placeholder-title">Choose a lesson to begin</b><small>YouTube lessons will play here</small></div></div><aside class="queue"><div class="queue-head"><div><div class="eyebrow muted"><span class="eyebrow-dot"></span> CHAPTERS & VIDEOS</div><h3 id="queue-title">Choose a subject</h3></div><span class="queue-count" id="queue-count">PLAYLIST</span></div><div id="video-list" class="video-list"><div class="empty-queue">Choose a subject from the Course Library to load its chapters.</div></div></aside></div>
-      <p class="video-caption" id="video-caption">Choose a subject and chapter above to see its video lessons.</p>
+    <section class="how-section" id="how-it-works" aria-label="How learning works">
+      <article><span class="step-icon" aria-hidden="true">▤</span><h3>1. Open any chapter</h3><p>Find the topic you are studying in your SSC subject.</p></article>
+      <article><span class="step-icon" aria-hidden="true">☷</span><h3>2. Pick a playlist</h3><p>If a chapter has multiple playlists, choose the teacher you prefer.</p></article>
+      <article><span class="step-icon" aria-hidden="true">▶</span><h3>3. Watch and learn</h3><p>Play lessons in order beside the chapter list.</p></article>
     </section>
   </main>
-  <footer id="about"><a class="brand footer-brand" href="#home"><span class="brand-mark">e</span><span>edu<span class="brand-light">forfree</span></span></a><span>Free learning, one chapter at a time.</span><span>© 2025 EDUFORFREE</span></footer>
-  <script src="app.js?v=20261229-3"></script>
+  <footer><a class="footer-brand" href="index.html"><img src="assets/logo/eduforfree-logo.png" alt="EduForFree"></a><span>Free SSC learning for Bangladesh</span><span>General Math · Higher Math · Physics · Chemistry · Biology</span></footer>
+  <script src="app.js?v=20261229-5"></script>
 </body>
 </html>

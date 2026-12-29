@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8faf5">
+  <meta name="description" content="Watch free SSC lessons and browse chapters and teacher playlists.">
+  <title>Study Player — EduForFree</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@500;600;700;800&family=Instrument+Sans:wght@400;500;600;700&family=Source+Code+Pro:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="study">
+  <header class="topbar study-topbar">
+    <a class="brand desktop-brand" href="index.html" aria-label="EduForFree home"><img src="assets/logo/eduforfree-logo.png" alt="EduForFree"><span class="brand-tag">SSC Bangladesh</span></a>
+    <a class="mobile-back" href="index.html" aria-label="Back to subjects"><span class="back-arrow" aria-hidden="true">←</span><strong id="mobile-subject-title">Choose a subject</strong></a>
+    <span class="mobile-brand-mark" aria-hidden="true">e</span>
+    <nav aria-label="Main navigation"><a class="nav-link" href="index.html#subjects">Subjects</a><a class="nav-link active" href="study.html">Study Player</a></nav>
+  </header>
+  <main class="study-main">
+    <div class="study-nav-row"><nav class="study-subject-nav" id="subject-list" aria-label="Choose a subject"></nav><span class="study-mode">FOCUSED MODE · VIDEO &amp; PLAYLISTS</span></div>
+    <div class="study-layout">
+      <section class="study-content" aria-label="Lesson player">
+        <div class="video-frame" id="video-frame"><div class="video-placeholder"><div class="play-symbol" aria-hidden="true">▶</div><span>YOUR VIDEO LESSON</span><b id="video-placeholder-title">Choose a lesson to begin</b><small>YouTube lessons will play here</small></div></div>
+        <div class="lesson-details"><div class="lesson-chip-row"><span class="lesson-chip subject-chip" id="current-subject-chip">SSC</span><span class="lesson-chip" id="current-chapter-chip">Choose a chapter</span><span class="lesson-chip playlist-chip" id="current-playlist-chip">Choose a playlist</span></div><h1 id="lesson-title">Choose a lesson to begin</h1><p id="video-caption">Choose a chapter and video from the playlist to begin.</p><div class="lesson-controls"><button type="button" data-control="previous" disabled aria-label="Previous video">|◀ &nbsp; Previous video</button><button type="button" data-control="next" disabled aria-label="Next video">Next video &nbsp; ▶|</button></div></div>
+      </section>
+      <aside class="queue" aria-label="Chapters and playlists">
+        <div class="queue-head"><div><h2>Chapters &amp; Playlists</h2><p class="queue-hint" id="queue-title">Open a chapter to choose a playlist or video</p></div><span class="queue-count" id="queue-count" hidden></span><span class="queue-menu-icon" aria-hidden="true">☷</span></div>
+        <div id="video-list" class="video-list"><div class="empty-queue">Choose a subject to load its chapters.</div></div>
+      </aside>
+    </div>
+  </main>
+  <script src="app.js?v=20261229-5"></script>
+</body>
+</html>
