@@ -1,0 +1,18 @@
+{
+  "eyebrow": "BEGIN YOUR JOURNEY",
+  "reference": "Surah Al-Alaq : 1",
+  "verse": {
+    "text_ar": "اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ",
+    "translation": "Read in the name of your Lord who created."
+  },
+  "steps": [
+    {
+      "id": "reading",
+      "label": "Step 1: Learn Reading"
+    },
+    {
+      "id": "grammar",
+      "label": "Step 2: Learn Grammar"
+    }
+  ]
+}

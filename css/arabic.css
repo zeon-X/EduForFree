@@ -38,6 +38,7 @@ button:focus-visible,a:focus-visible { outline:3px solid #39856d; outline-offset
 .track-card:hover,.track-card.selected { border:2px solid var(--green-dark); padding:19px 23px; box-shadow:0 4px 14px #003f3110; }
 .track-top { display:flex; align-items:center; gap:12px; }
 .track-icon { width:48px; height:48px; flex:none; display:grid; place-items:center; border-radius:13px; color:#d9f0e5; background:#145640; font-size:22px; }
+.track-icon svg { width:25px; height:25px; display:block; }
 .track-card[data-track="grammar"] .track-icon { color:#103856; background:#d7e8ff; }
 .track-main { min-width:0; flex:1; }
 .track-main strong { display:block; font-size:21px; line-height:1.2; }

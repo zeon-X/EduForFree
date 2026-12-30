@@ -37,9 +37,9 @@ async function fetchJson(url) {
 
 async function loadCourse(subject) {
   if (courseCache.has(subject.id)) return courseCache.get(subject.id);
-  const course = await fetchJson(`assets/ssc/${subject.data_file}`);
+  const course = await fetchJson(`../assets/ssc/${subject.data_file}`);
   const chapters = await Promise.all(course.chapters.map(chapter =>
-    fetchJson(`assets/ssc/subjects/${subject.id}/${chapter.file}`)
+    fetchJson(`../assets/ssc/subjects/${subject.id}/${chapter.file}`)
   ));
   const loadedCourse = { ...course, chapters };
   courseCache.set(subject.id, loadedCourse);
@@ -356,7 +356,7 @@ function restoreLastLesson() {
 
 async function init() {
   try {
-    const ssc = await fetchJson("assets/ssc/subjects.json");
+    const ssc = await fetchJson("../assets/ssc/subjects.json");
     courseIndex = ssc.subjects;
     if (page === "home") {
       await Promise.all(courseIndex.map(async subject => {

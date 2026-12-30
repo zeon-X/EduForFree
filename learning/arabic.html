@@ -9,11 +9,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Source+Code+Pro:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="arabic.css">
+  <link rel="stylesheet" href="../css/arabic.css">
 </head>
 <body data-page="arabic">
   <header class="arabic-header">
-    <a class="arabic-brand" href="index.html" aria-label="EduForFree home"><img src="assets/logo/eduforfree-logo.png" alt="EduForFree"><span>Quranic Arabic · Bangla Medium</span></a>
+    <a class="arabic-brand" href="index.html" aria-label="EduForFree home"><img src="../assets/logo/eduforfree-logo.png" alt="EduForFree"><span>Quranic Arabic · Bangla Medium</span></a>
     <nav aria-label="Arabic learning navigation"><a class="active" href="#topics">Topics</a><a href="#playlists">Playlists &amp; Videos</a></nav>
   </header>
   <main>
@@ -25,9 +25,9 @@
         <div class="hero-actions"><a class="start-button" href="#topics">⊙ &nbsp;Choose a topic</a><span id="course-summary">Loading course tracks…</span></div>
       </div>
       <aside class="verse-card" aria-label="Learning path">
-        <div class="verse-meta"><span>BEGIN YOUR JOURNEY</span><span>Surah Al-Alaq : 1</span></div>
-        <div class="verse"><div lang="ar" dir="rtl">اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ</div><p>“Read in the name of your Lord who created.”</p></div>
-        <div class="path"><span>Step 1: Learn Reading</span><b>→</b><span>Step 2: Learn Grammar</span></div>
+        <div class="verse-meta"><span id="path-eyebrow">BEGIN YOUR JOURNEY</span><span id="verse-reference">Surah Al-Alaq : 1</span></div>
+        <div class="verse"><div id="verse-arabic" lang="ar" dir="rtl">اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ</div><p id="verse-translation">“Read in the name of your Lord who created.”</p></div>
+        <div class="path"><span id="path-step-reading">Step 1: Learn Reading</span><b aria-hidden="true">→</b><span id="path-step-grammar">Step 2: Learn Grammar</span></div>
       </aside>
     </section>
 
@@ -51,6 +51,6 @@
     </section>
   </main>
   <footer><span>eduforfree · Learn Quranic Arabic in Bangla</span><strong>Arabic Reading &amp; Tajwid · Arabic Grammar (Nahw &amp; Sarf)</strong></footer>
-  <script src="arabic.js"></script>
+  <script src="../js/arabic.js"></script>
 </body>
 </html>

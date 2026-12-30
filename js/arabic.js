@@ -1,22 +1,22 @@
 const tracks = [
   {
-    id: "reading",
-    title: "Learning Arabic Reading",
-    shortTitle: "Arabic Reading",
-    icon: "♧",
-    description: "Learn Arabic letters, articulation and Quran recitation step by step, with explanations in Bangla.",
-    file: "assets/arabic/reading-course.json",
-    emptyMessage: "Reading playlists are being prepared. Add playlist and video details to assets/arabic/reading-course.json to publish this track."
-  },
-  {
     id: "grammar",
     title: "Learning Arabic Grammar",
     shortTitle: "Arabic Grammar",
-    icon: "▤",
+    icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.4c-2.1-1.9-5.1-2.2-8-1.4v13c3-.8 5.9-.5 8 1.4 2.1-1.9 5-2.2 8-1.4V5c-2.9-.8-5.9-.5-8 1.4Z"/><path d="M12 6.4v13M6.8 8.5c1.2-.1 2.2.1 3.1.6M17.2 8.5c-1.2-.1-2.2.1-3.1.6M6.8 11.5c1.2-.1 2.2.1 3.1.6M17.2 11.5c-1.2-.1-2.2.1-3.1.6"/></svg>',
     description: "Study Quranic Arabic language lessons in Bangla, with structured classes by Professor Mokhter Ahmad.",
-    file: "assets/arabic/language-course.json",
+    file: "../assets/arabic/language-course.json",
     emptyMessage: "No videos have been added to this track yet."
-  }
+  },
+  {
+    id: "reading",
+    title: "Learning Arabic Reading",
+    shortTitle: "Arabic Reading",
+    icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="2.6"/><path d="M5 19c.8-3.1 3.1-4.8 7-4.8s6.2 1.7 7 4.8"/><path d="M3.5 9.3a5.5 5.5 0 0 0 0 5.4M20.5 9.3a5.5 5.5 0 0 1 0 5.4"/></svg>',
+    description: "Learn Arabic letters, articulation and Quran recitation step by step, with explanations in Bangla.",
+    file: "../assets/arabic/reading-course.json",
+    emptyMessage: "Reading playlists are being prepared. Add playlist and video details to assets/arabic/reading-course.json to publish this track."
+  },
 ];
 
 const state = { data: new Map(), track: tracks[0], playlistIndex: 0, videoIndex: -1 };
@@ -140,6 +140,7 @@ function selectTrack(id) {
   renderPlaylists();
 }
 async function init() {
+  loadLearningPath();
   const results = await Promise.allSettled(tracks.map(async track => {
     const response = await fetch(track.file);
     if (!response.ok) throw new Error(`${track.file}: ${response.status}`);
@@ -153,5 +154,24 @@ async function init() {
   $("#course-summary").textContent = `${tracks.length} Learning Tracks · ${playlistCount} Playlists · ${videoCount} Video Lessons`;
   renderTracks();
   renderPlaylists();
+}
+
+async function loadLearningPath() {
+  try {
+    const response = await fetch("../assets/arabic/learning-path.json");
+    if (!response.ok) throw new Error(`Learning path request failed (${response.status})`);
+    const learningPath = await response.json();
+    const steps = learningPath.steps ?? [];
+    const readingStep = steps.find(step => step.id === "reading");
+    const grammarStep = steps.find(step => step.id === "grammar");
+    $("#path-eyebrow").textContent = safeText(learningPath.eyebrow, "BEGIN YOUR JOURNEY");
+    $("#verse-reference").textContent = safeText(learningPath.reference);
+    $("#verse-arabic").textContent = safeText(learningPath.verse?.text_ar);
+    $("#verse-translation").textContent = `“${safeText(learningPath.verse?.translation)}”`;
+    $("#path-step-reading").textContent = safeText(readingStep?.label);
+    $("#path-step-grammar").textContent = safeText(grammarStep?.label);
+  } catch (error) {
+    console.error("Could not load the Arabic learning path", error);
+  }
 }
 init();
