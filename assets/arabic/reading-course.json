@@ -1,14 +1,1688 @@
 {
-    "courseTitle": "",
-    "courseDescription": "",
+    "courseTitle": "Learn How to Read the Quran – Complete Beginner to Surah Recitation",
+    "courseDescription": "A comprehensive Quran reading course designed for complete beginners. Learn Arabic letters, their pronunciation, letter combinations, vowel marks, Sukoon, Shaddah, Madd, and basic Quran reading step by step. Progress from recognizing Arabic letters to reading Quranic words and reciting Surahs with practical Tajweed and stopping-rule guidance.",
     "lessons": [
         {
             "playlist": [
                 {
-                    "playlistTitle": "",
-                    "playlistDescription": "",
-                    "author": "",
-                    "videos": []
+                    "playlistTitle": "Learn How To Read The Quran Basic 1",
+                    "playlistDescription": "Introduction to Quran reading, Arabic alphabet recognition, letter pronunciation, Sukoon, basic word formation, vowel marks, Shaddah and Madd.",
+                    "author": "Roots OfKnowledge",
+                    "videos": [
+                        {
+                            "number": 1,
+                            "title": "Learn How To Read The Quran | Lesson 1 for Complete Beginners",
+                            "video_id": "K4kJNB_XFdo",
+                            "url": "https://www.youtube.com/watch?v=K4kJNB_XFdo",
+                            "duration": 374
+                        },
+                        {
+                            "number": 2,
+                            "title": "Learn How To Read The Quran | Lesson 2 [Alif Baa Taa Tha ]",
+                            "video_id": "OE1-3BRbYOc",
+                            "url": "https://www.youtube.com/watch?v=OE1-3BRbYOc",
+                            "duration": 332
+                        },
+                        {
+                            "number": 3,
+                            "title": "Learn How To Read The Quran | Lesson 3 [Bu Tu Thu]",
+                            "video_id": "IbSGeDOn1eM",
+                            "url": "https://www.youtube.com/watch?v=IbSGeDOn1eM",
+                            "duration": 276
+                        },
+                        {
+                            "number": 4,
+                            "title": "Learn How To Read The Quran | Lesson 4 [Jeem Haa Khaa]",
+                            "video_id": "rMBFQxadApY",
+                            "url": "https://www.youtube.com/watch?v=rMBFQxadApY",
+                            "duration": 457
+                        },
+                        {
+                            "number": 5,
+                            "title": "Learn How To Read The Quran | Lesson 5 [Daal Dhaal Raa Zaay]",
+                            "video_id": "d3H_lpiKIhk",
+                            "url": "https://www.youtube.com/watch?v=d3H_lpiKIhk",
+                            "duration": 427
+                        },
+                        {
+                            "number": 6,
+                            "title": "Learn How To Read The Quran | Lesson 6 [Find the Letters in Surah al-Fatiha]",
+                            "video_id": "rUbOUQbafYg",
+                            "url": "https://www.youtube.com/watch?v=rUbOUQbafYg",
+                            "duration": 384
+                        },
+                        {
+                            "number": 7,
+                            "title": "Learn How To Read The Quran | Lesson 7 [Seen Sheen Ayn Ghayn + Sukoon]",
+                            "video_id": "-0IFklJXGAI",
+                            "url": "https://www.youtube.com/watch?v=-0IFklJXGAI",
+                            "duration": 391
+                        },
+                        {
+                            "number": 8,
+                            "title": "Learn How To Read The Quran | Lesson 8 [Saad Daad Laam Meem]",
+                            "video_id": "uI9UjY7ZGgc",
+                            "url": "https://www.youtube.com/watch?v=uI9UjY7ZGgc",
+                            "duration": 441
+                        },
+                        {
+                            "number": 9,
+                            "title": "Learn How To Read The Quran | Lesson 9 [Taa Dhaa Noon Waaw]",
+                            "video_id": "WZI5wBnfCTA",
+                            "url": "https://www.youtube.com/watch?v=WZI5wBnfCTA",
+                            "duration": 435
+                        },
+                        {
+                            "number": 10,
+                            "title": "Learn How To Read The Quran | Lesson 10 [Faa Qaaf Haa Kaaf Yaa]",
+                            "video_id": "bVPQxs5bS4A",
+                            "url": "https://www.youtube.com/watch?v=bVPQxs5bS4A",
+                            "duration": 516
+                        },
+                        {
+                            "number": 11,
+                            "title": "Learn How To Read The Quran | Lesson 11 [Reading Your First Quran Words]",
+                            "video_id": "z8mRHbmBXJ0",
+                            "url": "https://www.youtube.com/watch?v=z8mRHbmBXJ0",
+                            "duration": 409
+                        },
+                        {
+                            "number": 12,
+                            "title": "Learn How To Read The Quran | Lesson 12 [Stretching with Alif]",
+                            "video_id": "fn6QASCk7yc",
+                            "url": "https://www.youtube.com/watch?v=fn6QASCk7yc",
+                            "duration": 501
+                        },
+                        {
+                            "number": 13,
+                            "title": "Learn How To Read The Quran | Lesson 13 [Shaddah]",
+                            "video_id": "_ravzaZSB3E",
+                            "url": "https://www.youtube.com/watch?v=_ravzaZSB3E",
+                            "duration": 435
+                        },
+                        {
+                            "number": 14,
+                            "title": "Learn How To Read The Quran | Lesson 14 [Read Surah al-Fatiha]",
+                            "video_id": "12t1fZNdYP0",
+                            "url": "https://www.youtube.com/watch?v=12t1fZNdYP0",
+                            "duration": 330
+                        },
+                        {
+                            "number": 15,
+                            "title": "Learn How To Read The Quran | Lesson 15 [Read Surah an-Nas]",
+                            "video_id": "9dOVAcJCkWY",
+                            "url": "https://www.youtube.com/watch?v=9dOVAcJCkWY",
+                            "duration": 373
+                        },
+                        {
+                            "number": 16,
+                            "title": "Learn How To Read The Quran | Lesson 16 [Madd + Surah al-Kawthar]",
+                            "video_id": "xDi-sasISzQ",
+                            "url": "https://www.youtube.com/watch?v=xDi-sasISzQ",
+                            "duration": 442
+                        }
+                    ]
+                },
+                {
+                    "playlistTitle": "Learn How To Read The Quran Basic 2",
+                    "playlistDescription": "Continuation of foundational Quran reading lessons, developing fluency in joining Arabic letters, reading words and applying essential reading rules.",
+                    "author": "Roots OfKnowledge",
+                    "videos": [
+                        {
+                            "number": 17,
+                            "title": "Learn How To Read Quran lesson 17",
+                            "video_id": "qTWPISp4bQY",
+                            "url": "https://www.youtube.com/watch?v=qTWPISp4bQY",
+                            "duration": 637
+                        },
+                        {
+                            "number": 18,
+                            "title": "Learn How To Read Quran lesson 18",
+                            "video_id": "1EyROkcKBOc",
+                            "url": "https://www.youtube.com/watch?v=1EyROkcKBOc",
+                            "duration": 549
+                        },
+                        {
+                            "number": 19,
+                            "title": "Learn to read Quran 19",
+                            "video_id": "eq_9ugXwYjM",
+                            "url": "https://www.youtube.com/watch?v=eq_9ugXwYjM",
+                            "duration": 627
+                        },
+                        {
+                            "number": 20,
+                            "title": "Learn to read Quran 20",
+                            "video_id": "e4H14t7Rh2Y",
+                            "url": "https://www.youtube.com/watch?v=e4H14t7Rh2Y",
+                            "duration": 693
+                        },
+                        {
+                            "number": 21,
+                            "title": "Learn to read Quran 21",
+                            "video_id": "tZSKtysnU4U",
+                            "url": "https://www.youtube.com/watch?v=tZSKtysnU4U",
+                            "duration": 288
+                        },
+                        {
+                            "number": 22,
+                            "title": "Learn to read Quran 22",
+                            "video_id": "vmYZR8eC0ng",
+                            "url": "https://www.youtube.com/watch?v=vmYZR8eC0ng",
+                            "duration": 497
+                        },
+                        {
+                            "number": 23,
+                            "title": "Learn to read Quran 23",
+                            "video_id": "FiQ8mibgKZo",
+                            "url": "https://www.youtube.com/watch?v=FiQ8mibgKZo",
+                            "duration": 539
+                        },
+                        {
+                            "number": 24,
+                            "title": "Learn to read Quran 24",
+                            "video_id": "MyeTvSgVGSI",
+                            "url": "https://www.youtube.com/watch?v=MyeTvSgVGSI",
+                            "duration": 467
+                        },
+                        {
+                            "number": 25,
+                            "title": "Learn to read Quran 25",
+                            "video_id": "6JUFgGYaBWM",
+                            "url": "https://www.youtube.com/watch?v=6JUFgGYaBWM",
+                            "duration": 537
+                        },
+                        {
+                            "number": 26,
+                            "title": "Learn to read Quran 26",
+                            "video_id": "dxk5whkz6ck",
+                            "url": "https://www.youtube.com/watch?v=dxk5whkz6ck",
+                            "duration": 466
+                        },
+                        {
+                            "number": 27,
+                            "title": "Learn to read Quran 27",
+                            "video_id": "0m0psHYRCjU",
+                            "url": "https://www.youtube.com/watch?v=0m0psHYRCjU",
+                            "duration": 526
+                        },
+                        {
+                            "number": 28,
+                            "title": "Learn to read Quran 28",
+                            "video_id": "TG2A48ny9gY",
+                            "url": "https://www.youtube.com/watch?v=TG2A48ny9gY",
+                            "duration": 718
+                        },
+                        {
+                            "number": 29,
+                            "title": "Learn to read Quran 29",
+                            "video_id": "I1omtwghKUw",
+                            "url": "https://www.youtube.com/watch?v=I1omtwghKUw",
+                            "duration": 653
+                        },
+                        {
+                            "number": 30,
+                            "title": "Learn to read Quran 30",
+                            "video_id": "Oty2oKBQX90",
+                            "url": "https://www.youtube.com/watch?v=Oty2oKBQX90",
+                            "duration": 503
+                        },
+                        {
+                            "number": 31,
+                            "title": "Learn to read Quran 31",
+                            "video_id": "0zc_tMZ9x4Y",
+                            "url": "https://www.youtube.com/watch?v=0zc_tMZ9x4Y",
+                            "duration": 575
+                        },
+                        {
+                            "number": 32,
+                            "title": "Learn to read Quran 32",
+                            "video_id": "XI5bAyvW5dw",
+                            "url": "https://www.youtube.com/watch?v=XI5bAyvW5dw",
+                            "duration": 846
+                        },
+                        {
+                            "number": 33,
+                            "title": "Learn to read Quran 33",
+                            "video_id": "95QptXKLcZY",
+                            "url": "https://www.youtube.com/watch?v=95QptXKLcZY",
+                            "duration": 791
+                        },
+                        {
+                            "number": 34,
+                            "title": "Learn to Read Quran 34",
+                            "video_id": "Hv9Xcjt31Eo",
+                            "url": "https://www.youtube.com/watch?v=Hv9Xcjt31Eo",
+                            "duration": 764
+                        },
+                        {
+                            "number": 35,
+                            "title": "Learn to Read Quran 35",
+                            "video_id": "91yalnrtT_Q",
+                            "url": "https://www.youtube.com/watch?v=91yalnrtT_Q",
+                            "duration": 1110
+                        },
+                        {
+                            "number": 36,
+                            "title": "Learn to Read Quran 36",
+                            "video_id": "spTqz2nnpIo",
+                            "url": "https://www.youtube.com/watch?v=spTqz2nnpIo",
+                            "duration": 914
+                        },
+                        {
+                            "number": 37,
+                            "title": "Learn to Read Quran 37",
+                            "video_id": "WKJU1Amu2MA",
+                            "url": "https://www.youtube.com/watch?v=WKJU1Amu2MA",
+                            "duration": 1111
+                        },
+                        {
+                            "number": 38,
+                            "title": "Learn to Read Quran 38",
+                            "video_id": "yOREoDdHde4",
+                            "url": "https://www.youtube.com/watch?v=yOREoDdHde4",
+                            "duration": 1034
+                        },
+                        {
+                            "number": 39,
+                            "title": "Learn to Read Quran 39",
+                            "video_id": "XWsNKbt-H8k",
+                            "url": "https://www.youtube.com/watch?v=XWsNKbt-H8k",
+                            "duration": 1056
+                        },
+                        {
+                            "number": 40,
+                            "title": "Learn to Read Quran 40",
+                            "video_id": "8i3k-0OFR7k",
+                            "url": "https://www.youtube.com/watch?v=8i3k-0OFR7k",
+                            "duration": 838
+                        },
+                        {
+                            "number": 41,
+                            "title": "Learn to Read Quran 41",
+                            "video_id": "mCmXcz7qMo4",
+                            "url": "https://www.youtube.com/watch?v=mCmXcz7qMo4",
+                            "duration": 1185
+                        },
+                        {
+                            "number": 42,
+                            "title": "Learn to Read Quran 42",
+                            "video_id": "c2UjLBDmK3g",
+                            "url": "https://www.youtube.com/watch?v=c2UjLBDmK3g",
+                            "duration": 986
+                        },
+                        {
+                            "number": 43,
+                            "title": "Learn to Read Quran 43",
+                            "video_id": "xRb22DuhLRc",
+                            "url": "https://www.youtube.com/watch?v=xRb22DuhLRc",
+                            "duration": 1010
+                        },
+                        {
+                            "number": 44,
+                            "title": "Learn to Read Quran 44",
+                            "video_id": "80vbSueAbpM",
+                            "url": "https://www.youtube.com/watch?v=80vbSueAbpM",
+                            "duration": 1110
+                        },
+                        {
+                            "number": 45,
+                            "title": "Learn to Read Quran 45",
+                            "video_id": "rmbiS-b3SxY",
+                            "url": "https://www.youtube.com/watch?v=rmbiS-b3SxY",
+                            "duration": 979
+                        },
+                        {
+                            "number": 46,
+                            "title": "Learn to Read Quran 46",
+                            "video_id": "Gohigci4btg",
+                            "url": "https://www.youtube.com/watch?v=Gohigci4btg",
+                            "duration": 1210
+                        },
+                        {
+                            "number": 47,
+                            "title": "Learn to Read Quran 47",
+                            "video_id": "YeY-WeZWUo8",
+                            "url": "https://www.youtube.com/watch?v=YeY-WeZWUo8",
+                            "duration": 984
+                        },
+                        {
+                            "number": 48,
+                            "title": "Learn to Read Quran 48",
+                            "video_id": "BBlDNvYAbk8",
+                            "url": "https://www.youtube.com/watch?v=BBlDNvYAbk8",
+                            "duration": 1116
+                        },
+                        {
+                            "number": 49,
+                            "title": "Learn to Read Quran 49",
+                            "video_id": "ybs6GPXrxvA",
+                            "url": "https://www.youtube.com/watch?v=ybs6GPXrxvA",
+                            "duration": 1205
+                        },
+                        {
+                            "number": 50,
+                            "title": "Learn to Read Quran #50",
+                            "video_id": "jTfngo7b6os",
+                            "url": "https://www.youtube.com/watch?v=jTfngo7b6os",
+                            "duration": 1071
+                        },
+                        {
+                            "number": 51,
+                            "title": "Learn to Read Quran #51",
+                            "video_id": "KMIiyZOK4_s",
+                            "url": "https://www.youtube.com/watch?v=KMIiyZOK4_s",
+                            "duration": 607
+                        },
+                        {
+                            "number": 52,
+                            "title": "Learn to Read Quran #52",
+                            "video_id": "aC5wtSV0YKY",
+                            "url": "https://www.youtube.com/watch?v=aC5wtSV0YKY",
+                            "duration": 362
+                        },
+                        {
+                            "number": 53,
+                            "title": "Learn to Read Quran #53",
+                            "video_id": "t5zmw2TUaBA",
+                            "url": "https://www.youtube.com/watch?v=t5zmw2TUaBA",
+                            "duration": 528
+                        },
+                        {
+                            "number": 54,
+                            "title": "Learn to Read Quran #54",
+                            "video_id": "O0Z50kN_RDc",
+                            "url": "https://www.youtube.com/watch?v=O0Z50kN_RDc",
+                            "duration": 577
+                        },
+                        {
+                            "number": 55,
+                            "title": "Learn to Read Quran #55",
+                            "video_id": "4qZU9UcjtOs",
+                            "url": "https://www.youtube.com/watch?v=4qZU9UcjtOs",
+                            "duration": 635
+                        },
+                        {
+                            "number": 56,
+                            "title": "Learn to Read Quran #56",
+                            "video_id": "aPGrDJfLpNM",
+                            "url": "https://www.youtube.com/watch?v=aPGrDJfLpNM",
+                            "duration": 734
+                        },
+                        {
+                            "number": 57,
+                            "title": "Learn to Read Quran #57",
+                            "video_id": "vFqoiNC3reg",
+                            "url": "https://www.youtube.com/watch?v=vFqoiNC3reg",
+                            "duration": 787
+                        }
+                    ]
+                },
+                {
+                    "playlistTitle": "Learn How To Read The Quran Surah",
+                    "playlistDescription": "Practical Quran reading and recitation through individual Surahs, including pronunciation practice, Tajweed and stopping rules.",
+                    "author": "Roots OfKnowledge",
+                    "videos": [
+                        {
+                            "number": 58,
+                            "title": "Learn to Read Quran #58 Surah al-Qaria",
+                            "video_id": "opJdhGBRtUA",
+                            "url": "https://www.youtube.com/watch?v=opJdhGBRtUA",
+                            "duration": 757
+                        },
+                        {
+                            "number": 59,
+                            "title": "Learn to Read Quran #59 Surah al-Adiyaat",
+                            "video_id": "VIU-Y63L4Lg",
+                            "url": "https://www.youtube.com/watch?v=VIU-Y63L4Lg",
+                            "duration": 780
+                        },
+                        {
+                            "number": 60,
+                            "title": "Learn to Read Quran #60 Surah al-ZilZaal",
+                            "video_id": "1yErF398-hw",
+                            "url": "https://www.youtube.com/watch?v=1yErF398-hw",
+                            "duration": 841
+                        },
+                        {
+                            "number": 61,
+                            "title": "Learn to Read Quran #61 Surah al-Bayyinah",
+                            "video_id": "QMZvRiQ1OYU",
+                            "url": "https://www.youtube.com/watch?v=QMZvRiQ1OYU",
+                            "duration": 1033
+                        },
+                        {
+                            "number": 62,
+                            "title": "Learn to Read Quran #62 Surah al-Qadr",
+                            "video_id": "COEoj7NyBlo",
+                            "url": "https://www.youtube.com/watch?v=COEoj7NyBlo",
+                            "duration": 629
+                        },
+                        {
+                            "number": 63,
+                            "title": "Learn to Read Quran #63 Surah al-Teen",
+                            "video_id": "trUgvItlvcI",
+                            "url": "https://www.youtube.com/watch?v=trUgvItlvcI",
+                            "duration": 823
+                        },
+                        {
+                            "number": 64,
+                            "title": "Learn to Read Quran #64 Surah al-Sharh",
+                            "video_id": "1z0_TxnxagQ",
+                            "url": "https://www.youtube.com/watch?v=1z0_TxnxagQ",
+                            "duration": 702
+                        },
+                        {
+                            "number": 65,
+                            "title": "Learn to Read Quran #65 Surah al-Duha",
+                            "video_id": "PiCiCA3uP6E",
+                            "url": "https://www.youtube.com/watch?v=PiCiCA3uP6E",
+                            "duration": 921
+                        },
+                        {
+                            "number": 66,
+                            "title": "Learn to Read Quran #66 Surah al-Alaq 1/2",
+                            "video_id": "Nemxi8Ky2nE",
+                            "url": "https://www.youtube.com/watch?v=Nemxi8Ky2nE",
+                            "duration": 899
+                        },
+                        {
+                            "number": 67,
+                            "title": "Learn to Read Quran #67 Surah al-Alaq 2/2",
+                            "video_id": "Bipsyi7Lc4o",
+                            "url": "https://www.youtube.com/watch?v=Bipsyi7Lc4o",
+                            "duration": 883
+                        },
+                        {
+                            "number": 68,
+                            "title": "Learn to Read Quran #68 Surah al-Layl 1/2",
+                            "video_id": "3cetU_ioFHo",
+                            "url": "https://www.youtube.com/watch?v=3cetU_ioFHo",
+                            "duration": 866
+                        },
+                        {
+                            "number": 69,
+                            "title": "Learn to Read Quran #69 Surah al-Layl 2/2",
+                            "video_id": "K_aiv6WG2kE",
+                            "url": "https://www.youtube.com/watch?v=K_aiv6WG2kE",
+                            "duration": 952
+                        },
+                        {
+                            "number": 70,
+                            "title": "Learn to Read Quran #70 Surah al-Shams 1/2",
+                            "video_id": "VcI6NcAxCCk",
+                            "url": "https://www.youtube.com/watch?v=VcI6NcAxCCk",
+                            "duration": 825
+                        },
+                        {
+                            "number": 71,
+                            "title": "Learn to Read Quran #71 Surah al-Shams 2/2",
+                            "video_id": "jOP5k1AFnKE",
+                            "url": "https://www.youtube.com/watch?v=jOP5k1AFnKE",
+                            "duration": 748
+                        },
+                        {
+                            "number": 72,
+                            "title": "Learn to Read Quran #72 Surah al-Balad 1/2",
+                            "video_id": "V8dNy-2h70Y",
+                            "url": "https://www.youtube.com/watch?v=V8dNy-2h70Y",
+                            "duration": 914
+                        },
+                        {
+                            "number": 73,
+                            "title": "Learn to Read Quran #73 Surah al-Balad 2/2",
+                            "video_id": "ngqDBQD3lLY",
+                            "url": "https://www.youtube.com/watch?v=ngqDBQD3lLY",
+                            "duration": 946
+                        },
+                        {
+                            "number": 74,
+                            "title": "Learn to Read Quran #74 Surah al-Fajr 1/3",
+                            "video_id": "LJOflRDPe2o",
+                            "url": "https://www.youtube.com/watch?v=LJOflRDPe2o",
+                            "duration": 881
+                        },
+                        {
+                            "number": 75,
+                            "title": "Learn to Read Quran #75 Surah al-Fajr 2/3",
+                            "video_id": "7evr6uMBeLU",
+                            "url": "https://www.youtube.com/watch?v=7evr6uMBeLU",
+                            "duration": 911
+                        },
+                        {
+                            "number": 76,
+                            "title": "Learn to Read Quran #76 Surah al-Fajr 3/4",
+                            "video_id": "zkISSQLZeds",
+                            "url": "https://www.youtube.com/watch?v=zkISSQLZeds",
+                            "duration": 828
+                        },
+                        {
+                            "number": 77,
+                            "title": "Learn to Read Quran #77 Surah al-Fajr 4/4",
+                            "video_id": "y_W3P9L75YU",
+                            "url": "https://www.youtube.com/watch?v=y_W3P9L75YU",
+                            "duration": 672
+                        },
+                        {
+                            "number": 78,
+                            "title": "Learn to Read Quran #78 Surah al-Fatiha [Stop Rule]",
+                            "video_id": "VDQF7Tx17qE",
+                            "url": "https://www.youtube.com/watch?v=VDQF7Tx17qE",
+                            "duration": 826
+                        },
+                        {
+                            "number": 79,
+                            "title": "Learn to Read Quran #79 Surah al-Naas [Stop Rule]",
+                            "video_id": "Orz7zw4-4BQ",
+                            "url": "https://www.youtube.com/watch?v=Orz7zw4-4BQ",
+                            "duration": 703
+                        },
+                        {
+                            "number": 80,
+                            "title": "Learn to Read Quran #80 Surah al-Falaq [Stop Rule]",
+                            "video_id": "Rf7l7u5bPlQ",
+                            "url": "https://www.youtube.com/watch?v=Rf7l7u5bPlQ",
+                            "duration": 588
+                        },
+                        {
+                            "number": 81,
+                            "title": "Learn to Read Quran #81 Surah al-Ikhlas [Stop Rule]",
+                            "video_id": "oC_LIqOju4w",
+                            "url": "https://www.youtube.com/watch?v=oC_LIqOju4w",
+                            "duration": 651
+                        },
+                        {
+                            "number": 82,
+                            "title": "Learn to Read Quran #82 Surah al-Masad [Stop Rule]",
+                            "video_id": "uEHsCos7Xgo",
+                            "url": "https://www.youtube.com/watch?v=uEHsCos7Xgo",
+                            "duration": 762
+                        },
+                        {
+                            "number": 83,
+                            "title": "Learn to Read Quran #83 Surah al-Nasr [Stop Rule]",
+                            "video_id": "R2ol40n0oM8",
+                            "url": "https://www.youtube.com/watch?v=R2ol40n0oM8",
+                            "duration": 704
+                        },
+                        {
+                            "number": 84,
+                            "title": "Learn to Read Quran #84 Surah al Kafiroon Stop Rule",
+                            "video_id": "gelXzn8QBIo",
+                            "url": "https://www.youtube.com/watch?v=gelXzn8QBIo",
+                            "duration": 763
+                        },
+                        {
+                            "number": 85,
+                            "title": "Learn to Read Quran #85 Surah al Kawthar Stop Rule",
+                            "video_id": "c7KprRziJMs",
+                            "url": "https://www.youtube.com/watch?v=c7KprRziJMs",
+                            "duration": 512
+                        },
+                        {
+                            "number": 86,
+                            "title": "Learn to Read Quran #86 Surah al Maoon Stop Rule",
+                            "video_id": "I9OCnAAnorc",
+                            "url": "https://www.youtube.com/watch?v=I9OCnAAnorc",
+                            "duration": 638
+                        },
+                        {
+                            "number": 87,
+                            "title": "Learn to Read Quran #87 Surah Quraysh Stop Rule",
+                            "video_id": "D4U4VrECgX8",
+                            "url": "https://www.youtube.com/watch?v=D4U4VrECgX8",
+                            "duration": 650
+                        },
+                        {
+                            "number": 88,
+                            "title": "Learn to Read Quran #88 Surah al Feel Stop Rule",
+                            "video_id": "Ss0iRXLT2co",
+                            "url": "https://www.youtube.com/watch?v=Ss0iRXLT2co",
+                            "duration": 703
+                        },
+                        {
+                            "number": 89,
+                            "title": "Learn to Read Quran #89 Surah  Humaza Stop Rule",
+                            "video_id": "JiZbjNfmCv8",
+                            "url": "https://www.youtube.com/watch?v=JiZbjNfmCv8",
+                            "duration": 901
+                        },
+                        {
+                            "number": 90,
+                            "title": "Learn to Read Quran #90 Surah al Asr Stop Rule",
+                            "video_id": "wtJniTtR69I",
+                            "url": "https://www.youtube.com/watch?v=wtJniTtR69I",
+                            "duration": 812
+                        },
+                        {
+                            "number": 91,
+                            "title": "Learn to Read Quran #91 Surah al Takathur Stop Rule",
+                            "video_id": "6ZpgZWWkwcg",
+                            "url": "https://www.youtube.com/watch?v=6ZpgZWWkwcg",
+                            "duration": 807
+                        },
+                        {
+                            "number": 92,
+                            "title": "Learn to Read Quran #92 Surah al Qariah Stop Rule",
+                            "video_id": "7uzQ7wgZUww",
+                            "url": "https://www.youtube.com/watch?v=7uzQ7wgZUww",
+                            "duration": 1050
+                        },
+                        {
+                            "number": 93,
+                            "title": "Learn to Read Quran #93 Surah al Aadiyaat Stop Rule",
+                            "video_id": "9RT81Q8po_M",
+                            "url": "https://www.youtube.com/watch?v=9RT81Q8po_M",
+                            "duration": 1063
+                        },
+                        {
+                            "number": 94,
+                            "title": "Learn to Read Quran #94 Surah al Zilzaal Stop Rule",
+                            "video_id": "H14ATi1daMY",
+                            "url": "https://www.youtube.com/watch?v=H14ATi1daMY",
+                            "duration": 951
+                        },
+                        {
+                            "number": 95,
+                            "title": "Learn to Read Salah #1 Tashahud",
+                            "video_id": "eeBM3XjPj0k",
+                            "url": "https://www.youtube.com/watch?v=eeBM3XjPj0k",
+                            "duration": 628
+                        },
+                        {
+                            "number": 96,
+                            "title": "Learn to Read Quran #95 Surah al Bayyinah 1/2",
+                            "video_id": "4ALIi3udJ5A",
+                            "url": "https://www.youtube.com/watch?v=4ALIi3udJ5A",
+                            "duration": 808
+                        },
+                        {
+                            "number": 97,
+                            "title": "Learn to Read Quran #96 Surah al Bayyinah 2:2",
+                            "video_id": "8AHqDisUrOQ",
+                            "url": "https://www.youtube.com/watch?v=8AHqDisUrOQ",
+                            "duration": 858
+                        },
+                        {
+                            "number": 98,
+                            "title": "Learn to Read Quran #97 Surah al Qadr",
+                            "video_id": "PSpzTDemjf0",
+                            "url": "https://www.youtube.com/watch?v=PSpzTDemjf0",
+                            "duration": 740
+                        },
+                        {
+                            "number": 99,
+                            "title": "Learn to Read Quran #98 Surah al Alaq 1/2",
+                            "video_id": "XAo814j3od8",
+                            "url": "https://www.youtube.com/watch?v=XAo814j3od8",
+                            "duration": 800
+                        },
+                        {
+                            "number": 100,
+                            "title": "Learn to Read Quran #99 Surah al Alaq 2/2",
+                            "video_id": "Mphc7BAFQ9c",
+                            "url": "https://www.youtube.com/watch?v=Mphc7BAFQ9c",
+                            "duration": 844
+                        },
+                        {
+                            "number": 101,
+                            "title": "Learn to Read Quran #100 Surah al Teen",
+                            "video_id": "vVHyV0v0V38",
+                            "url": "https://www.youtube.com/watch?v=vVHyV0v0V38",
+                            "duration": 743
+                        },
+                        {
+                            "number": 102,
+                            "title": "Learn to Read Quran #101 Surah Inshirah",
+                            "video_id": "fhuCgGbyhnU",
+                            "url": "https://www.youtube.com/watch?v=fhuCgGbyhnU",
+                            "duration": 637
+                        },
+                        {
+                            "number": 103,
+                            "title": "Learn to Read Quran #102 Surah al Duha",
+                            "video_id": "JmBQbOV1eL0",
+                            "url": "https://www.youtube.com/watch?v=JmBQbOV1eL0",
+                            "duration": 831
+                        },
+                        {
+                            "number": 104,
+                            "title": "Learn to Read Quran #103 Surah al Layl 1:2",
+                            "video_id": "Zc8zEUqYGjM",
+                            "url": "https://www.youtube.com/watch?v=Zc8zEUqYGjM",
+                            "duration": 862
+                        },
+                        {
+                            "number": 105,
+                            "title": "Learn to Read Quran #104 Surah al Layl 2/2",
+                            "video_id": "2mXNEw5vlNs",
+                            "url": "https://www.youtube.com/watch?v=2mXNEw5vlNs",
+                            "duration": 656
+                        },
+                        {
+                            "number": 106,
+                            "title": "Learn to Read #quran  #105 Surah al Shams 1/2",
+                            "video_id": "U28yr0xB464",
+                            "url": "https://www.youtube.com/watch?v=U28yr0xB464",
+                            "duration": 852
+                        },
+                        {
+                            "number": 107,
+                            "title": "Learn to Read #quran  #106 Surah al Shams 2/2",
+                            "video_id": "EOm5bHcoiFA",
+                            "url": "https://www.youtube.com/watch?v=EOm5bHcoiFA",
+                            "duration": 828
+                        },
+                        {
+                            "number": 108,
+                            "title": "Learn to Read #quran  #107 Surah al Balad 1-2",
+                            "video_id": "q-zsZFi3lOc",
+                            "url": "https://www.youtube.com/watch?v=q-zsZFi3lOc",
+                            "duration": 840
+                        },
+                        {
+                            "number": 109,
+                            "title": "Learn to Read #quran  #108 Surah al Balad 2/2",
+                            "video_id": "W2PxCgBjN8g",
+                            "url": "https://www.youtube.com/watch?v=W2PxCgBjN8g",
+                            "duration": 915
+                        },
+                        {
+                            "number": 110,
+                            "title": "Learn to Read #quran  #109 Surah al Fajr 1/3",
+                            "video_id": "vv3l-SPxkw0",
+                            "url": "https://www.youtube.com/watch?v=vv3l-SPxkw0",
+                            "duration": 790
+                        },
+                        {
+                            "number": 111,
+                            "title": "Learn to Read #quran  #110 Surah al Fajr 2:3",
+                            "video_id": "Gs12RuUGQTs",
+                            "url": "https://www.youtube.com/watch?v=Gs12RuUGQTs",
+                            "duration": 1069
+                        },
+                        {
+                            "number": 112,
+                            "title": "Learn to Read #quran  #111 Surah al Fajr 3/3",
+                            "video_id": "_rXbyfLcivE",
+                            "url": "https://www.youtube.com/watch?v=_rXbyfLcivE",
+                            "duration": 1118
+                        },
+                        {
+                            "number": 113,
+                            "title": "Learn to Read #quran  #111 Surah al Ghashiya 1:2",
+                            "video_id": "aHXgOMBA3CU",
+                            "url": "https://www.youtube.com/watch?v=aHXgOMBA3CU",
+                            "duration": 1085
+                        },
+                        {
+                            "number": 114,
+                            "title": "Learn to Read #quran  #112 Surah al Ghashiya 2/2",
+                            "video_id": "d9s__3OGr6E",
+                            "url": "https://www.youtube.com/watch?v=d9s__3OGr6E",
+                            "duration": 1069
+                        },
+                        {
+                            "number": 115,
+                            "title": "Learn to Read #quran  #113 Surah al A'laa  1/2",
+                            "video_id": "zI2EevCZj8s",
+                            "url": "https://www.youtube.com/watch?v=zI2EevCZj8s",
+                            "duration": 804
+                        },
+                        {
+                            "number": 116,
+                            "title": "Learn to Read #quran  #114 Surah al A'laa  2:2",
+                            "video_id": "Bg0QhT-Hk08",
+                            "url": "https://www.youtube.com/watch?v=Bg0QhT-Hk08",
+                            "duration": 785
+                        },
+                        {
+                            "number": 117,
+                            "title": "Learn to Read #quran  #115 Surah al Tariq  1/2",
+                            "video_id": "P6GxNm05jR0",
+                            "url": "https://www.youtube.com/watch?v=P6GxNm05jR0",
+                            "duration": 651
+                        },
+                        {
+                            "number": 118,
+                            "title": "Learn to Read #quran  #116 Surah al Tariq  2/2",
+                            "video_id": "sIfMSKHoP1Y",
+                            "url": "https://www.youtube.com/watch?v=sIfMSKHoP1Y",
+                            "duration": 734
+                        },
+                        {
+                            "number": 119,
+                            "title": "Learn to Read #quran #117 Surah al Burooj 1/3 new",
+                            "video_id": "CegUdLgjYlo",
+                            "url": "https://www.youtube.com/watch?v=CegUdLgjYlo",
+                            "duration": 727
+                        },
+                        {
+                            "number": 120,
+                            "title": "Learn to Read #quran #118 Surah al Burooj 2/3",
+                            "video_id": "wgk92oPDgiY",
+                            "url": "https://www.youtube.com/watch?v=wgk92oPDgiY",
+                            "duration": 594
+                        },
+                        {
+                            "number": 121,
+                            "title": "Learn to Read #quran #119 Surah al Burooj 3/3",
+                            "video_id": "W49ZGIA6qLE",
+                            "url": "https://www.youtube.com/watch?v=W49ZGIA6qLE",
+                            "duration": 578
+                        },
+                        {
+                            "number": 122,
+                            "title": "Learn to Read #quran #120 Surah al Inshiqaq 1/3",
+                            "video_id": "iFITgWCRB-4",
+                            "url": "https://www.youtube.com/watch?v=iFITgWCRB-4",
+                            "duration": 720
+                        },
+                        {
+                            "number": 123,
+                            "title": "Learn to Read #quran #121 Surah al Inshiqaq 2/3",
+                            "video_id": "sqY8CQlz-tE",
+                            "url": "https://www.youtube.com/watch?v=sqY8CQlz-tE",
+                            "duration": 683
+                        },
+                        {
+                            "number": 124,
+                            "title": "Learn to Read #quran #122 Surah al Inshiqaq 3/3",
+                            "video_id": "CAAIG3LaPx4",
+                            "url": "https://www.youtube.com/watch?v=CAAIG3LaPx4",
+                            "duration": 693
+                        },
+                        {
+                            "number": 125,
+                            "title": "Learn to Read #quran #123 Surah al Mutaffifeen 1/3",
+                            "video_id": "zATfeGCyjHw",
+                            "url": "https://www.youtube.com/watch?v=zATfeGCyjHw",
+                            "duration": 690
+                        },
+                        {
+                            "number": 126,
+                            "title": "Learn to Read #quran #124 Surah al Mutaffifeen 2/4",
+                            "video_id": "u5gd0MvXhs4",
+                            "url": "https://www.youtube.com/watch?v=u5gd0MvXhs4",
+                            "duration": 659
+                        },
+                        {
+                            "number": 127,
+                            "title": "Learn to Read #quran #125 Surah al Mutaffifeen 3/4",
+                            "video_id": "bnBrgaEhCQM",
+                            "url": "https://www.youtube.com/watch?v=bnBrgaEhCQM",
+                            "duration": 734
+                        },
+                        {
+                            "number": 128,
+                            "title": "Learn to Read #quran #126 Surah al Mutaffifeen 4:4",
+                            "video_id": "uEcjPlzd0Y0",
+                            "url": "https://www.youtube.com/watch?v=uEcjPlzd0Y0",
+                            "duration": 830
+                        },
+                        {
+                            "number": 129,
+                            "title": "Learn to Read #quran #127 Surah al Infitaar 1:2",
+                            "video_id": "tCIqubbFzYo",
+                            "url": "https://www.youtube.com/watch?v=tCIqubbFzYo",
+                            "duration": 754
+                        },
+                        {
+                            "number": 130,
+                            "title": "Learn to Read #quran #128 Surah al Infitaar 2/2",
+                            "video_id": "k0FXRB98xB4",
+                            "url": "https://www.youtube.com/watch?v=k0FXRB98xB4",
+                            "duration": 723
+                        },
+                        {
+                            "number": 131,
+                            "title": "Learn to Read #quran #129 Surah al Takweer 1/3",
+                            "video_id": "ujK9L94j_aQ",
+                            "url": "https://www.youtube.com/watch?v=ujK9L94j_aQ",
+                            "duration": 678
+                        },
+                        {
+                            "number": 132,
+                            "title": "Learn to Read #quran #130 Surah al Takweer 2/3",
+                            "video_id": "8dxmFrr2s4Y",
+                            "url": "https://www.youtube.com/watch?v=8dxmFrr2s4Y",
+                            "duration": 663
+                        },
+                        {
+                            "number": 133,
+                            "title": "Learn to Read #quran #131 Surah al Takweer 3/3",
+                            "video_id": "wSRoUMva8N4",
+                            "url": "https://www.youtube.com/watch?v=wSRoUMva8N4",
+                            "duration": 784
+                        },
+                        {
+                            "number": 134,
+                            "title": "Learn to Read #quran #132 Surah Abasa 1/4",
+                            "video_id": "nLz4uknWS2k",
+                            "url": "https://www.youtube.com/watch?v=nLz4uknWS2k",
+                            "duration": 593
+                        },
+                        {
+                            "number": 135,
+                            "title": "Learn to Read #quran #133 Surah Abasa 2/4",
+                            "video_id": "8LJilt10hHU",
+                            "url": "https://www.youtube.com/watch?v=8LJilt10hHU",
+                            "duration": 895
+                        },
+                        {
+                            "number": 136,
+                            "title": "Learn to Read #quran #134 Surah Abasa 3/4",
+                            "video_id": "Y-6e24WZQU4",
+                            "url": "https://www.youtube.com/watch?v=Y-6e24WZQU4",
+                            "duration": 847
+                        },
+                        {
+                            "number": 137,
+                            "title": "Learn to Read #quran #135 Surah Abasa 4/4",
+                            "video_id": "mqYjj_dWJMY",
+                            "url": "https://www.youtube.com/watch?v=mqYjj_dWJMY",
+                            "duration": 786
+                        },
+                        {
+                            "number": 138,
+                            "title": "Learn to Read #quran #136 Surah Naziaat 1/4",
+                            "video_id": "zRoADusHqec",
+                            "url": "https://www.youtube.com/watch?v=zRoADusHqec",
+                            "duration": 915
+                        },
+                        {
+                            "number": 139,
+                            "title": "Learn to Read #quran #137 Surah Naziaat 2/4",
+                            "video_id": "gsPHuWkIJRs",
+                            "url": "https://www.youtube.com/watch?v=gsPHuWkIJRs",
+                            "duration": 664
+                        },
+                        {
+                            "number": 140,
+                            "title": "Learn to Read #quran #138 Surah Naziaat 3/4",
+                            "video_id": "EKlxmXoiVsA",
+                            "url": "https://www.youtube.com/watch?v=EKlxmXoiVsA",
+                            "duration": 694
+                        },
+                        {
+                            "number": 141,
+                            "title": "Learn to Read #quran #139 Surah #Naziaat 4/4",
+                            "video_id": "lY-s1XFsiFk",
+                            "url": "https://www.youtube.com/watch?v=lY-s1XFsiFk",
+                            "duration": 890
+                        },
+                        {
+                            "number": 142,
+                            "title": "Learn to Read #quran #140 Surah #Amma 1/4",
+                            "video_id": "IoHmGilisA8",
+                            "url": "https://www.youtube.com/watch?v=IoHmGilisA8",
+                            "duration": 838
+                        },
+                        {
+                            "number": 143,
+                            "title": "Learn to Read #quran #141 Surah #Amma 2/4 #tajweed",
+                            "video_id": "tNneMBGdGog",
+                            "url": "https://www.youtube.com/watch?v=tNneMBGdGog",
+                            "duration": 900
+                        },
+                        {
+                            "number": 144,
+                            "title": "Learn to Read #quran #142 Surah #Amma 3/4 #tajweed",
+                            "video_id": "tx_EydXQYB0",
+                            "url": "https://www.youtube.com/watch?v=tx_EydXQYB0",
+                            "duration": 908
+                        },
+                        {
+                            "number": 145,
+                            "title": "Learn to Read #quran #143 Surah #Amma 4/4 #tajweed",
+                            "video_id": "ZJekVBhg3ww",
+                            "url": "https://www.youtube.com/watch?v=ZJekVBhg3ww",
+                            "duration": 825
+                        },
+                        {
+                            "number": 146,
+                            "title": "Learn to Read #quran #144 Surah #Mursalat  1/4 #tajweed",
+                            "video_id": "IrgCxJ1O0sc",
+                            "url": "https://www.youtube.com/watch?v=IrgCxJ1O0sc",
+                            "duration": 712
+                        },
+                        {
+                            "number": 147,
+                            "title": "Learn to Read #quran #145 Surah #Mursalat  2/4 #tajweed",
+                            "video_id": "wsR6geTMlbs",
+                            "url": "https://www.youtube.com/watch?v=wsR6geTMlbs",
+                            "duration": 899
+                        },
+                        {
+                            "number": 148,
+                            "title": "Learn to Read #quran #147 Surah #Mursalat  3/3 #tajweed",
+                            "video_id": "mqhPNrp9qok",
+                            "url": "https://www.youtube.com/watch?v=mqhPNrp9qok",
+                            "duration": 1076
+                        },
+                        {
+                            "number": 149,
+                            "title": "Learn to Read #quran #146 Surah #Mursalat 3/4 #tajweed",
+                            "video_id": "XDDuoy5mml8",
+                            "url": "https://www.youtube.com/watch?v=XDDuoy5mml8",
+                            "duration": 1086
+                        },
+                        {
+                            "number": 150,
+                            "title": "Learn to Read #quran #148 Surah al Insaan  1/3 #tajweed",
+                            "video_id": "4BhslgVJNVY",
+                            "url": "https://www.youtube.com/watch?v=4BhslgVJNVY",
+                            "duration": 1019
+                        },
+                        {
+                            "number": 151,
+                            "title": "Learn to Read #quran #149 Surah al Insaan  2/3 #tajweed",
+                            "video_id": "HVS4ZtnFDmM",
+                            "url": "https://www.youtube.com/watch?v=HVS4ZtnFDmM",
+                            "duration": 1086
+                        },
+                        {
+                            "number": 152,
+                            "title": "Learn to Read #quran #150 Surah al Insaan  3/4 #tajweed",
+                            "video_id": "QDYT0GoN16A",
+                            "url": "https://www.youtube.com/watch?v=QDYT0GoN16A",
+                            "duration": 930
+                        },
+                        {
+                            "number": 153,
+                            "title": "Learn to Read #quran #151 Surah al Insaan 4/4 #tajweed",
+                            "video_id": "w6kvrRZwIHM",
+                            "url": "https://www.youtube.com/watch?v=w6kvrRZwIHM",
+                            "duration": 734
+                        },
+                        {
+                            "number": 154,
+                            "title": "Learn to Read #quran #152 Surah al Qiyamah 1/4 #tajweed",
+                            "video_id": "fLC-PkR9nzg",
+                            "url": "https://www.youtube.com/watch?v=fLC-PkR9nzg",
+                            "duration": 836
+                        },
+                        {
+                            "number": 155,
+                            "title": "Learn to Read #quran #153 Surah al Qiyamah 2/4 #tajweed",
+                            "video_id": "wX1RXdyeFp0",
+                            "url": "https://www.youtube.com/watch?v=wX1RXdyeFp0",
+                            "duration": 905
+                        },
+                        {
+                            "number": 156,
+                            "title": "Learn to Read #quran #154 Surah al Qiyamah 3/4 #tajweed",
+                            "video_id": "zwEyB4kq1JA",
+                            "url": "https://www.youtube.com/watch?v=zwEyB4kq1JA",
+                            "duration": 764
+                        },
+                        {
+                            "number": 157,
+                            "title": "Learn to Read #quran #155 Surah al Qiyamah 4/4 #tajweed",
+                            "video_id": "ks-E9mB3baY",
+                            "url": "https://www.youtube.com/watch?v=ks-E9mB3baY",
+                            "duration": 740
+                        },
+                        {
+                            "number": 158,
+                            "title": "Learn to Read #quran #156 Surah al Muddathir 1/4 #tajweed",
+                            "video_id": "gnDAKH-luEM",
+                            "url": "https://www.youtube.com/watch?v=gnDAKH-luEM",
+                            "duration": 861
+                        },
+                        {
+                            "number": 159,
+                            "title": "Learn to Read #quran #157 Surah al Muddathir 2/6 #tajweed",
+                            "video_id": "ItommeLHvXQ",
+                            "url": "https://www.youtube.com/watch?v=ItommeLHvXQ",
+                            "duration": 625
+                        },
+                        {
+                            "number": 160,
+                            "title": "Learn to Read #quran #158 Surah al Muddathir 3/6 #tajweed",
+                            "video_id": "Uz1Uy0eryAs",
+                            "url": "https://www.youtube.com/watch?v=Uz1Uy0eryAs",
+                            "duration": 765
+                        },
+                        {
+                            "number": 161,
+                            "title": "Learn to Read #quran #159 Surah al Muddathir 4/6 #tajweed",
+                            "video_id": "0SVo__JvNQA",
+                            "url": "https://www.youtube.com/watch?v=0SVo__JvNQA",
+                            "duration": 673
+                        },
+                        {
+                            "number": 162,
+                            "title": "Learn to Read #quran #160 Surah al Muddathir 5/6 #tajweed",
+                            "video_id": "J0FFaTcyeKY",
+                            "url": "https://www.youtube.com/watch?v=J0FFaTcyeKY",
+                            "duration": 760
+                        },
+                        {
+                            "number": 163,
+                            "title": "Learn to Read #quran #161 Surah al Muddathir 6/6 #tajweed",
+                            "video_id": "3-hag6nzb4E",
+                            "url": "https://www.youtube.com/watch?v=3-hag6nzb4E",
+                            "duration": 735
+                        },
+                        {
+                            "number": 164,
+                            "title": "Learn to Read #quran #162 Surah al Muzzammil 1/4 #tajweed",
+                            "video_id": "mli7XShuA9M",
+                            "url": "https://www.youtube.com/watch?v=mli7XShuA9M",
+                            "duration": 639
+                        },
+                        {
+                            "number": 165,
+                            "title": "Learn to Read #quran #163a Surah al Muzzammil 2/4 #tajweed",
+                            "video_id": "VaNsRdAlmqo",
+                            "url": "https://www.youtube.com/watch?v=VaNsRdAlmqo",
+                            "duration": 919
+                        },
+                        {
+                            "number": 166,
+                            "title": "Learn to Read #quran #163b Surah al Muzzammil 3/4",
+                            "video_id": "I-vW-PKlBIU",
+                            "url": "https://www.youtube.com/watch?v=I-vW-PKlBIU",
+                            "duration": 672
+                        },
+                        {
+                            "number": 167,
+                            "title": "Learn to Read #quran #164 Surah al Muzzammil 4/4 #tajweed",
+                            "video_id": "Dh_c_3O9iZA",
+                            "url": "https://www.youtube.com/watch?v=Dh_c_3O9iZA",
+                            "duration": 777
+                        },
+                        {
+                            "number": 168,
+                            "title": "Learn to Read #quran #165 Surah al Jinn 1/5 #tajweed",
+                            "video_id": "tjvfZWtUcdc",
+                            "url": "https://www.youtube.com/watch?v=tjvfZWtUcdc",
+                            "duration": 713
+                        },
+                        {
+                            "number": 169,
+                            "title": "Learn to Read #quran #166 Surah al Jinn 2/5 #tajweed",
+                            "video_id": "hzMZ_No1gFI",
+                            "url": "https://www.youtube.com/watch?v=hzMZ_No1gFI",
+                            "duration": 1039
+                        },
+                        {
+                            "number": 170,
+                            "title": "Learn to Read #quran #167 Surah al Jinn 3/5 #tajweed",
+                            "video_id": "AxNmuVAgY60",
+                            "url": "https://www.youtube.com/watch?v=AxNmuVAgY60",
+                            "duration": 753
+                        },
+                        {
+                            "number": 171,
+                            "title": "Learn to Read #quran #168 Surah al Jinn 4/5 #tajweed",
+                            "video_id": "CvQlTE4eqNY",
+                            "url": "https://www.youtube.com/watch?v=CvQlTE4eqNY",
+                            "duration": 765
+                        },
+                        {
+                            "number": 172,
+                            "title": "Learn to Read #quran #169 Surah al Jinn 5/5 #tajweed",
+                            "video_id": "B6DGPdHJmno",
+                            "url": "https://www.youtube.com/watch?v=B6DGPdHJmno",
+                            "duration": 813
+                        },
+                        {
+                            "number": 173,
+                            "title": "Learn to Read #quran #170 Surah Nuh 1/5 #tajweed",
+                            "video_id": "ii1_u25h8H8",
+                            "url": "https://www.youtube.com/watch?v=ii1_u25h8H8",
+                            "duration": 1176
+                        },
+                        {
+                            "number": 174,
+                            "title": "Learn to Read #quran #171 Surah Nuh 2/4 #tajweed",
+                            "video_id": "RDP2lfAjDl4",
+                            "url": "https://www.youtube.com/watch?v=RDP2lfAjDl4",
+                            "duration": 1033
+                        },
+                        {
+                            "number": 175,
+                            "title": "Learn to Read #quran #172 Surah Nuh 3/4 #tajweed",
+                            "video_id": "UgBYSG8fULo",
+                            "url": "https://www.youtube.com/watch?v=UgBYSG8fULo",
+                            "duration": 901
+                        },
+                        {
+                            "number": 176,
+                            "title": "Learn to Read #quran #173 Surah Nuh 4/4 #tajweed",
+                            "video_id": "KXsj-PbhGR4",
+                            "url": "https://www.youtube.com/watch?v=KXsj-PbhGR4",
+                            "duration": 832
+                        },
+                        {
+                            "number": 177,
+                            "title": "Learn to Read #quran #174 Surah al Maarij 1/4 #tajweed",
+                            "video_id": "Jb4T7XHVaXM",
+                            "url": "https://www.youtube.com/watch?v=Jb4T7XHVaXM",
+                            "duration": 848
+                        },
+                        {
+                            "number": 178,
+                            "title": "Learn to Read #quran #175 Surah al Maarij 2/4 #tajweed",
+                            "video_id": "-dRfpG7m0CI",
+                            "url": "https://www.youtube.com/watch?v=-dRfpG7m0CI",
+                            "duration": 842
+                        },
+                        {
+                            "number": 179,
+                            "title": "Learn to Read #quran #176 Surah al Maarij 3/4 #tajweed",
+                            "video_id": "KkB3v2y9Vq8",
+                            "url": "https://www.youtube.com/watch?v=KkB3v2y9Vq8",
+                            "duration": 820
+                        },
+                        {
+                            "number": 180,
+                            "title": "Learn to Read #quran #177 Surah al Maarij 4/4 #tajweed",
+                            "video_id": "z6Xwq7FYN1Q",
+                            "url": "https://www.youtube.com/watch?v=z6Xwq7FYN1Q",
+                            "duration": 934
+                        },
+                        {
+                            "number": 181,
+                            "title": "Learn to Read #quran #178 Surah al Haaqa 1/5 #tajweed",
+                            "video_id": "TiOqcv7uNoE",
+                            "url": "https://www.youtube.com/watch?v=TiOqcv7uNoE",
+                            "duration": 1107
+                        },
+                        {
+                            "number": 182,
+                            "title": "Learn to Read #quran #179 Surah al Haaqa 2/6 #tajweed",
+                            "video_id": "nzHv63kIhS4",
+                            "url": "https://www.youtube.com/watch?v=nzHv63kIhS4",
+                            "duration": 767
+                        },
+                        {
+                            "number": 183,
+                            "title": "Learn to Read #quran #180 Surah al Haaqa 3/6 #tajweed",
+                            "video_id": "Ppvjdd_5j-U",
+                            "url": "https://www.youtube.com/watch?v=Ppvjdd_5j-U",
+                            "duration": 861
+                        },
+                        {
+                            "number": 184,
+                            "title": "Learn to Read #quran #181 Surah al Haaqa 4/5 #tajweed",
+                            "video_id": "d8COLlz0Ad4",
+                            "url": "https://www.youtube.com/watch?v=d8COLlz0Ad4",
+                            "duration": 781
+                        },
+                        {
+                            "number": 185,
+                            "title": "Learn to Read #quran #182 Surah al Haaqa 5/5 #tajweed",
+                            "video_id": "I2mXoE6vdT8",
+                            "url": "https://www.youtube.com/watch?v=I2mXoE6vdT8",
+                            "duration": 724
+                        },
+                        {
+                            "number": 186,
+                            "title": "Learn to Read #quran #183 Surah al Qalam 1/5 #tajweed",
+                            "video_id": "2U5ecKRT63s",
+                            "url": "https://www.youtube.com/watch?v=2U5ecKRT63s",
+                            "duration": 999
+                        },
+                        {
+                            "number": 187,
+                            "title": "Learn to Read #quran #184 Surah al Qalam 2/5 #tajweed",
+                            "video_id": "CBoP-YLOFCY",
+                            "url": "https://www.youtube.com/watch?v=CBoP-YLOFCY",
+                            "duration": 802
+                        },
+                        {
+                            "number": 188,
+                            "title": "Learn to Read #quran #185 Surah al Qalam 3/5 #tajweed",
+                            "video_id": "CarjwKsk98M",
+                            "url": "https://www.youtube.com/watch?v=CarjwKsk98M",
+                            "duration": 781
+                        },
+                        {
+                            "number": 189,
+                            "title": "Learn to Read #quran #186 Surah al Qalam 4/6 #tajweed",
+                            "video_id": "CUGb9Ueo7d8",
+                            "url": "https://www.youtube.com/watch?v=CUGb9Ueo7d8",
+                            "duration": 765
+                        },
+                        {
+                            "number": 190,
+                            "title": "Learn to Read #quran #187 Surah al Qalam 5/6 #tajweed",
+                            "video_id": "xsHTL0AK1ZY",
+                            "url": "https://www.youtube.com/watch?v=xsHTL0AK1ZY",
+                            "duration": 691
+                        },
+                        {
+                            "number": 191,
+                            "title": "Learn to Read #quran #188 Surah al Qalam 6/6 #tajweed",
+                            "video_id": "fQrafcd3Wjw",
+                            "url": "https://www.youtube.com/watch?v=fQrafcd3Wjw",
+                            "duration": 615
+                        },
+                        {
+                            "number": 192,
+                            "title": "Learn to Read #quran #189 Surah al Mulk 1/5 #tajweed",
+                            "video_id": "k9Mq8q_QOlM",
+                            "url": "https://www.youtube.com/watch?v=k9Mq8q_QOlM",
+                            "duration": 1020
+                        },
+                        {
+                            "number": 193,
+                            "title": "Learn to Read #quran #190 Surah al Mulk 2/5 #tajweed",
+                            "video_id": "IxeK2UIbW9A",
+                            "url": "https://www.youtube.com/watch?v=IxeK2UIbW9A",
+                            "duration": 990
+                        },
+                        {
+                            "number": 194,
+                            "title": "Learn to Read #quran #191 Surah al Mulk 3/5 #tajweed",
+                            "video_id": "JsUzgXnUqUY",
+                            "url": "https://www.youtube.com/watch?v=JsUzgXnUqUY",
+                            "duration": 980
+                        },
+                        {
+                            "number": 195,
+                            "title": "Learn to Read #quran #192 Surah al Mulk 4/5 #tajweed",
+                            "video_id": "q0wP_rOtoFM",
+                            "url": "https://www.youtube.com/watch?v=q0wP_rOtoFM",
+                            "duration": 1119
+                        },
+                        {
+                            "number": 196,
+                            "title": "Learn to Read #quran #193 Surah al Mulk 5/5 #tajweed",
+                            "video_id": "u__jETckkEk",
+                            "url": "https://www.youtube.com/watch?v=u__jETckkEk",
+                            "duration": 1133
+                        },
+                        {
+                            "number": 197,
+                            "title": "Learn to Read #quran #194 Surah al Tahreem 1/4 #tajweed",
+                            "video_id": "JnNyz7Y_WdQ",
+                            "url": "https://www.youtube.com/watch?v=JnNyz7Y_WdQ",
+                            "duration": 1018
+                        },
+                        {
+                            "number": 198,
+                            "title": "Learn to Read #quran #195 Surah al Tahreem 2/4 #tajweed",
+                            "video_id": "ocVfnwAeVtk",
+                            "url": "https://www.youtube.com/watch?v=ocVfnwAeVtk",
+                            "duration": 964
+                        },
+                        {
+                            "number": 199,
+                            "title": "Learn to Read #quran #196 Surah al Tahreem 3/4 #tajweed",
+                            "video_id": "KkCxILLtQoY",
+                            "url": "https://www.youtube.com/watch?v=KkCxILLtQoY",
+                            "duration": 968
+                        },
+                        {
+                            "number": 200,
+                            "title": "Learn to Read #quran #197 Surah al Tahreem 4/4 #tajweed",
+                            "video_id": "cMIa62q2WsU",
+                            "url": "https://www.youtube.com/watch?v=cMIa62q2WsU",
+                            "duration": 620
+                        },
+                        {
+                            "number": 201,
+                            "title": "Learn to Read #quran #198 Surah al Talaq 1/4 #tajweed",
+                            "video_id": "DjIWQnQQJqo",
+                            "url": "https://www.youtube.com/watch?v=DjIWQnQQJqo",
+                            "duration": 917
+                        },
+                        {
+                            "number": 202,
+                            "title": "Learn to Read #quran #199 Surah al Talaq 2/4 #tajweed",
+                            "video_id": "Pyzs8v5ZTQQ",
+                            "url": "https://www.youtube.com/watch?v=Pyzs8v5ZTQQ",
+                            "duration": 765
+                        },
+                        {
+                            "number": 203,
+                            "title": "Learn to Read #quran #200 Surah al Talaq 3/4 #tajweed",
+                            "video_id": "-9gyblX1NP8",
+                            "url": "https://www.youtube.com/watch?v=-9gyblX1NP8",
+                            "duration": 1072
+                        },
+                        {
+                            "number": 204,
+                            "title": "Learn to Read #quran #201 Surah al Talaq 4/4 #tajweed",
+                            "video_id": "Wd60tMWo5xQ",
+                            "url": "https://www.youtube.com/watch?v=Wd60tMWo5xQ",
+                            "duration": 983
+                        },
+                        {
+                            "number": 205,
+                            "title": "Learn to Read #quran #202 Surah al Taghabun 1/4 #tajweed",
+                            "video_id": "1NTQKYkwJkQ",
+                            "url": "https://www.youtube.com/watch?v=1NTQKYkwJkQ",
+                            "duration": 936
+                        },
+                        {
+                            "number": 206,
+                            "title": "Learn to Read #quran #203 Surah al Taghabun 2/4 #tajweed",
+                            "video_id": "69AQooGn1Qs",
+                            "url": "https://www.youtube.com/watch?v=69AQooGn1Qs",
+                            "duration": 1282
+                        },
+                        {
+                            "number": 207,
+                            "title": "Learn to Read #quran #204 Surah al Taghabun 3/4 #tajweed",
+                            "video_id": "rt1tzAC4Guo",
+                            "url": "https://www.youtube.com/watch?v=rt1tzAC4Guo",
+                            "duration": 1039
+                        },
+                        {
+                            "number": 208,
+                            "title": "Learn to Read #quran #205 Surah al Taghabun 4/4 #tajweed",
+                            "video_id": "iR3xA1CdkeY",
+                            "url": "https://www.youtube.com/watch?v=iR3xA1CdkeY",
+                            "duration": 947
+                        },
+                        {
+                            "number": 209,
+                            "title": "Learn to Read #quran #206 Surah al Munafiqoon 1/3 #tajweed",
+                            "video_id": "WXb_RtJtVz0",
+                            "url": "https://www.youtube.com/watch?v=WXb_RtJtVz0",
+                            "duration": 1125
+                        },
+                        {
+                            "number": 210,
+                            "title": "Learn to Read #quran #207 Surah al Munafiqoon 2/3 #tajweed",
+                            "video_id": "b07ZZ_9dvEc",
+                            "url": "https://www.youtube.com/watch?v=b07ZZ_9dvEc",
+                            "duration": 1017
+                        },
+                        {
+                            "number": 211,
+                            "title": "Learn to Read #quran #208 Surah al Munafiqoon 3:3 #tajweed",
+                            "video_id": "a37tQIDAvmE",
+                            "url": "https://www.youtube.com/watch?v=a37tQIDAvmE",
+                            "duration": 1293
+                        },
+                        {
+                            "number": 212,
+                            "title": "Learn to Read #quran #209 Surah al Juma'h 1/3 #tajweed",
+                            "video_id": "x-7Nalg0wos",
+                            "url": "https://www.youtube.com/watch?v=x-7Nalg0wos",
+                            "duration": 921
+                        },
+                        {
+                            "number": 213,
+                            "title": "Learn to Read #quran #210 Surah al Juma'h 2/4 #tajweed",
+                            "video_id": "nwIa_qAQ8fY",
+                            "url": "https://www.youtube.com/watch?v=nwIa_qAQ8fY",
+                            "duration": 722
+                        },
+                        {
+                            "number": 214,
+                            "title": "Learn to Read #quran #211 Surah al Juma'h 3/4 #tajweed",
+                            "video_id": "R5H2ResGH2E",
+                            "url": "https://www.youtube.com/watch?v=R5H2ResGH2E",
+                            "duration": 632
+                        },
+                        {
+                            "number": 215,
+                            "title": "Learn to Read #quran #212 Surah al Juma'h 4/4 #tajweed",
+                            "video_id": "snu60Ph18dY",
+                            "url": "https://www.youtube.com/watch?v=snu60Ph18dY",
+                            "duration": 646
+                        },
+                        {
+                            "number": 216,
+                            "title": "Learn to Read #quran #213 Surah al Saff 1/4 #tajweed",
+                            "video_id": "LzYFc4z-GOQ",
+                            "url": "https://www.youtube.com/watch?v=LzYFc4z-GOQ",
+                            "duration": 1091
+                        },
+                        {
+                            "number": 217,
+                            "title": "Learn to Read #quran #214 Surah al Saff 2/4 #tajweed",
+                            "video_id": "iTI2Qrryzu8",
+                            "url": "https://www.youtube.com/watch?v=iTI2Qrryzu8",
+                            "duration": 837
+                        },
+                        {
+                            "number": 218,
+                            "title": "Learn to Read #quran #215 Surah al Saff 3/4 #tajweed",
+                            "video_id": "8pV-UQiClXw",
+                            "url": "https://www.youtube.com/watch?v=8pV-UQiClXw",
+                            "duration": 736
+                        },
+                        {
+                            "number": 219,
+                            "title": "Learn to Read #quran #216 Surah al Saff 4/4 #tajweed",
+                            "video_id": "N5kAnVO3oyQ",
+                            "url": "https://www.youtube.com/watch?v=N5kAnVO3oyQ",
+                            "duration": 823
+                        },
+                        {
+                            "number": 220,
+                            "title": "Learn to Read #quran #217 Surah al Mumtahana 1/5 #tajweed",
+                            "video_id": "prxunLnLVok",
+                            "url": "https://www.youtube.com/watch?v=prxunLnLVok",
+                            "duration": 977
+                        },
+                        {
+                            "number": 221,
+                            "title": "Learn to Read #quran #218 Surah al Mumtahana 2/5 #tajweed",
+                            "video_id": "UsFKvxPV7Gw",
+                            "url": "https://www.youtube.com/watch?v=UsFKvxPV7Gw",
+                            "duration": 1009
+                        },
+                        {
+                            "number": 222,
+                            "title": "Learn to Read #quran #219 Surah al Mumtahana 3:5 #tajweed",
+                            "video_id": "SewApNflLoI",
+                            "url": "https://www.youtube.com/watch?v=SewApNflLoI",
+                            "duration": 901
+                        },
+                        {
+                            "number": 223,
+                            "title": "Learn to Read #quran #220 Surah al Mumtahana 4/5 #tajweed",
+                            "video_id": "EX4WV6FSNEk",
+                            "url": "https://www.youtube.com/watch?v=EX4WV6FSNEk",
+                            "duration": 920
+                        },
+                        {
+                            "number": 224,
+                            "title": "Learn to Read #quran #221 Surah al Mumtahana 5/5 #tajweed",
+                            "video_id": "QdukkfO0pMU",
+                            "url": "https://www.youtube.com/watch?v=QdukkfO0pMU",
+                            "duration": 844
+                        },
+                        {
+                            "number": 225,
+                            "title": "Learn to Read #quran #222 Surah al Hashr 1/6 #tajweed",
+                            "video_id": "PbduB91TFH4",
+                            "url": "https://www.youtube.com/watch?v=PbduB91TFH4",
+                            "duration": 955
+                        },
+                        {
+                            "number": 226,
+                            "title": "Learn to Read #quran #223 Surah al Hashr 2/6 #tajweed",
+                            "video_id": "LsIUDequN54",
+                            "url": "https://www.youtube.com/watch?v=LsIUDequN54",
+                            "duration": 832
+                        },
+                        {
+                            "number": 227,
+                            "title": "Learn to Read #quran #224 Surah al Hashr 3/6 #tajweed",
+                            "video_id": "7fTYUG8flIk",
+                            "url": "https://www.youtube.com/watch?v=7fTYUG8flIk",
+                            "duration": 945
+                        },
+                        {
+                            "number": 228,
+                            "title": "Learn to Read #quran #225 Surah al Hashr 4/6 #tajweed",
+                            "video_id": "7n53b-8rsEw",
+                            "url": "https://www.youtube.com/watch?v=7n53b-8rsEw",
+                            "duration": 835
+                        },
+                        {
+                            "number": 229,
+                            "title": "Learn to Read #quran #226 Surah al Hashr 5/6 #tajweed",
+                            "video_id": "SLU9xBC5L_0",
+                            "url": "https://www.youtube.com/watch?v=SLU9xBC5L_0",
+                            "duration": 887
+                        },
+                        {
+                            "number": 230,
+                            "title": "Learn to Read #quran #227 Surah al Hashr 6/6 #tajweed",
+                            "video_id": "raRdZvGw6TI",
+                            "url": "https://www.youtube.com/watch?v=raRdZvGw6TI",
+                            "duration": 803
+                        },
+                        {
+                            "number": 231,
+                            "title": "Learn to Read #quran #228 Surah al Mujadilah 1/9 #tajweed",
+                            "video_id": "CWxe83GDnto",
+                            "url": "https://www.youtube.com/watch?v=CWxe83GDnto",
+                            "duration": 1091
+                        },
+                        {
+                            "number": 232,
+                            "title": "Learn to Read #quran #229 Surah al Mujadilah 2/9 #tajweed",
+                            "video_id": "9WI1aHPNyUk",
+                            "url": "https://www.youtube.com/watch?v=9WI1aHPNyUk",
+                            "duration": 825
+                        },
+                        {
+                            "number": 233,
+                            "title": "Learn to Read #quran #230 Surah al Mujadilah 3/9 #tajweed",
+                            "video_id": "3Z2I9qn_lFs",
+                            "url": "https://www.youtube.com/watch?v=3Z2I9qn_lFs",
+                            "duration": 825
+                        },
+                        {
+                            "number": 234,
+                            "title": "Learn to Read #quran #231 Surah al Mujadilah 4/9 #tajweed",
+                            "video_id": "pxQQ4r8LwKg",
+                            "url": "https://www.youtube.com/watch?v=pxQQ4r8LwKg",
+                            "duration": 800
+                        },
+                        {
+                            "number": 235,
+                            "title": "Learn to Read #quran #232 Surah al Mujadilah 5/9 #tajweed",
+                            "video_id": "ertL5LJGC_c",
+                            "url": "https://www.youtube.com/watch?v=ertL5LJGC_c",
+                            "duration": 627
+                        },
+                        {
+                            "number": 236,
+                            "title": "Learn to Read #quran #233 Surah al Mujadilah 6/9 #tajweed",
+                            "video_id": "cvgXcRk5Wug",
+                            "url": "https://www.youtube.com/watch?v=cvgXcRk5Wug",
+                            "duration": 690
+                        },
+                        {
+                            "number": 237,
+                            "title": "Learn to Read #quran #234 Surah al Mujadilah 7/9 #tajweed",
+                            "video_id": "e5fZEqJmqgw",
+                            "url": "https://www.youtube.com/watch?v=e5fZEqJmqgw",
+                            "duration": 838
+                        }
+                    ]
                 }
             ]
         }

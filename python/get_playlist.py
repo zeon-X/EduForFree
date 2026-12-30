@@ -2,7 +2,7 @@
 import json
 import yt_dlp
 
-PLAYLIST_URL = "https://www.youtube.com/playlist?list=PLpIDWDekRklh8WL_cyF-EQkuoIQ60wMZ-"
+PLAYLIST_URL = "https://youtube.com/playlist?list=PLSCByKt3vw-Y0mkz6GOJvn4Qrq8KCGhr0&si=sACHa13Yz6KppluI"
 
 options = {
     "extract_flat": True,
