@@ -121,7 +121,7 @@ function playVideo(index) {
   state.videoIndex = index;
   const videoId = safeText(video.video_id);
   if (videoId) {
-    $("#lesson-player").innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(videoId)}?autoplay=1&rel=0" title="${titleFor(video, index).replace(/[&<>\"]/g, "")}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
+    $("#lesson-player").innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(videoId)}?autoplay=1&rel=0&iv_load_policy=3" title="${titleFor(video, index).replace(/[&<>\"]/g, "")}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
   } else {
     $("#lesson-player").innerHTML = '<div class="player-placeholder"><span lang="ar" dir="rtl">بِسْمِ اللَّهِ</span><small>Video link has not been added yet</small></div>';
   }
