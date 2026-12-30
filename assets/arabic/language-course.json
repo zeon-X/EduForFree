@@ -1,0 +1,752 @@
+{
+    "courseTitle": "Quranic Arabic Language Course",
+    "courseDescription": "A comprehensive Quranic Arabic learning course by Professor Mokhter Ahmad, covering Arabic language fundamentals and Quranic understanding through recorded lessons.",
+    "lessons": [
+        {
+            "playlist": [
+                {
+                    "playlistTitle": "Quranic Arabic Language – Main Course",
+                    "playlistDescription": "A structured series of 72 lessons introducing Quranic Arabic, taught by Professor Mokhter Ahmad.",
+                    "author": "Professor Mokhter Ahmad",
+                    "videos": [
+                        {
+                            "number": 1,
+                            "title": "Quranic Arabic Language Course | Class 1 | কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ | Professor Mokhter Ahmad",
+                            "video_id": "3IooMEUScTQ",
+                            "url": "https://www.youtube.com/watch?v=3IooMEUScTQ",
+                            "duration": 1541
+                        },
+                        {
+                            "number": 2,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 2 | Professor Mokhter Ahmad",
+                            "video_id": "CAH8qqkgJBA",
+                            "url": "https://www.youtube.com/watch?v=CAH8qqkgJBA",
+                            "duration": 1480
+                        },
+                        {
+                            "number": 3,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 3 | Professor Mokhter Ahmad",
+                            "video_id": "7PAk5kmeeyo",
+                            "url": "https://www.youtube.com/watch?v=7PAk5kmeeyo",
+                            "duration": 1546
+                        },
+                        {
+                            "number": 4,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 4 | Professor Mokhter Ahmad",
+                            "video_id": "UTOdsR4LZFc",
+                            "url": "https://www.youtube.com/watch?v=UTOdsR4LZFc",
+                            "duration": 1473
+                        },
+                        {
+                            "number": 5,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 5 | Professor Mokhter Ahmad",
+                            "video_id": "1H8o8OVdrBE",
+                            "url": "https://www.youtube.com/watch?v=1H8o8OVdrBE",
+                            "duration": 1254
+                        },
+                        {
+                            "number": 6,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 6 | Professor Mokhter Ahmad",
+                            "video_id": "zaaD2vU_87Q",
+                            "url": "https://www.youtube.com/watch?v=zaaD2vU_87Q",
+                            "duration": 1454
+                        },
+                        {
+                            "number": 7,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 7 | Professor Mokhter Ahmad",
+                            "video_id": "eHVfMZO0dro",
+                            "url": "https://www.youtube.com/watch?v=eHVfMZO0dro",
+                            "duration": 1554
+                        },
+                        {
+                            "number": 8,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 8 | Professor Mokhter Ahmad",
+                            "video_id": "-Q26ngr8VQU",
+                            "url": "https://www.youtube.com/watch?v=-Q26ngr8VQU",
+                            "duration": 1368
+                        },
+                        {
+                            "number": 9,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 9 | Professor Mokhter Ahmad",
+                            "video_id": "-KeHoNCotrk",
+                            "url": "https://www.youtube.com/watch?v=-KeHoNCotrk",
+                            "duration": 1382
+                        },
+                        {
+                            "number": 10,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 10 | Professor Mokhter Ahmad",
+                            "video_id": "2ErO17Dz2mo",
+                            "url": "https://www.youtube.com/watch?v=2ErO17Dz2mo",
+                            "duration": 1397
+                        },
+                        {
+                            "number": 11,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 11 | Professor Mokhter Ahmad",
+                            "video_id": "hahNkc8N-eU",
+                            "url": "https://www.youtube.com/watch?v=hahNkc8N-eU",
+                            "duration": 1632
+                        },
+                        {
+                            "number": 12,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 12 | Professor Mokhter Ahmad",
+                            "video_id": "0u3wQAIJEDw",
+                            "url": "https://www.youtube.com/watch?v=0u3wQAIJEDw",
+                            "duration": 1585
+                        },
+                        {
+                            "number": 13,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 13 | Professor Mokhter Ahmad",
+                            "video_id": "Q7eLnt7Jf_c",
+                            "url": "https://www.youtube.com/watch?v=Q7eLnt7Jf_c",
+                            "duration": 1496
+                        },
+                        {
+                            "number": 14,
+                            "title": "Quranic Arabic Language Course | Quranic Language Course | EP 14 | Professor Mokhter Ahmad",
+                            "video_id": "KMUu73Co_Ig",
+                            "url": "https://www.youtube.com/watch?v=KMUu73Co_Ig",
+                            "duration": 1560
+                        },
+                        {
+                            "number": 15,
+                            "title": "Quranic Arabic Language Course | EP 15 | Professor Mokhter Ahmad",
+                            "video_id": "6Zd-AVzv58I",
+                            "url": "https://www.youtube.com/watch?v=6Zd-AVzv58I",
+                            "duration": 1517
+                        },
+                        {
+                            "number": 16,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 16 | Professor Mokhter Ahmad",
+                            "video_id": "tVYg9INOxlQ",
+                            "url": "https://www.youtube.com/watch?v=tVYg9INOxlQ",
+                            "duration": 1562
+                        },
+                        {
+                            "number": 17,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 17 | Professor Mokhter Ahmad",
+                            "video_id": "Rehae2MnAco",
+                            "url": "https://www.youtube.com/watch?v=Rehae2MnAco",
+                            "duration": 1221
+                        },
+                        {
+                            "number": 18,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 18 | Professor Mokhter Ahmad",
+                            "video_id": "z0VtgCv1Ouo",
+                            "url": "https://www.youtube.com/watch?v=z0VtgCv1Ouo",
+                            "duration": 1225
+                        },
+                        {
+                            "number": 19,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 19 | Professor Mokhter Ahmad",
+                            "video_id": "C3bIXMVTPk4",
+                            "url": "https://www.youtube.com/watch?v=C3bIXMVTPk4",
+                            "duration": 1535
+                        },
+                        {
+                            "number": 20,
+                            "title": "Quranic Arabic Language Course | EP 20 | Professor Mokhter Ahmad",
+                            "video_id": "Ae2aD_vlrRg",
+                            "url": "https://www.youtube.com/watch?v=Ae2aD_vlrRg",
+                            "duration": 1445
+                        },
+                        {
+                            "number": 21,
+                            "title": "Quranic Arabic Language Course | EP 21 | Professor Mokhter Ahmad",
+                            "video_id": "JHCeE_lP4qk",
+                            "url": "https://www.youtube.com/watch?v=JHCeE_lP4qk",
+                            "duration": 1436
+                        },
+                        {
+                            "number": 22,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 22 | Professor Mokhter Ahmad",
+                            "video_id": "hLRvFARceaM",
+                            "url": "https://www.youtube.com/watch?v=hLRvFARceaM",
+                            "duration": 1527
+                        },
+                        {
+                            "number": 23,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 23 | Professor Mokhter Ahmad",
+                            "video_id": "Tfor2TpFO-4",
+                            "url": "https://www.youtube.com/watch?v=Tfor2TpFO-4",
+                            "duration": 1535
+                        },
+                        {
+                            "number": 24,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 24 | Professor Mokhter Ahmad",
+                            "video_id": "Ce272raEIIc",
+                            "url": "https://www.youtube.com/watch?v=Ce272raEIIc",
+                            "duration": 1477
+                        },
+                        {
+                            "number": 25,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 25 | Professor Mokhter Ahmad",
+                            "video_id": "-Nbbx2m3NgA",
+                            "url": "https://www.youtube.com/watch?v=-Nbbx2m3NgA",
+                            "duration": 1455
+                        },
+                        {
+                            "number": 26,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 26 | Professor Mokhter Ahmad",
+                            "video_id": "ct3TQHAJAG0",
+                            "url": "https://www.youtube.com/watch?v=ct3TQHAJAG0",
+                            "duration": 1378
+                        },
+                        {
+                            "number": 27,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 27 | Professor Mokhter Ahmad",
+                            "video_id": "j_Swx77v7f0",
+                            "url": "https://www.youtube.com/watch?v=j_Swx77v7f0",
+                            "duration": 1510
+                        },
+                        {
+                            "number": 28,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 28 | Professor Mokhter Ahmad",
+                            "video_id": "04PaTk9GNiA",
+                            "url": "https://www.youtube.com/watch?v=04PaTk9GNiA",
+                            "duration": 1427
+                        },
+                        {
+                            "number": 29,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 29 | Professor Mokhter Ahmad",
+                            "video_id": "P1Zl1vuP9Z4",
+                            "url": "https://www.youtube.com/watch?v=P1Zl1vuP9Z4",
+                            "duration": 1417
+                        },
+                        {
+                            "number": 30,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 30 | Professor Mokhter Ahmad",
+                            "video_id": "Pr3EgQbSzYI",
+                            "url": "https://www.youtube.com/watch?v=Pr3EgQbSzYI",
+                            "duration": 1460
+                        },
+                        {
+                            "number": 31,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 31 | Professor Mokhter Ahmad",
+                            "video_id": "n_RbAqwxT-o",
+                            "url": "https://www.youtube.com/watch?v=n_RbAqwxT-o",
+                            "duration": 1135
+                        },
+                        {
+                            "number": 32,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 32 | Professor Mokhter Ahmad",
+                            "video_id": "JMkSJusrMww",
+                            "url": "https://www.youtube.com/watch?v=JMkSJusrMww",
+                            "duration": 1422
+                        },
+                        {
+                            "number": 33,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 33 | Professor Mokhter Ahmad",
+                            "video_id": "YQZVHUS_jUc",
+                            "url": "https://www.youtube.com/watch?v=YQZVHUS_jUc",
+                            "duration": 1563
+                        },
+                        {
+                            "number": 34,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 34 | Professor Mokhter Ahmad",
+                            "video_id": "2u9POyfboLY",
+                            "url": "https://www.youtube.com/watch?v=2u9POyfboLY",
+                            "duration": 1329
+                        },
+                        {
+                            "number": 35,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 35 | Professor Mokhter Ahmad",
+                            "video_id": "iQSFSjJtLwU",
+                            "url": "https://www.youtube.com/watch?v=iQSFSjJtLwU",
+                            "duration": 1280
+                        },
+                        {
+                            "number": 36,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 36 | Professor Mokhter Ahmad",
+                            "video_id": "K4xxkF40Sfw",
+                            "url": "https://www.youtube.com/watch?v=K4xxkF40Sfw",
+                            "duration": 1373
+                        },
+                        {
+                            "number": 37,
+                            "title": "Quranic Arabic Language Course | Quranic Language Course | EP 37 | Professor Mokhter Ahmad",
+                            "video_id": "NoFVHz7kxKg",
+                            "url": "https://www.youtube.com/watch?v=NoFVHz7kxKg",
+                            "duration": 1414
+                        },
+                        {
+                            "number": 38,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 38 | Professor Mokhter Ahmad",
+                            "video_id": "SlPSBXLqTC0",
+                            "url": "https://www.youtube.com/watch?v=SlPSBXLqTC0",
+                            "duration": 1160
+                        },
+                        {
+                            "number": 39,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 39 | Professor Mokhter Ahmad",
+                            "video_id": "PeP7bAolnyE",
+                            "url": "https://www.youtube.com/watch?v=PeP7bAolnyE",
+                            "duration": 1130
+                        },
+                        {
+                            "number": 40,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 40 | Professor Mokhter Ahmad",
+                            "video_id": "FxUs76Gz0Ls",
+                            "url": "https://www.youtube.com/watch?v=FxUs76Gz0Ls",
+                            "duration": 1386
+                        },
+                        {
+                            "number": 41,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 41 | Professor Mokhter Ahmad",
+                            "video_id": "WG0FsviV1Is",
+                            "url": "https://www.youtube.com/watch?v=WG0FsviV1Is",
+                            "duration": 1435
+                        },
+                        {
+                            "number": 42,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 42 | Professor Mokhter Ahmad",
+                            "video_id": "VPZKLWQwy4Y",
+                            "url": "https://www.youtube.com/watch?v=VPZKLWQwy4Y",
+                            "duration": 1158
+                        },
+                        {
+                            "number": 43,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 43 | Professor Mokhter Ahmad",
+                            "video_id": "F8vB2EoPCbM",
+                            "url": "https://www.youtube.com/watch?v=F8vB2EoPCbM",
+                            "duration": 1379
+                        },
+                        {
+                            "number": 44,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 44 | Professor Mokhter Ahmad",
+                            "video_id": "WapgVT27Fgw",
+                            "url": "https://www.youtube.com/watch?v=WapgVT27Fgw",
+                            "duration": 1355
+                        },
+                        {
+                            "number": 45,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 45 | Professor Mokhter Ahmad",
+                            "video_id": "qIG6PPo0Q6E",
+                            "url": "https://www.youtube.com/watch?v=qIG6PPo0Q6E",
+                            "duration": 1378
+                        },
+                        {
+                            "number": 46,
+                            "title": "Quranic Arabic Language Course | Quranic Language Course | EP 46 | Professor Mokhter Ahmad",
+                            "video_id": "YRxpqsVF9uY",
+                            "url": "https://www.youtube.com/watch?v=YRxpqsVF9uY",
+                            "duration": 1358
+                        },
+                        {
+                            "number": 47,
+                            "title": "Quranic Arabic Language Course | Quranic Language Course | EP 47 | Professor Mokhter Ahmad",
+                            "video_id": "gc7n7gibcpY",
+                            "url": "https://www.youtube.com/watch?v=gc7n7gibcpY",
+                            "duration": 1299
+                        },
+                        {
+                            "number": 48,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 48 | Professor Mokhter Ahmad",
+                            "video_id": "XyPoMMaOB8w",
+                            "url": "https://www.youtube.com/watch?v=XyPoMMaOB8w",
+                            "duration": 1383
+                        },
+                        {
+                            "number": 49,
+                            "title": "Quranic Arabic Language Course | EP 49 | Professor Mokhter Ahmad",
+                            "video_id": "NECBI5ZmDlI",
+                            "url": "https://www.youtube.com/watch?v=NECBI5ZmDlI",
+                            "duration": 1584
+                        },
+                        {
+                            "number": 50,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 50 | Professor Mokhter Ahmad",
+                            "video_id": "o-BIJA8zP3E",
+                            "url": "https://www.youtube.com/watch?v=o-BIJA8zP3E",
+                            "duration": 1572
+                        },
+                        {
+                            "number": 51,
+                            "title": "Quranic Arabic Language Course | Quranic Language Course | EP 51 | Professor Mokhter Ahmad",
+                            "video_id": "n84DoC9rWKA",
+                            "url": "https://www.youtube.com/watch?v=n84DoC9rWKA",
+                            "duration": 1345
+                        },
+                        {
+                            "number": 52,
+                            "title": "Quranic Arabic Language Course | EP 52 | Professor Mokhter Ahmad",
+                            "video_id": "3z4JW6sAk5w",
+                            "url": "https://www.youtube.com/watch?v=3z4JW6sAk5w",
+                            "duration": 1497
+                        },
+                        {
+                            "number": 53,
+                            "title": "Quranic Arabic Language Course | Quranic Language Course | EP 53 | Professor Mokhter Ahmad",
+                            "video_id": "ideB6SiGMaE",
+                            "url": "https://www.youtube.com/watch?v=ideB6SiGMaE",
+                            "duration": 1461
+                        },
+                        {
+                            "number": 54,
+                            "title": "Quranic Arabic Language Course | Quranic Language Course | EP 54 | Professor Mokhter Ahmad",
+                            "video_id": "h6CQQLiwnbI",
+                            "url": "https://www.youtube.com/watch?v=h6CQQLiwnbI",
+                            "duration": 1295
+                        },
+                        {
+                            "number": 55,
+                            "title": "Quranic Arabic Language Course | Quranic Language Course | EP 55 | Professor Mokhter Ahmad",
+                            "video_id": "9nyD75E2joo",
+                            "url": "https://www.youtube.com/watch?v=9nyD75E2joo",
+                            "duration": 1344
+                        },
+                        {
+                            "number": 56,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 56 | Professor Mokhter Ahmad",
+                            "video_id": "uqiirvnKfUk",
+                            "url": "https://www.youtube.com/watch?v=uqiirvnKfUk",
+                            "duration": 1379
+                        },
+                        {
+                            "number": 57,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 57 | Professor Mokhter Ahmad",
+                            "video_id": "vyGwqYlgf30",
+                            "url": "https://www.youtube.com/watch?v=vyGwqYlgf30",
+                            "duration": 1229
+                        },
+                        {
+                            "number": 58,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 58 | Professor Mokhter Ahmad",
+                            "video_id": "tksQG-px4Eo",
+                            "url": "https://www.youtube.com/watch?v=tksQG-px4Eo",
+                            "duration": 1321
+                        },
+                        {
+                            "number": 59,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 59 | Professor Mokhter Ahmad",
+                            "video_id": "KdB723rPsVM",
+                            "url": "https://www.youtube.com/watch?v=KdB723rPsVM",
+                            "duration": 1404
+                        },
+                        {
+                            "number": 60,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 60 | Professor Mokhter Ahmad",
+                            "video_id": "zkXuNtqkgRs",
+                            "url": "https://www.youtube.com/watch?v=zkXuNtqkgRs",
+                            "duration": 1348
+                        },
+                        {
+                            "number": 61,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 61 | Professor Mokhter Ahmad",
+                            "video_id": "QAZdNQKih9o",
+                            "url": "https://www.youtube.com/watch?v=QAZdNQKih9o",
+                            "duration": 1437
+                        },
+                        {
+                            "number": 62,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | EP 62 | Professor Mokhter Ahmad",
+                            "video_id": "3PjWuCiy3hI",
+                            "url": "https://www.youtube.com/watch?v=3PjWuCiy3hI",
+                            "duration": 1353
+                        },
+                        {
+                            "number": 63,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | Class 63 | Professor Mokhter Ahmad",
+                            "video_id": "DYD841Q1fdQ",
+                            "url": "https://www.youtube.com/watch?v=DYD841Q1fdQ",
+                            "duration": 1573
+                        },
+                        {
+                            "number": 64,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | Class 64 | Professor Mokhter Ahmad",
+                            "video_id": "3hXhpPfMnbc",
+                            "url": "https://www.youtube.com/watch?v=3hXhpPfMnbc",
+                            "duration": 1473
+                        },
+                        {
+                            "number": 65,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | Class 65 | Professor Mokhter Ahmad",
+                            "video_id": "-_jgXKzEqz8",
+                            "url": "https://www.youtube.com/watch?v=-_jgXKzEqz8",
+                            "duration": 1548
+                        },
+                        {
+                            "number": 66,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | Class 66 | Professor Mokhter Ahmad",
+                            "video_id": "_Aj8WDZ7UKw",
+                            "url": "https://www.youtube.com/watch?v=_Aj8WDZ7UKw",
+                            "duration": 1507
+                        },
+                        {
+                            "number": 67,
+                            "title": "Quranic Arabic Language Course | Quranic Language Course | Class 67 | Professor Mokhter Ahmad",
+                            "video_id": "v5AoKX31xm8",
+                            "url": "https://www.youtube.com/watch?v=v5AoKX31xm8",
+                            "duration": 1366
+                        },
+                        {
+                            "number": 68,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | Class 68 | Professor Mokhter Ahmad",
+                            "video_id": "q982eijyIlc",
+                            "url": "https://www.youtube.com/watch?v=q982eijyIlc",
+                            "duration": 1373
+                        },
+                        {
+                            "number": 69,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | Class 69 | Professor Mokhter Ahmad",
+                            "video_id": "GWMCqY_CK4o",
+                            "url": "https://www.youtube.com/watch?v=GWMCqY_CK4o",
+                            "duration": 1452
+                        },
+                        {
+                            "number": 70,
+                            "title": "Quranic Arabic Language Course | Class 70 | Professor Mokhter Ahmad",
+                            "video_id": "s80DHy5gjyU",
+                            "url": "https://www.youtube.com/watch?v=s80DHy5gjyU",
+                            "duration": 1610
+                        },
+                        {
+                            "number": 71,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | Class 71 | Professor Mokhter Ahmad",
+                            "video_id": "mi2PI9zV500",
+                            "url": "https://www.youtube.com/watch?v=mi2PI9zV500",
+                            "duration": 1586
+                        },
+                        {
+                            "number": 72,
+                            "title": "কুরআনিক অ্যারাবিক ল্যাঙ্গুয়েজ কোর্স | Quranic Language Course | Class 72 | Professor Mokhter Ahmad",
+                            "video_id": "LZGGxAR8r6w",
+                            "url": "https://www.youtube.com/watch?v=LZGGxAR8r6w",
+                            "duration": 1384
+                        }
+                    ]
+                },
+                {
+                    "playlistTitle": "Quranic Arabic – Extended Classes & Quran Tafsir",
+                    "playlistDescription": "Extended Quranic Arabic lectures by Professor Mokhter Ahmad, including Daffodil University classes and Quranic Tafsir sessions.",
+                    "author": "Professor Mokhter Ahmad",
+                    "videos": [
+                        {
+                            "number": 73,
+                            "title": "1st class: Quranic Arabic Language Course by Mokhter Ahmad at Daffodil",
+                            "video_id": "U13jkxpZzOA",
+                            "url": "https://www.youtube.com/watch?v=U13jkxpZzOA",
+                            "duration": 8005
+                        },
+                        {
+                            "number": 74,
+                            "title": "2nd class Quranic Arabic Language Course by  Mokhter Ahmad at Daffodil",
+                            "video_id": "nWRQHqKKw3k",
+                            "url": "https://www.youtube.com/watch?v=nWRQHqKKw3k",
+                            "duration": 5177
+                        },
+                        {
+                            "number": 75,
+                            "title": "3rd class: Quranic Arabic Language Course by Mokhter Ahmad at Daffodil",
+                            "video_id": "gx-4a2XlNcg",
+                            "url": "https://www.youtube.com/watch?v=gx-4a2XlNcg",
+                            "duration": 6091
+                        },
+                        {
+                            "number": 76,
+                            "title": "4th class: #Quranic_Arabic Language Course by Shaikh Mokhter Ahmad @Daffodil",
+                            "video_id": "tI7QGBeSgxo",
+                            "url": "https://www.youtube.com/watch?v=tI7QGBeSgxo",
+                            "duration": 6099
+                        },
+                        {
+                            "number": 77,
+                            "title": "5th class: Quranic Arabic Language Course by Mokhter Ahmad @Daffodil",
+                            "video_id": "-EDulBrGLJY",
+                            "url": "https://www.youtube.com/watch?v=-EDulBrGLJY",
+                            "duration": 5713
+                        },
+                        {
+                            "number": 78,
+                            "title": "6th class: Quranic Arabic Language Course  Mokhter Ahmad at Daffodil  University",
+                            "video_id": "bxmSlpdVnSs",
+                            "url": "https://www.youtube.com/watch?v=bxmSlpdVnSs",
+                            "duration": 6551
+                        },
+                        {
+                            "number": 79,
+                            "title": "7th class: Quranic Arabic Language Course by Mokhter Ahmad at Daffodil",
+                            "video_id": "sMfBlHV2i8U",
+                            "url": "https://www.youtube.com/watch?v=sMfBlHV2i8U",
+                            "duration": 6294
+                        },
+                        {
+                            "number": 80,
+                            "title": "8th class: #Quranic_Arabic Language Course by Md. Mokhter Ahmad @Daffodil",
+                            "video_id": "qI96jFC1hto",
+                            "url": "https://www.youtube.com/watch?v=qI96jFC1hto",
+                            "duration": 6999
+                        },
+                        {
+                            "number": 81,
+                            "title": "9th class: Quranic Arabic Language Course by Mokhter Ahmad @Daffodil",
+                            "video_id": "-hbZbWCecg0",
+                            "url": "https://www.youtube.com/watch?v=-hbZbWCecg0",
+                            "duration": 10311
+                        },
+                        {
+                            "number": 82,
+                            "title": "10th class: Quranic Arabic Language Course by Mokhter Ahmad @Daffodil",
+                            "video_id": "b88JIhpKl1c",
+                            "url": "https://www.youtube.com/watch?v=b88JIhpKl1c",
+                            "duration": 7715
+                        },
+                        {
+                            "number": 83,
+                            "title": "11th class: Quranic Arabic Language Course by Mokhter Ahmad @Daffodil",
+                            "video_id": "E3Av1JjF6Ok",
+                            "url": "https://www.youtube.com/watch?v=E3Av1JjF6Ok",
+                            "duration": 8430
+                        },
+                        {
+                            "number": 84,
+                            "title": "12th class: Quranic Arabic Language Course by Shaikh Mokhter Ahmad at Daffodil",
+                            "video_id": "E9fBtNA6zvY",
+                            "url": "https://www.youtube.com/watch?v=E9fBtNA6zvY",
+                            "duration": 7658
+                        },
+                        {
+                            "number": 85,
+                            "title": "13th class: Quranic Arabic Language Course by Professor Mokhter Ahmad",
+                            "video_id": "Nb8qQIfVinQ",
+                            "url": "https://www.youtube.com/watch?v=Nb8qQIfVinQ",
+                            "duration": 5569
+                        },
+                        {
+                            "number": 86,
+                            "title": "14th class: Quranic Arabic Language Course by Mokhter Ahmad",
+                            "video_id": "wIxye5Y7gNs",
+                            "url": "https://www.youtube.com/watch?v=wIxye5Y7gNs",
+                            "duration": 5816
+                        },
+                        {
+                            "number": 87,
+                            "title": "15th class: Quranic Arabic Language Course by Professor Mokhter Ahmad",
+                            "video_id": "H9hYmVOMnKs",
+                            "url": "https://www.youtube.com/watch?v=H9hYmVOMnKs",
+                            "duration": 4845
+                        },
+                        {
+                            "number": 88,
+                            "title": "16th class: Quranic Arabic Language Course(Pattern of Arabic Verb)- Mokhter Ahmad",
+                            "video_id": "2ey7viPx7Zg",
+                            "url": "https://www.youtube.com/watch?v=2ey7viPx7Zg",
+                            "duration": 2168
+                        },
+                        {
+                            "number": 89,
+                            "title": "17th class: Quranic Arabic Language Course by Mokhter Ahmad",
+                            "video_id": "4YcNQEhA4A0",
+                            "url": "https://www.youtube.com/watch?v=4YcNQEhA4A0",
+                            "duration": 2855
+                        },
+                        {
+                            "number": 90,
+                            "title": "18th class: Quranic Arabic Language Course by Mokhter Ahmad",
+                            "video_id": "6N7TJjqK3iw",
+                            "url": "https://www.youtube.com/watch?v=6N7TJjqK3iw",
+                            "duration": 3730
+                        },
+                        {
+                            "number": 91,
+                            "title": "19th class: Quranic Arabic Language Course by Shaikh Mokhter Ahmad",
+                            "video_id": "kX_L7ZY2MPg",
+                            "url": "https://www.youtube.com/watch?v=kX_L7ZY2MPg",
+                            "duration": 1999
+                        },
+                        {
+                            "number": 92,
+                            "title": "20th(Final) class of Basic course: Quranic Arabic Language Course Bangla - Mokhter Ahmad",
+                            "video_id": "KoWvNA45qZM",
+                            "url": "https://www.youtube.com/watch?v=KoWvNA45qZM",
+                            "duration": 3163
+                        },
+                        {
+                            "number": 93,
+                            "title": null,
+                            "video_id": "zZOoKAlP-ME",
+                            "url": "https://www.youtube.com/watch?v=zZOoKAlP-ME",
+                            "duration": null
+                        },
+                        {
+                            "number": 94,
+                            "title": "1 তাফসীরুল কুরআন(সূরা ফাতিহা পার্ট ১) - প্রফেসর মোখতার আহমাদ স্থানঃ আল আমীন জামে মাসজিদ",
+                            "video_id": "2fpy1jHaOW0",
+                            "url": "https://www.youtube.com/watch?v=2fpy1jHaOW0",
+                            "duration": 6726
+                        },
+                        {
+                            "number": 95,
+                            "title": "2 তাফসীরুল কুরআন(সূরা ফাতিহা পার্ট ২) - প্রফেসর মোখতার আহমাদ স্থানঃ আল আমীন জামে মাসজিদ",
+                            "video_id": "Xaw_tB2HaK4",
+                            "url": "https://www.youtube.com/watch?v=Xaw_tB2HaK4",
+                            "duration": 8117
+                        },
+                        {
+                            "number": 96,
+                            "title": "৩- সূরা ফাতিহা আল-কুরআনের ধারাবাহিক তাফসির by প্রফেসর মোখতার আহমাদ @ আল আমিন জামে মসজিদ",
+                            "video_id": "0_yTSr07dNo",
+                            "url": "https://www.youtube.com/watch?v=0_yTSr07dNo",
+                            "duration": 7035
+                        },
+                        {
+                            "number": 97,
+                            "title": "৪) আল-কুরআনের ধারাবাহিক তাফসির by প্রফেসর মোখতার আহমাদ @ আল আমিন জামে মসজিদ",
+                            "video_id": "tLDvfJLQVSs",
+                            "url": "https://www.youtube.com/watch?v=tLDvfJLQVSs",
+                            "duration": 7222
+                        },
+                        {
+                            "number": 98,
+                            "title": "5 আল-কুরআনের ধারাবাহিক তাফসীর(সূরা ফাতিহা আয়াত ৫) by প্রফেসর মোখতার আহমাদ @আল আমীন জামে মাসজিদ",
+                            "video_id": "NzUfmq3P6oo",
+                            "url": "https://www.youtube.com/watch?v=NzUfmq3P6oo",
+                            "duration": 7673
+                        },
+                        {
+                            "number": 99,
+                            "title": "6 আল-কুরআনের ধারাবাহিক তাফসীর(সূরা ফাতিহা আয়াত ৬-৭) by প্রফেসর মোখতার আহমাদ @আল আমীন জামে মাসজিদ",
+                            "video_id": "7rJ9i-Au4ik",
+                            "url": "https://www.youtube.com/watch?v=7rJ9i-Au4ik",
+                            "duration": 7960
+                        },
+                        {
+                            "number": 100,
+                            "title": "7 কুরআনের তাফসীর\" সূরা ফাতিহা(পর্ব ৭)- প্রফেসর মোখতার আহমাদ @ আল আমীন জামে মাসজিদ",
+                            "video_id": "SKLCRst4Dpw",
+                            "url": "https://www.youtube.com/watch?v=SKLCRst4Dpw",
+                            "duration": 8184
+                        },
+                        {
+                            "number": 101,
+                            "title": "8 কুরআনের তাফসীর\" সূরা ফাতিহা(পর্ব ৮)- প্রফেসর মোখতার আহমাদ @ আল আমীন জামে মাসজিদ",
+                            "video_id": "E1QqXqD4vZc",
+                            "url": "https://www.youtube.com/watch?v=E1QqXqD4vZc",
+                            "duration": 5262
+                        },
+                        {
+                            "number": 102,
+                            "title": "9 কুরআনের তাফসীর\" সূরা ফাতিহা(পর্ব ৯)- প্রফেসর মোখতার আহমাদ @ আল আমীন জামে মাসজিদ",
+                            "video_id": "--vdx4car4A",
+                            "url": "https://www.youtube.com/watch?v=--vdx4car4A",
+                            "duration": 6595
+                        },
+                        {
+                            "number": 103,
+                            "title": "৭৮ নং সূরা নাবাঃ পার্ট ১ - তাফসীরুল কুরআন - প্রফেসর মোখতার আহমাদ @ আল আমীন জামে মাসজিদ",
+                            "video_id": "1Zbgt6E60sY",
+                            "url": "https://www.youtube.com/watch?v=1Zbgt6E60sY",
+                            "duration": 6320
+                        },
+                        {
+                            "number": 104,
+                            "title": "আয়াতুল কুরসি সূরা বাকারাহ আয়াতঃ২৫৫ তাফসীরুল কুরআনঃ \r \r Sura Bakara 255 - Professor Mokhter Ahmad",
+                            "video_id": "qmFvvLYTpyE",
+                            "url": "https://www.youtube.com/watch?v=qmFvvLYTpyE",
+                            "duration": 5347
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
